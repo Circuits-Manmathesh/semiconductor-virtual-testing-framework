@@ -1,73 +1,62 @@
 # D03 — Physics-based behavioral current and charge modeling
 
-**Demonstration:** D03 · **Status:** evidence-qualified preliminary research
+**Demonstration:** D03 · evidence-qualified preliminary research
 
 ## Engineering objective and motivation
 
 Construct compact terminal current and charge surfaces from installed PDK device simulations.
 
-## Electrical operating principle and formulation
+## Electrical principle and formulation
 
-At a single frequency f, estimate ∂Qi/∂Vj≈Im(Ii)/(2πf). Integrate the derivative grids from (0,0) in gate-first and drain-first orders; store their mean. Enforce source terminal algebraically as negative sum of drain, gate and body.
+$$\frac{\partial Q_i}{\partial V_j}\approx\frac{\operatorname{Im}(I_i)}{2\pi f}$$
 
-## Actual implementation and design artifacts
+The archived method integrates the sampled derivative grids from a zero origin in gate-first and drain-first orders and stores their mean. Source charge is algebraically constrained by terminal-charge sum; that identity is not an independent physical-accuracy check.
 
-Seven 26×26 grids over −0.4…1.6 V at 0.08 V spacing, 14 MOS geometries, plus protection junction tables; `src/wp04/network.hpp` interpolates bilinearly.
+## Published implementation boundary
 
-Implementation source paths:
-- `scripts/wp04/grid.py`
-- `scripts/wp04/charge.py`
-- `src/wp04/network.hpp`
+The repository contains the native/evidence artifacts linked below and the independent audit code where listed. It does not include the complete historical WP01–WP07 C++/SystemC-AMS source tree. Historical source locations are provenance records, not accessible code links. See [source availability](../../docs/source_availability.md).
 
-Native schematic/layout paths:
-- `` — NOT_APPLICABLE
+## Native design, configuration and evidence files
 
-Electrical networks:
-- `design/wp03/cores/inverter/inverter_rc.spice`
-- `results/runs/wp03c_20261214T153000Z/inverter_access/reconciled/inverter_access_hybrid.spice`
+- [interface.json](../../design/wp04/interface.json)
+- [model_interface.json](../../design/wp03c/model_interface.json)
+- [m02_charge_reconstruction.json](../../audit/m02_charge_reconstruction.json)
+- [m02_charge_audit.py](../../research_publication_v1/scripts/m02_charge_audit.py)
+- [D03_nmos.pdf](../../results/figures/D03_nmos.pdf)
+- [D03_pmos.pdf](../../results/figures/D03_pmos.pdf)
+- [gm_id.svg](../../documentation/presentation_materials/device_characterization/gm_id.svg)
+- [accuracy.csv](../../results/runs/wp04_20261215T064240Z/reports/accuracy.csv)
 
-## Configurations and acceptance criteria
+## Verified result
 
-Use the archived configurations and frozen acceptance criteria below. Available command lines are replay instructions; this publication preparation did not rerun the historical campaign. A command is not evidence of fresh-environment reproducibility.
+Independent reconstruction matches stored DC values exactly and charge values within 1.3×10⁻²⁹ C. The maximum difference between the two integration paths is 1.210402 fC.
 
-- `Makefile` — make wp04_test WP04_RUN=results/runs/wp04_20261215T064240Z
-- `results/runs/wp04_20261215T064240Z/tt_27/audit.json`
-- `results/runs/wp04_20261215T064240Z/reports/accuracy.csv`
-- `documentation/wp04.md`
+| Check | Result | Interpretation |
+|---|---:|---|
+| Recomputed stored DC values | exact table match | arithmetic reconstruction |
+| Recomputed stored charge values | maximum difference 1.3×10⁻²⁹ C | numerical table match |
+| Gate-first vs drain-first integration | maximum difference 1.210402 fC | path dependence; not physical charge accuracy |
 
-## Verified results
+[Charge reconstruction audit](../../audit/m02_charge_reconstruction.json) · [audit script](../../research_publication_v1/scripts/m02_charge_audit.py) · [WP04 accuracy table](../../results/runs/wp04_20261215T064240Z/reports/accuracy.csv) · [claims C014 and related qualifications](../../audit/claim_registry.csv).
 
-Independent reconstruction matches DC currents exactly and stored charge within 1.3×10⁻²⁹ C; worst path difference 1.210402 fC.
+## Figures and visual evidence
 
-Claim registry entries:
-- **C014 — RAW_VERIFIED:** Zero-origin AC charge table reconstruction has maximum two-path difference 1.2104 fC Qualification: Worst FF minus 40 C; TT path difference is 0.909081 fC Remaining: Physical charge accuracy and frequency convergence unqualified
+![Archived NMOS characterization: 1 µm/130 nm at 27 °C; DC current and conductance plus capacitance surfaces](../../results/figures/D03_nmos.png)
 
-## Figures and evidence
+*Figure: Archived NMOS characterization: 1 µm/130 nm at 27 °C; DC current and conductance plus capacitance surfaces. Original vector source: [PDF](../../results/figures/D03_nmos.pdf).*
 
-### `documentation/presentation_materials/device_characterization/nmos.pdf`
+![Archived PMOS characterization at the documented geometry and bias axes](../../results/figures/D03_pmos.png)
 
-Recheck caption, units and eligibility before final export
+*Figure: Archived PMOS characterization at the documented geometry and bias axes. Original vector source: [PDF](../../results/figures/D03_pmos.pdf).*
 
-### `documentation/presentation_materials/device_characterization/pmos.pdf`
+## Scientific limitations
 
-Recheck caption, units and eligibility before final export
+One 1 MHz AC frequency, zero source-body bias and a finite rectangular grid; no frequency/grid convergence or measured charge reference. Numerical agreement with stored tables is not physical charge validation.
 
-## Historical code excerpts
+## Reproduction and review
 
-- `evidence_assets/D03/code_excerpts/grid_64_82.txt` (commit `6f7e968`; exact lines recorded in file).
-- `evidence_assets/D03/code_excerpts/charge_8_23.txt` (commit `6f7e968`; exact lines recorded in file).
-- `evidence_assets/D03/code_excerpts/network_22_33.txt` (commit `6f7e968`; exact lines recorded in file).
+The linked results are archived evidence and the cited independent audit outputs. They do not imply a fresh historical campaign. Run only the packaged audit scripts whose dependencies and inputs are present; see [reproducibility notes](../../audit/M04_reproduction_status.md) and the [release evidence index](../../audit/README.md).
 
-## Failure analysis and limitations
+## Research relevance
 
-One 1 MHz frequency, zero source-body bias, no grid/frequency convergence or physical charge measurement. Algebraic conservation is not charge accuracy.
-
-Original failed runs and excluded records remain at their historical paths. See the `m02_closure_report.md`, technical review log and discrepancy register in the audit directory.
-
-## Reproduction
-
-Start from repository root and use the command above only for archived report replay where indicated. Full fresh reproduction requires the documented PDK and native tools. No fresh-environment success is claimed. Historical raw data and simulator logs are not copied into this case study.
-
-## Research finding and proposed ATLab relevance
-
-This case demonstrates a bounded computational capability and identifies a research question for doctoral work. Future extensions are proposals; no specific ATLab equipment, project or collaboration is asserted without an authoritative source.
+This case establishes a bounded computational foundation and a set of testable follow-up questions for doctoral research. Future extensions are proposals; no specific laboratory equipment, collaboration or industrial qualification is asserted.

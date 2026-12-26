@@ -1,76 +1,61 @@
 # D09 — Intelligent failure diagnosis
 
-**Demonstration:** D09 · **Status:** evidence-qualified preliminary research
+**Demonstration:** D09 · evidence-qualified preliminary research
 
 ## Engineering objective and motivation
 
 Use controlled two-factor fixture interventions to determine whether measured violations change under specific settings.
 
-## Electrical operating principle and formulation
+## Electrical principle and formulation
 
-Interaction=y₁₁−y₁₀−y₀₁+y₀₀. A local bracket requires adjacent observed opposite pass/fail labels on a fixed slice.
+$$\Delta_{AB}=y_{11}-y_{10}-y_{01}+y_{00}$$
 
-## Actual implementation and design artifacts
+This is the two-factor interaction for the coded intervention settings; the effect is conditional on the tested baseline and operating point.
 
-Archived diagnosis factorial decks, raw waves, measurement JSON, midpoint and half-step evidence.
+## Published implementation boundary
 
-Implementation source paths:
-- `scripts/diagnosis/engine.py`
-- `scripts/diagnosis/verify_archive.py`
-- `scripts/diagnosis/plot.py`
+The repository contains the native/evidence artifacts linked below and the independent audit code where listed. It does not include the complete historical WP01–WP07 C++/SystemC-AMS source tree. Historical source locations are provenance records, not accessible code links. See [source availability](../../docs/source_availability.md).
 
-Native schematic/layout paths:
-- `` — NOT_APPLICABLE
+## Native design, configuration and evidence files
 
-Electrical networks:
-- `results/runs/diagnosis_20261215T123502_565321Z/inverter_timing_00/spice/bench.cir`
-- `results/runs/diagnosis_20261215T123502_565321Z/protected_supply_current_00/spice/bench.cir`
+- [diagnosis.md](../../results/runs/diagnosis_20261215T123502_565321Z/diagnosis.md)
+- [diagnosis.json](../../results/runs/diagnosis_20261215T123502_565321Z/diagnosis.json)
+- [diagnostic_factorial.svg](../../results/runs/diagnosis_20261215T123502_565321Z/diagnostic_factorial.svg)
+- [diagnostic_waveforms.svg](../../results/runs/diagnosis_20261215T123502_565321Z/diagnostic_waveforms.svg)
+- [sha256.txt](../../results/runs/diagnosis_20261215T123502_565321Z/sha256.txt)
+- [m02_diagnosis_refinement.json](../../audit/m02_diagnosis_refinement.json)
+- [m02_diagnosis_refinement_audit.py](../../research_publication_v1/scripts/m02_diagnosis_refinement_audit.py)
+- [m02_diagnosis_audit.py](../../research_publication_v1/scripts/m02_diagnosis_audit.py)
 
-## Configurations and acceptance criteria
+## Verified result
 
-Use the archived configurations and frozen acceptance criteria below. Available command lines are replay instructions; this publication preparation did not rerun the historical campaign. A command is not evidence of fresh-environment reproducibility.
+Reducing probe loading from 51 to 44 fF improved worst inverter delay by 11.129118 ps. Reducing supply dip from 17 to 12 mV reduced protected external-current peak by 0.705342 mA. Both selected corrected cases pass the frozen configured screens; midpoint and half-step checks were verified.
 
-- `Makefile` — make diagnosis_verify DIAG_RUN=results/runs/diagnosis_20261215T123502_565321Z; make diagnosis_test
-- `results/runs/diagnosis_20261215T123502_565321Z/diagnosis.md`
-- `results/runs/diagnosis_20261215T123502_565321Z/sha256.txt`
-- `documentation/diagnosis_engine.md`
+| Intervention | Change | Recomputed outcome | Disposition |
+|---|---|---:|---|
+| Probe loading | 51 → 44 fF | worst delay improved by 11.129118 ps | corrected case passes frozen screen |
+| Supply dip | 17 → 12 mV | protected external-current peak reduced by 0.705342 mA | corrected case passes frozen screen |
 
-## Verified results
+[Diagnosis report](../../results/runs/diagnosis_20261215T123502_565321Z/diagnosis.md) · [refinement audit](../../audit/m02_diagnosis_refinement.json) · [refinement script](../../research_publication_v1/scripts/m02_diagnosis_refinement_audit.py) · [claims C004–C006, C011, C019](../../audit/claim_registry.csv).
 
-Probe 51→44 fF improves delay 11.129118 ps; dip 17→12 mV reduces external current 0.705342 mA. Both selected corrections pass configured screens; midpoint and half-step checks verified.
+## Figures and visual evidence
 
-Claim registry entries:
-- **C004 — RAW_VERIFIED:** Live diagnosis contains 14 completed SPICE calls Qualification: File and run identity verified; no independent SPICE rerun Remaining: Assumed fixture and TT only
-- **C005 — RAW_VERIFIED:** Reducing probe loading from 51 to 44 fF improved worst inverter delay Qualification: Conditional two-factor fixture intervention; waveform value independently recomputed Remaining: No broad physical root-cause claim
-- **C006 — RAW_VERIFIED:** Reducing supply dip from 17 to 12 mV reduced protected external current peak Qualification: Conditional fixture intervention; waveform value independently recomputed Remaining: Current includes fixture effects and is not device-junction current
-- **C011 — RAW_VERIFIED:** Both selected fixture corrections pass all frozen configured electrical screens Qualification: Four baseline/correction records and 14 configured metric checks Remaining: No global monotonicity device root cause or hardware qualification
-- **C019 — RAW_VERIFIED:** Archived diagnosis midpoint and half-step checks agree with raw waveform remeasurement Qualification: Local observed opposite-label brackets only Remaining: No monotonicity or unique physical root cause
+![Four-cell fixture intervention outcomes at TT, 1](../../results/runs/diagnosis_20261215T123502_565321Z/diagnostic_factorial.svg)
 
-## Figures and evidence
+*Figure: Four-cell fixture intervention outcomes at TT, 1.2 V and 27 °C. Values are simulation measurements under the documented thresholds; they do not uniquely identify a device root cause.*
 
-### `results/runs/diagnosis_20261215T123502_565321Z/diagnostic_factorial.svg`
+![Archived baseline/corrected waveform evidence for the selected timing and protected-current interventions](../../results/runs/diagnosis_20261215T123502_565321Z/diagnostic_waveforms.svg)
 
-Recheck caption, units and eligibility before final export
+*Figure: Archived baseline/corrected waveform evidence for the selected timing and protected-current interventions.*
 
-### `results/runs/diagnosis_20261215T123502_565321Z/diagnostic_waveforms.svg`
+## Scientific limitations
 
-Recheck caption, units and eligibility before final export
+These are conditional fixture-intervention effects at one operating point. Brackets do not establish global monotonicity or a unique physical root cause; current is external fixture current, not device-junction current.
 
-## Historical code excerpts
+## Reproduction and review
 
-- `evidence_assets/D09/code_excerpts/engine_43_76.txt` (commit `57aada7`; exact lines recorded in file).
-- `evidence_assets/D09/code_excerpts/engine_78_95.txt` (commit `57aada7`; exact lines recorded in file).
+The linked results are archived evidence and the cited independent audit outputs. They do not imply a fresh historical campaign. Run only the packaged audit scripts whose dependencies and inputs are present; see [reproducibility notes](../../audit/M04_reproduction_status.md) and the [release evidence index](../../audit/README.md).
 
-## Failure analysis and limitations
+## Research relevance
 
-Conditional fixture effects only. Brackets do not establish global monotonicity or unique device-level root cause.
-
-Original failed runs and excluded records remain at their historical paths. See the `m02_closure_report.md`, technical review log and discrepancy register in the audit directory.
-
-## Reproduction
-
-Start from repository root and use the command above only for archived report replay where indicated. Full fresh reproduction requires the documented PDK and native tools. No fresh-environment success is claimed. Historical raw data and simulator logs are not copied into this case study.
-
-## Research finding and proposed ATLab relevance
-
-This case demonstrates a bounded computational capability and identifies a research question for doctoral work. Future extensions are proposals; no specific ATLab equipment, project or collaboration is asserted without an authoritative source.
+This case establishes a bounded computational foundation and a set of testable follow-up questions for doctoral research. Future extensions are proposals; no specific laboratory equipment, collaboration or industrial qualification is asserted.

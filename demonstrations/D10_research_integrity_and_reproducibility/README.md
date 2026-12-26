@@ -1,68 +1,59 @@
 # D10 — Research integrity and reproducibility
 
-**Demonstration:** D10 · **Status:** evidence-qualified preliminary research
+**Demonstration:** D10 · evidence-qualified preliminary research
 
 ## Engineering objective and motivation
 
 Make every claim traceable to source revision, config, raw evidence and a scoped verification.
 
-## Electrical operating principle and formulation
+## Electrical principle and formulation
 
-Claim status distinguishes source checks, table recalculation, raw-wave verification and reproduction. SHA-256 establishes file identity only.
+$$h=\operatorname{SHA256}(\text{file bytes})$$
 
-## Actual implementation and design artifacts
+A matching digest supports file-integrity checking only; it does not establish scientific validity, provenance by itself, or successful reproduction.
 
-Evidence manifest, claim registry, discrepancy register, M02 audit scripts and archived campaign files.
+## Published implementation boundary
 
-Implementation source paths:
-- `scripts/diagnosis/verify_archive.py`
-- `scripts/wp07/test_validation.py`
-- `research_publication_v1/scripts/m02_panel_waveform_audit.py`
+The repository contains the native/evidence artifacts linked below and the independent audit code where listed. It does not include the complete historical WP01–WP07 C++/SystemC-AMS source tree. Historical source locations are provenance records, not accessible code links. See [source availability](../../docs/source_availability.md).
 
-Native schematic/layout paths:
-- `` — NOT_APPLICABLE
+## Native design, configuration and evidence files
 
-Electrical networks:
-- `design/wp03c/model_interface.json`
-- `design/wp04/interface.json`
+- [evidence_manifest.json](../../audit/evidence_manifest.json)
+- [evidence_pack.sha256](../../audit/evidence_pack.sha256)
+- [claim_registry.csv](../../audit/claim_registry.csv)
+- [discrepancy_register.csv](../../audit/discrepancy_register.csv)
+- [missing_evidence_register.csv](../../audit/missing_evidence_register.csv)
+- [m02_closure_report.md](../../audit/m02_closure_report.md)
+- [technical_review_log.md](../../audit/technical_review_log.md)
+- [M04_reproduction_status.md](../../audit/M04_reproduction_status.md)
+- [FINAL_RELEASE_AUTHORIZATION_REPORT.md](../../audit/FINAL_RELEASE_AUTHORIZATION_REPORT.md)
+- [m02_panel_waveform_audit.py](../../research_publication_v1/scripts/m02_panel_waveform_audit.py)
+- [RESEARCH_ROADMAP.md](../../docs/RESEARCH_ROADMAP.md)
 
-## Configurations and acceptance criteria
+## Verified result
 
-Use the archived configurations and frozen acceptance criteria below. Available command lines are replay instructions; this publication preparation did not rerun the historical campaign. A command is not evidence of fresh-environment reproducibility.
+M02 closure records 24 audited claims and preserves failed, excluded and incomplete evidence with claim-level qualification and integrity manifests.
 
-- `Makefile` — python3 research_publication_v1/scripts/m02_panel_waveform_audit.py; make diagnosis_verify DIAG_RUN=results/runs/diagnosis_20261215T123502_565321Z
-- `documentation/release_checklist.md`
-- `research_publication_v1/technical_review_log.md`
-- `research_publication_v1/discrepancy_register.csv`
-- `research_publication_v1/publication_status.yaml`
+[M02 closure](../../audit/m02_closure_report.md) · [claim registry](../../audit/claim_registry.csv) · [discrepancy register](../../audit/discrepancy_register.csv) · [evidence manifest](../../audit/evidence_manifest.json) · [technical review log](../../audit/technical_review_log.md).
 
-## Verified results
+## Figures and visual evidence
 
-M02 qualified closure includes 24 audited claims; private evidence pack preserves failed/incomplete cases.
+![Raster rendering of the archived convergence figure](../../results/figures/D10_convergence.png)
 
-Claim registry entries:
+*Figure: Raster rendering of the archived convergence figure. The original vector document is available as [PDF](../../results/figures/D10_convergence.pdf); see D10 audit records for the scope and limits of the convergence evidence.*
 
-## Figures and evidence
+![Research lifecycle diagram separates the verified SG13G2 baseline from proposed research extensions; proposed blocks are not completed results](../../docs/lifecycle_architecture.svg)
 
-### `documentation/presentation_materials/infrastructure/convergence.pdf`
+*Figure: Research lifecycle diagram separates the verified SG13G2 baseline from proposed research extensions; proposed blocks are not completed results.*
 
-Recheck caption, units and eligibility before final export
+## Scientific limitations
 
-## Historical code excerpts
+Archived evidence audit is distinct from fresh full-campaign reproduction. The complete C++/SystemC-AMS source tree is not included; exact speech/DOCX reconciliation is outside this repository release.
 
-- `evidence_assets/D10/code_excerpts/verify_archive_9_39.txt` (commit `57aada7`; exact lines recorded in file).
-- `evidence_assets/D10/code_excerpts/test_validation_1_35.txt` (commit `6f7e968`; exact lines recorded in file).
+## Reproduction and review
 
-## Failure analysis and limitations
+The linked results are archived evidence and the cited independent audit outputs. They do not imply a fresh historical campaign. Run only the packaged audit scripts whose dependencies and inputs are present; see [reproducibility notes](../../audit/M04_reproduction_status.md) and the [release evidence index](../../audit/README.md).
 
-Exact pitch and requested DOCX are unavailable. Rights review, clean environment and release approval remain open.
+## Research relevance
 
-Original failed runs and excluded records remain at their historical paths. See the `m02_closure_report.md`, technical review log and discrepancy register in the audit directory.
-
-## Reproduction
-
-Start from repository root and use the command above only for archived report replay where indicated. Full fresh reproduction requires the documented PDK and native tools. No fresh-environment success is claimed. Historical raw data and simulator logs are not copied into this case study.
-
-## Research finding and proposed ATLab relevance
-
-This case demonstrates a bounded computational capability and identifies a research question for doctoral work. Future extensions are proposals; no specific ATLab equipment, project or collaboration is asserted without an authoritative source.
+This case establishes a bounded computational foundation and a set of testable follow-up questions for doctoral research. Future extensions are proposals; no specific laboratory equipment, collaboration or industrial qualification is asserted.

@@ -1,68 +1,55 @@
 # D05 — SystemC-AMS virtual ATE
 
-**Demonstration:** D05 · **Status:** evidence-qualified preliminary research
+**Demonstration:** D05 · evidence-qualified preliminary research
 
 ## Engineering objective and motivation
 
 Implement a stimulus, electrical network and digitizer pipeline on the archived TDF schedule.
 
-## Electrical operating principle and formulation
+## Electrical principle and formulation
 
-Digitizer one-pole recurrence α=1−exp(−2πBWΔt), stateₙ=stateₙ₋₁+α(vₙ−stateₙ₋₁), then noise, clipping and quantization.
+$$\alpha=1-e^{-2\pi BW\Delta t},\qquad y_n=y_{n-1}+\alpha(v_n-y_{n-1})$$
 
-## Actual implementation and design artifacts
+The archived digitizer applies a one-pole recurrence before the recorded noise, clipping and quantization steps.
 
-Sequencer, Socket and Digitizer in `src/wp05/ate.cpp`; Socket calls the C++ network internally once per TDF activation.
+## Published implementation boundary
 
-Implementation source paths:
-- `src/wp05/ate.cpp`
-- `scripts/wp05/run.py`
-- `scripts/wp05/fixture.py`
+The repository contains the native/evidence artifacts linked below and the independent audit code where listed. It does not include the complete historical WP01–WP07 C++/SystemC-AMS source tree. Historical source locations are provenance records, not accessible code links. See [source availability](../../docs/source_availability.md).
 
-Native schematic/layout paths:
-- `` — NOT_APPLICABLE
+## Native design, configuration and evidence files
 
-Electrical networks:
-- `design/wp05/wp06.json`
-- `results/runs/wp05_20261215T065841Z/inv_loaded/ams/wave`
+- [wp06.json](../../design/wp05/wp06.json)
+- [wave](../../results/runs/wp05_20261215T065841Z/inv_loaded/ams/wave)
+- [wave](../../results/runs/wp05_20261215T065841Z/pad_loaded/ams/wave)
+- [inv_loaded.svg](../../documentation/presentation_materials/virtual_ate/inv_loaded.svg)
+- [correlation.csv](../../documentation/presentation_materials/virtual_ate/correlation.csv)
+- [m02_digitizer_schedule.csv](../../audit/m02_digitizer_schedule.csv)
+- [wp05_test.log](../../audit/execution_logs/wp05_test.log)
 
-## Configurations and acceptance criteria
+## Verified result
 
-Use the archived configurations and frozen acceptance criteria below. Available command lines are replay instructions; this publication preparation did not rerun the historical campaign. A command is not evidence of fresh-environment reproducibility.
+All 21 archived WP07 digitizer schedules and filter/quantizer records independently match the implementation recurrence within 7.55×10⁻¹⁵ V filter-state difference; no clips occur in that panel.
 
-- `Makefile` — make wp05_test WP05_RUN=results/runs/wp05_20261215T065841Z; make wp05_report WP05_RUN=results/runs/wp05_20261215T065841Z
-- `results/runs/wp05_20261215T065841Z/report/correlation.csv`
-- `documentation/wp05.md`
-- `requirements/wp05_traceability.csv`
+[Digitizer audit table](../../audit/m02_digitizer_schedule.csv) · [WP05 execution log](../../audit/execution_logs/wp05_test.log) · [configuration](../../design/wp05/wp06.json) · [claim C017](../../audit/claim_registry.csv).
 
-## Verified results
+## Figures and visual evidence
 
-All 21 archived WP07 digitizer schedules and sample/filter values independently match to ≤7.55×10⁻¹⁵ V filter-state difference; no clips in that panel.
+![Archived simulated inverter receiver voltage, supply current and local rail-loss traces at TT, 27 °C, 1](../../documentation/presentation_materials/virtual_ate/inv_loaded.svg)
 
-Claim registry entries:
-- **C017 — RAW_VERIFIED:** All 21 WP07 AMS digitizer schedules and filter/quantizer records agree with implemented recurrence Qualification: No clips observed in these 21 records; seeded simulated noise Remaining: No calibrated hardware or external ELN coupling
+*Figure: Archived simulated inverter receiver voltage, supply current and local rail-loss traces at TT, 27 °C, 1.2 V, 10 fF receiver and 20 ps program. This is simulation evidence, not hardware measurement.*
 
-## Figures and evidence
+![Explanatory framework flow; it does not establish external electrical causality or a physical measurement loop](../../docs/assets/framework_architecture.svg)
 
-### `documentation/presentation_materials/virtual_ate/inv_loaded.svg`
+*Figure: Explanatory framework flow; it does not establish external electrical causality or a physical measurement loop.*
 
-Recheck caption, units and eligibility before final export
+## Scientific limitations
 
-## Historical code excerpts
+Scalar TDF links; no external ELN port, calibrated hardware or commercial tester equivalence. Fixed nominal 1.2 V scope. Historical SystemC-AMS source is not included in this public tree.
 
-- `evidence_assets/D05/code_excerpts/ate_7_36.txt` (commit `6f7e968`; exact lines recorded in file).
-- `evidence_assets/D05/code_excerpts/ate_78_85.txt` (commit `6f7e968`; exact lines recorded in file).
+## Reproduction and review
 
-## Failure analysis and limitations
+The linked results are archived evidence and the cited independent audit outputs. They do not imply a fresh historical campaign. Run only the packaged audit scripts whose dependencies and inputs are present; see [reproducibility notes](../../audit/M04_reproduction_status.md) and the [release evidence index](../../audit/README.md).
 
-Scalar TDF links; no external ELN port, calibrated hardware or commercial tester equivalence. Fixed nominal 1.2 V scope.
+## Research relevance
 
-Original failed runs and excluded records remain at their historical paths. See the `m02_closure_report.md`, technical review log and discrepancy register in the audit directory.
-
-## Reproduction
-
-Start from repository root and use the command above only for archived report replay where indicated. Full fresh reproduction requires the documented PDK and native tools. No fresh-environment success is claimed. Historical raw data and simulator logs are not copied into this case study.
-
-## Research finding and proposed ATLab relevance
-
-This case demonstrates a bounded computational capability and identifies a research question for doctoral work. Future extensions are proposals; no specific ATLab equipment, project or collaboration is asserted without an authoritative source.
+This case establishes a bounded computational foundation and a set of testable follow-up questions for doctoral research. Future extensions are proposals; no specific laboratory equipment, collaboration or industrial qualification is asserted.

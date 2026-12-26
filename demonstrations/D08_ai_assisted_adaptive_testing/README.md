@@ -1,72 +1,62 @@
 # D08 — AI-assisted adaptive testing
 
-**Demonstration:** D08 · **Status:** evidence-qualified preliminary research
+**Demonstration:** D08 · evidence-qualified preliminary research
 
 ## Engineering objective and motivation
 
 Allocate a finite SPICE query budget to a fixed candidate pool and score the unqueried panel after fitting.
 
-## Electrical operating principle and formulation
+## Electrical principle and formulation
 
-Fixed Matérn 5/2 GP; UCB=μ+βσ and Straddle=βσ−|μ|. Query reduction=1−calls/pool size.
+$$\operatorname{UCB}(x)=\mu(x)+\beta\sigma(x),\qquad \operatorname{Straddle}(x)=\beta\sigma(x)-|\mu(x)|$$
 
-## Actual implementation and design artifacts
+Reported query-count reduction is relative to the stated finite pool and includes the audit calls in the qualified denominator; it is not a general runtime claim.
 
-WP06 pool/oracle, WP07 query, prediction and score CSV files; fixed seeds, kernel and budget.
+## Published implementation boundary
 
-Implementation source paths:
-- `scripts/wp06/search.py`
-- `scripts/wp06/campaign.py`
-- `scripts/wp07/evaluate.py`
+The repository contains the native/evidence artifacts linked below and the independent audit code where listed. It does not include the complete historical WP01–WP07 C++/SystemC-AMS source tree. Historical source locations are provenance records, not accessible code links. See [source availability](../../docs/source_availability.md).
 
-Native schematic/layout paths:
-- `` — NOT_APPLICABLE
+## Native design, configuration and evidence files
 
-Electrical networks:
-- ``
+- [scores.csv](../../results/runs/wp06_20261215T0712Z/report/scores.csv)
+- [predictions.csv](../../results/runs/wp06_20261215T0712Z/report/predictions.csv)
+- [trajectory.csv](../../results/runs/wp06_20261215T0712Z/report/trajectory.csv)
+- [scores.csv](../../results/runs/wp07_20261215T0724Z/report/scores.csv)
+- [predictions.csv](../../results/runs/wp07_20261215T0724Z/report/predictions.csv)
+- [search.svg](../../documentation/presentation_materials/intelligent_testing/search.svg)
+- [benchmark.svg](../../documentation/presentation_materials/validation/benchmark.svg)
+- [m02_search_confusion_recount.json](../../audit/m02_search_confusion_recount.json)
+- [m02_search_audit.py](../../research_publication_v1/scripts/m02_search_audit.py)
 
-## Configurations and acceptance criteria
+## Verified result
 
-Use the archived configurations and frozen acceptance criteria below. Available command lines are replay instructions; this publication preparation did not rerun the historical campaign. A command is not evidence of fresh-environment reproducibility.
+Independent recount matches 750 predictions and 85 confusion groups. Per seed, observed positives found were 6/6 timing and 2/2 protected-current, with false positives. Qualified query reductions including shared audit calls are 38.89% timing and 21.43% current.
 
-- `Makefile` — make wp06_test WP06_RUN=results/runs/wp06_20261215T0712Z; make wp07_test WP07_RUN=results/runs/wp07_20261215T0724Z
-- `results/runs/wp06_20261215T0712Z/report/scores.csv`
-- `results/runs/wp07_20261215T0724Z/report/scores.csv`
-- `documentation/wp06.md`
-- `documentation/wp07.md`
+| Target | Observed positives found | Query reduction, including audit calls | Qualification |
+|---|---:|---:|---|
+| Timing | 6/6 per seed | 38.89% | finite shared panel; false positives remain |
+| Protected current | 2/2 per seed | 21.43% | finite shared panel; false positives remain |
 
-## Verified results
+[Search audit](../../audit/m02_search_confusion_recount.json) · [audit script](../../research_publication_v1/scripts/m02_search_audit.py) · [WP06 scores](../../results/runs/wp06_20261215T0712Z/report/scores.csv) · [WP07 scores](../../results/runs/wp07_20261215T0724Z/report/scores.csv) · [claims C003/C007/C020/C024](../../audit/claim_registry.csv).
 
-750 predictions and 85 confusion groups match archived arithmetic. Per seed, observed positives found are 6/6 timing and 2/2 current; false positives remain. With shared audit calls, reductions are 38.89% and 21.43%.
+## Figures and visual evidence
 
-Claim registry entries:
-- **C003 — TABLE_RECOMPUTED:** Adaptive protected-current pre-audit query reduction is 37.5 percent Qualification: Independent full audit adds 6 calls and reduces fraction to 21.43 percent; timing costs differ Remaining: No general runtime advantage or population-level speed claim
-- **C007 — TABLE_RECOMPUTED:** Adaptive classified all observed positives in the independent WP07 panel Qualification: Finite shared panel only; six timing and two current positives per seed; 95 percent binomial lower bounds 0.541 and 0.158; false positives remain Remaining: Small panel and dependent seeds do not establish population recall
-- **C020 — TABLE_RECOMPUTED:** One archived adaptive access GP posterior and third UCB choice match independent Cholesky computation Qualification: One path and one seed only; panel labels not used in fit Remaining: Does not establish uncertainty calibration or population-level predictive validity
-- **C024 — TABLE_RECOMPUTED:** Observed adaptive search call-count reductions with calibration and shared audit denominators Qualification: Optimizer and calibration AMS time included in serial_s; build and model construction excluded Remaining: No general runtime advantage established
+![Archived finite-pool adaptive-search trajectory for the documented TT operating slice; one trajectory is illustrative of the recorded run, not population performance](../../documentation/presentation_materials/intelligent_testing/search.svg)
 
-## Figures and evidence
+*Figure: Archived finite-pool adaptive-search trajectory for the documented TT operating slice; one trajectory is illustrative of the recorded run, not population performance.*
 
-### `documentation/presentation_materials/validation/benchmark.svg`
+![Five-seed finite-panel recall, precision and serial-time accounting; shared audit calls are included in the qualified call reduction](../../documentation/presentation_materials/validation/benchmark.svg)
 
-Recheck caption, units and eligibility before final export
+*Figure: Five-seed finite-panel recall, precision and serial-time accounting; shared audit calls are included in the qualified call reduction.*
 
-## Historical code excerpts
+## Scientific limitations
 
-- `evidence_assets/D08/code_excerpts/search_9_11.txt` (commit `6f7e968`; exact lines recorded in file).
-- `evidence_assets/D08/code_excerpts/search_58_89.txt` (commit `6f7e968`; exact lines recorded in file).
-- `evidence_assets/D08/code_excerpts/evaluate_51_101.txt` (commit `6f7e968`; exact lines recorded in file).
+Shared, finite TT panel; lower recall bounds are approximately 0.541 and 0.158. GP uncertainty is not calibrated; seeds are dependent. No policy-level runtime advantage or population-level recall is established.
 
-## Failure analysis and limitations
+## Reproduction and review
 
-Small shared finite TT panel, 95% lower recall bounds ≈0.541/0.158; uncertainty not calibrated. No policy-level runtime advantage demonstrated.
+The linked results are archived evidence and the cited independent audit outputs. They do not imply a fresh historical campaign. Run only the packaged audit scripts whose dependencies and inputs are present; see [reproducibility notes](../../audit/M04_reproduction_status.md) and the [release evidence index](../../audit/README.md).
 
-Original failed runs and excluded records remain at their historical paths. See the `m02_closure_report.md`, technical review log and discrepancy register in the audit directory.
+## Research relevance
 
-## Reproduction
-
-Start from repository root and use the command above only for archived report replay where indicated. Full fresh reproduction requires the documented PDK and native tools. No fresh-environment success is claimed. Historical raw data and simulator logs are not copied into this case study.
-
-## Research finding and proposed ATLab relevance
-
-This case demonstrates a bounded computational capability and identifies a research question for doctoral work. Future extensions are proposals; no specific ATLab equipment, project or collaboration is asserted without an authoritative source.
+This case establishes a bounded computational foundation and a set of testable follow-up questions for doctoral research. Future extensions are proposals; no specific laboratory equipment, collaboration or industrial qualification is asserted.

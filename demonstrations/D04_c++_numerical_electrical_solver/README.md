@@ -1,70 +1,55 @@
 # D04 — C++ numerical electrical solver
 
-**Demonstration:** D04 · **Status:** evidence-qualified preliminary research
+**Demonstration:** D04 · evidence-qualified preliminary research
 
 ## Engineering objective and motivation
 
 Solve transient electrical behavior with nonlinear terminal devices and extracted linear networks.
 
-## Electrical operating principle and formulation
+## Electrical principle and formulation
 
-Backward Euler RL companion: iₙ=[vᵢ,ₙ−vⱼ,ₙ+(L/Δt)iₙ₋₁]/(R+L/Δt). Eliminate interior linear nodes by Schur complement, solve retained KCL with Newton, reconstruct interior state.
+$$i_n=\frac{v_{i,n}-v_{j,n}+(L/\Delta t)i_{n-1}}{R+L/\Delta t}$$
 
-## Actual implementation and design artifacts
+The implementation description uses backward-Euler companion stamping, Schur elimination of interior linear nodes, Newton iteration on retained-node KCL, and reconstruction. The C++ implementation source itself is not present in this public tree.
 
-`src/wp04/network.hpp`; archived topology and config are linked in the manifest.
+## Published implementation boundary
 
-Implementation source paths:
-- `src/wp04/network.hpp`
-- `src/wp04/grid_test.cpp`
-- `src/wp04/main.cpp`
+The repository contains the native/evidence artifacts linked below and the independent audit code where listed. It does not include the complete historical WP01–WP07 C++/SystemC-AMS source tree. Historical source locations are provenance records, not accessible code links. See [source availability](../../docs/source_availability.md).
 
-Native schematic/layout paths:
-- `` — NOT_APPLICABLE
+## Native design, configuration and evidence files
 
-Electrical networks:
-- `results/runs/wp04_20261215T064240Z/case019/network`
+- [network](../../results/runs/wp04_20261215T064240Z/case019/network)
+- [cases.json](../../results/runs/wp04_20261215T064240Z/cases.json)
+- [accuracy.csv](../../results/runs/wp04_20261215T064240Z/reports/accuracy.csv)
+- [m02_inductor_endpoint_scope.json](../../audit/m02_inductor_endpoint_scope.json)
+- [M04_reproduction_status.md](../../audit/M04_reproduction_status.md)
+- [solver_flow.svg](../../docs/assets/solver_flow.svg)
+- [m02_wp04_waveform_audit.py](../../research_publication_v1/scripts/m02_wp04_waveform_audit.py)
 
-## Configurations and acceptance criteria
+## Verified result
 
-Use the archived configurations and frozen acceptance criteria below. Available command lines are replay instructions; this publication preparation did not rerun the historical campaign. A command is not evidence of fresh-environment reproducibility.
+Synthetic retained-endpoint RC/RLC states match an independent backward-Euler solution within 2.22×10⁻¹⁶. All 303 archived inductor branches in the reviewed networks use retained endpoints.
 
-- `Makefile` — make wp04_test WP04_RUN=results/runs/wp04_20261215T064240Z
-- `results/runs/wp04_20261215T064240Z/case019/M3/log`
-- `results/runs/wp04_20261215T064240Z/reports/convergence.csv`
-- `research_publication_v1/tests/synthetic_solver/interior_lead_failure.log`
-- `documentation/wp04.md`
-- `documentation/wp07.md`
+[Inductor endpoint scope](../../audit/m02_inductor_endpoint_scope.json) · [M04 reproduction record](../../audit/M04_reproduction_status.md) · [WP04 audit](../../research_publication_v1/scripts/m02_wp04_waveform_audit.py) · [claims C015 and C023](../../audit/claim_registry.csv).
 
-## Verified results
+## Figures and visual evidence
 
-Synthetic retained-endpoint RC/RLC check matches independent nodal equations within 2.22×10⁻¹⁶. All 303 archived inductor branches have retained endpoints.
+![Explanatory solver-flow diagram, not a measured result](../../docs/assets/solver_flow.svg)
 
-Claim registry entries:
-- **C015 — REPRODUCED:** Supported retained-endpoint synthetic RC and RLC solver states match independent backward-Euler nodal equations Qualification: Synthetic numerical test separate from SG13G2 campaigns Remaining: Interior-node inductor endpoint abort preserved; nonlinear Newton not tested
-- **C023 — SOURCE_VERIFIED:** No archived WP04-WP07 or WP05 demo network uses an unsupported interior-node inductor endpoint Qualification: Synthetic interior-node lead still aborts and must be disclosed Remaining: Arbitrary user-supplied topology remains unsupported
+*Figure: Explanatory solver-flow diagram, not a measured result. It records the reported unsupported interior-node inductor endpoint limitation.*
 
-## Figures and evidence
+![Archived numerical/convergence figure from the digital-twin evidence; see the linked data and audit context before interpreting](../../results/figures/D04_cycles.svg)
 
-### `documentation/presentation_materials/digital_twins/cycles.svg`
+*Figure: Archived numerical/convergence figure from the digital-twin evidence; see the linked data and audit context before interpreting.*
 
-Recheck caption, units and eligibility before final export
+## Scientific limitations
 
-## Historical code excerpts
+The preserved synthetic interior-node inductor test aborts. Backward Euler is numerically dissipative; broad nonlinear convergence and arbitrary topologies are not verified. This repository does not contain the historical C++ source, so no source link is claimed.
 
-- `evidence_assets/D04/code_excerpts/network_72_92.txt` (commit `6f7e968`; exact lines recorded in file).
-- `evidence_assets/D04/code_excerpts/network_121_173.txt` (commit `6f7e968`; exact lines recorded in file).
+## Reproduction and review
 
-## Failure analysis and limitations
+The linked results are archived evidence and the cited independent audit outputs. They do not imply a fresh historical campaign. Run only the packaged audit scripts whose dependencies and inputs are present; see [reproducibility notes](../../audit/M04_reproduction_status.md) and the [release evidence index](../../audit/README.md).
 
-Synthetic interior-endpoint inductor abort preserved. Backward-Euler damping and protected-current peak discrepancies remain; no broad conditioning or nonlinear synthetic proof.
+## Research relevance
 
-Original failed runs and excluded records remain at their historical paths. See the `m02_closure_report.md`, technical review log and discrepancy register in the audit directory.
-
-## Reproduction
-
-Start from repository root and use the command above only for archived report replay where indicated. Full fresh reproduction requires the documented PDK and native tools. No fresh-environment success is claimed. Historical raw data and simulator logs are not copied into this case study.
-
-## Research finding and proposed ATLab relevance
-
-This case demonstrates a bounded computational capability and identifies a research question for doctoral work. Future extensions are proposals; no specific ATLab equipment, project or collaboration is asserted without an authoritative source.
+This case establishes a bounded computational foundation and a set of testable follow-up questions for doctoral research. Future extensions are proposals; no specific laboratory equipment, collaboration or industrial qualification is asserted.

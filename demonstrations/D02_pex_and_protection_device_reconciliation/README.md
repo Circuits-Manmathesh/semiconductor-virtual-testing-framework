@@ -1,80 +1,62 @@
 # D02 — PEX and protection-device reconciliation
 
-**Demonstration:** D02 · **Status:** evidence-qualified preliminary research
+**Demonstration:** D02 · evidence-qualified preliminary research
 
 ## Engineering objective and motivation
 
 Preserve the interconnect network while adding installed protection-device models at physically identified terminals.
 
-## Electrical operating principle and formulation
+## Electrical principle and formulation
 
-For the resistor-only network, solve L v = b with a 1 A terminal injection; effective path resistance is Vterminal/1 A. At 1 MHz, incremental capacitance uses −Im(I)/(2πf).
+$$L\mathbf v=\mathbf b,\qquad R_{\mathrm{eff}}=\frac{V_{\mathrm{terminal}}}{I_{\mathrm{test}}},\qquad C_{\mathrm{inc}}=-\frac{\operatorname{Im}(I)}{2\pi f}$$
 
-## Actual implementation and design artifacts
+The terminal resistance solve is structural/resistive. The incremental capacitance comparison is component-level and does not validate a field solution.
 
-Original Magic RC, WP03C hybrid SPICE networks, eight protection instances, 24 terminal records and mapping JSON.
+## Published implementation boundary
 
-Implementation source paths:
-- `scripts/wp03c/discover.py`
-- `scripts/wp03c/magic_adapter.py`
-- `scripts/wp03c/reconcile.py`
-- `scripts/wp03c/terminal_resistance.py`
-- `scripts/wp03c/capacitance.py`
+The repository contains the native/evidence artifacts linked below and the independent audit code where listed. It does not include the complete historical WP01–WP07 C++/SystemC-AMS source tree. Historical source locations are provenance records, not accessible code links. See [source availability](../../docs/source_availability.md).
 
-Native schematic/layout paths:
-- `design/wp03/access/inverter_access.gds` — AVAILABLE_AUDIT_PENDING
-- `design/wp03/access/output_driver_access.gds` — AVAILABLE_AUDIT_PENDING
-- `design/wp03/integration/research_testchip.gds` — AVAILABLE_AUDIT_PENDING
+## Native design, configuration and evidence files
 
-Electrical networks:
-- `results/runs/wp03c_20261214T153000Z/reconciled/research_testchip_hybrid.spice`
-- `results/runs/wp03c_20261214T153000Z/inverter_access/reconciled/inverter_access_hybrid.spice`
-- `results/runs/wp03c_20261214T153000Z/reconciled/mapping.json`
+- [inverter_rc.spice](../../design/wp03/cores/inverter/inverter_rc.spice)
+- [output_driver_rc.spice](../../design/wp03/cores/output_driver/output_driver_rc.spice)
+- [research_testchip_hybrid.spice](../../results/runs/wp03c_20261214T153000Z/reconciled/research_testchip_hybrid.spice)
+- [mapping.json](../../results/runs/wp03c_20261214T153000Z/reconciled/mapping.json)
+- [terminal_resistance.json](../../results/runs/wp03c_20261214T153000Z/reconciled/terminal_resistance.json)
+- [m02_pex_reconciliation.json](../../audit/m02_pex_reconciliation.json)
+- [m02_pex_audit.py](../../research_publication_v1/scripts/m02_pex_audit.py)
+- [wp03c_terminal_mapping.csv](../../documentation/presentation_materials/physical_design/wp03c_terminal_mapping.csv)
 
-## Configurations and acceptance criteria
+## Verified result
 
-Use the archived configurations and frozen acceptance criteria below. Available command lines are replay instructions; this publication preparation did not rerun the historical campaign. A command is not evidence of fresh-environment reproducibility.
+Eight protection devices map to 24 terminals. Independent resistor-network solution spans 28.145909–45.995306 Ω. Three reverse-bias component capacitance comparisons agree within 0.072376%.
 
-- `Makefile` — make wp03c_test; make wp03c_handoff
-- `results/runs/wp03c_20261214T153000Z/reconciled/mapping.json`
-- `results/runs/wp03c_20261214T153000Z/reconciled/terminal_resistance.json`
-- `documentation/wp03c.md`
+| Quantity | Independently verified value | Qualification |
+|---|---:|---|
+| Protection instances / terminals | 8 / 24 | mapping and hybrid network |
+| Effective terminal resistance | 28.145909–45.995306 Ω | resistor graph only |
+| Reverse-bias capacitance-pair difference | ≤0.072376% | three component checks; no field-solver calibration |
 
-## Verified results
+[PEX audit](../../audit/m02_pex_reconciliation.json) · [mapping](../../results/runs/wp03c_20261214T153000Z/reconciled/mapping.json) · [audit script](../../research_publication_v1/scripts/m02_pex_audit.py) · [claims C010, C012, C013, C022](../../audit/claim_registry.csv).
 
-Independent solve matches all 24 paths: 28.145909–45.995306 Ω. Three reverse-bias model-pair checks differ by at most 0.072376%.
+## Figures and visual evidence
 
-Claim registry entries:
-- **C010 — SOURCE_VERIFIED:** Selected intrinsic inverter extracted network contains 43 resistors 14 capacitors and two MOS fingers Qualification: Capacitor elements sum to 3.16345 fF as inventory only Remaining: Coupling terms cannot be treated as one grounded receiver load
-- **C012 — RAW_VERIFIED:** All 24 recovered protection terminals have finite external resistor paths Qualification: Topology and resistor arithmetic only; original 16 of 24 failed probe retained Remaining: Floating-fill and ESD accuracy not established
-- **C013 — RAW_VERIFIED:** Three reverse-bias incremental protection capacitance checks agree with isolated model pair Qualification: Component-level nonduplication check only Remaining: No field-solver fill calibration or ESD transient qualification
-- **C022 — SOURCE_VERIFIED:** Eight protection devices and 24 terminals match archived mapping and hybrid netlist Qualification: Original failed 16/24 probe attempt retained; final 24-path resistance checked separately Remaining: No ESD transient qualification or field-solver calibration
+![Effective resistor-path resistance from each of 24 recovered protection terminals to the die port; no ESD transient or field-solver claim](../../documentation/presentation_materials/physical_design/wp03c_terminal_resistance.svg)
 
-## Figures and evidence
+*Figure: Effective resistor-path resistance from each of 24 recovered protection terminals to the die port; no ESD transient or field-solver claim.*
 
-### `documentation/presentation_materials/physical_design/wp03c_terminal_resistance.svg`
+![Archived 1 MHz extracted capacitance comparison for access and die structures; capacitance ownership remains qualified](../../documentation/presentation_materials/physical_design/wp03c_fill_capacitance.svg)
 
-Recheck caption, units and eligibility before final export
+*Figure: Archived 1 MHz extracted capacitance comparison for access and die structures; capacitance ownership remains qualified.*
 
-### `documentation/presentation_materials/physical_design/wp03c_fill_capacitance.svg`
+## Scientific limitations
 
-Recheck caption, units and eligibility before final export
+The original 16/24 probe failure is preserved. Structural reconciliation does not establish extraction accuracy, floating-fill field accuracy, dynamic ESD behavior, or foundry qualification.
 
-## Historical code excerpts
+## Reproduction and review
 
-- `evidence_assets/D02/code_excerpts/reconcile_77_106.txt` (commit `6f7e968`; exact lines recorded in file).
-- `evidence_assets/D02/code_excerpts/terminal_resistance_1_45.txt` (commit `6f7e968`; exact lines recorded in file).
+The linked results are archived evidence and the cited independent audit outputs. They do not imply a fresh historical campaign. Run only the packaged audit scripts whose dependencies and inputs are present; see [reproducibility notes](../../audit/M04_reproduction_status.md) and the [release evidence index](../../audit/README.md).
 
-## Failure analysis and limitations
+## Research relevance
 
-The original 16/24 probe failure remains. This does not establish field-solver fill accuracy, dynamic ESD response or foundry qualification.
-
-Original failed runs and excluded records remain at their historical paths. See the `m02_closure_report.md`, technical review log and discrepancy register in the audit directory.
-
-## Reproduction
-
-Start from repository root and use the command above only for archived report replay where indicated. Full fresh reproduction requires the documented PDK and native tools. No fresh-environment success is claimed. Historical raw data and simulator logs are not copied into this case study.
-
-## Research finding and proposed ATLab relevance
-
-This case demonstrates a bounded computational capability and identifies a research question for doctoral work. Future extensions are proposals; no specific ATLab equipment, project or collaboration is asserted without an authoritative source.
+This case establishes a bounded computational foundation and a set of testable follow-up questions for doctoral research. Future extensions are proposals; no specific laboratory equipment, collaboration or industrial qualification is asserted.

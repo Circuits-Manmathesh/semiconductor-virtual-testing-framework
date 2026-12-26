@@ -1,76 +1,66 @@
 # D07 — Multi-fidelity model verification
 
-**Demonstration:** D07 · **Status:** evidence-qualified preliminary research
+**Demonstration:** D07 · evidence-qualified preliminary research
 
 ## Engineering objective and motivation
 
 Compare logic-only, simplified and physics-aware twins against transistor-level reference waveforms.
 
-## Electrical operating principle and formulation
+## Electrical principle and formulation
 
-Each error is 100|m_twin/m_SPICE−1|; output RMS is time-weighted after SPICE interpolation. Six thresholds are 5% for output RMS, delay, transition, settling, signed energy and peak current.
+$$\epsilon_m=100\left|\frac{x_{\mathrm{twin},m}}{x_{\mathrm{SPICE},m}}-1\right|\%$$
 
-## Actual implementation and design artifacts
+The six-metric acceptance threshold is 5% for each metric. RMS is time-weighted after SPICE interpolation; incomplete waveforms are retained and classified rather than silently filled.
 
-WP04 cases and M0–M3 waves; separate WP07 full-fixture SPICE/AMS comparison.
+## Published implementation boundary
 
-Implementation source paths:
-- `scripts/wp04/run.py`
-- `scripts/wp04/report.py`
-- `scripts/wp07/report.py`
-- `scripts/wp07/evaluate.py`
+The repository contains the native/evidence artifacts linked below and the independent audit code where listed. It does not include the complete historical WP01–WP07 C++/SystemC-AMS source tree. Historical source locations are provenance records, not accessible code links. See [source availability](../../docs/source_availability.md).
 
-Native schematic/layout paths:
-- `` — NOT_APPLICABLE
+## Native design, configuration and evidence files
 
-Electrical networks:
-- `results/runs/wp04_20261215T064240Z/case019/network`
-- `results/runs/wp07_20261215T0724Z/config.json`
+- [index.csv](../../results/reference_evidence/wp04_waveforms/index.csv)
+- [m02_wp04_waveform_metrics.csv](../../audit/m02_wp04_waveform_metrics.csv)
+- [m02_wp04_waveform_summary.json](../../audit/m02_wp04_waveform_summary.json)
+- [accuracy.csv](../../results/runs/wp04_20261215T064240Z/reports/accuracy.csv)
+- [correlation.csv](../../results/runs/wp07_20261215T0724Z/report/correlation/correlation.csv)
+- [panel.csv](../../results/runs/wp07_20261215T0724Z/report/panel.csv)
+- [m02_wp04_waveform_audit.py](../../research_publication_v1/scripts/m02_wp04_waveform_audit.py)
+- [m02_wp07_correlation_recount.csv](../../audit/m02_wp07_correlation_recount.csv)
 
-## Configurations and acceptance criteria
+## Verified result
 
-Use the archived configurations and frozen acceptance criteria below. Available command lines are replay instructions; this publication preparation did not rerun the historical campaign. A command is not evidence of fresh-environment reproducibility.
+WP04 independent audit covers 86 conditions and 258 M1–M3 comparisons. M3 passes all six limits for 50/50 calibration, 18/18 validation and 18/18 held-out cases. M2 passes 17/50, 5/18 and 1/18. M1 has zero all-six passes and 11 incomplete settling records.
 
-- `Makefile` — make wp04_report WP04_RUN=results/runs/wp04_20261215T064240Z WP04_OUT=build/wp04_publication_review; make wp07_test WP07_RUN=results/runs/wp07_20261215T0724Z
-- `results/runs/wp04_20261215T064240Z/reports/accuracy.csv`
-- `results/runs/wp07_20261215T0724Z/report/panel.csv`
-- `results/runs/wp07_20261215T0724Z/report/correlation/correlation.csv`
-- `documentation/wp07.md`
+| Model | Calibration (50) | Validation (18) | Held-out (18) | Qualification |
+|---|---:|---:|---:|---|
+| M1 | 0 all-six passes | 0 all-six passes | 0 all-six passes | 11 incomplete settling records |
+| M2 | 17 all-six passes | 5 all-six passes | 1 all-six pass | six-metric threshold is 5% per metric |
+| M3 | 50 all-six passes | 18 all-six passes | 18 all-six passes | SPICE correlation only; no silicon validation |
 
-## Verified results
+[WP04 metric audit CSV](../../audit/m02_wp04_waveform_metrics.csv) · [summary](../../audit/m02_wp04_waveform_summary.json) · [wave index](../../results/reference_evidence/wp04_waveforms/index.csv) · [audit script](../../research_publication_v1/scripts/m02_wp04_waveform_audit.py) · [claim registry C002/C008/C016](../../audit/claim_registry.csv).
 
-WP04 M3 passes 50/50 calibration, 18/18 validation and 18/18 held-out. M2 passes 17/50, 5/18, 1/18. M1 passes 0 and has 11 incomplete records. All 258 M1–M3 wave comparisons were independently recalculated.
+## Figures and visual evidence
 
-Claim registry entries:
-- **C002 — RAW_VERIFIED:** M3 met all six recorded 5 percent comparison targets in 86 of 86 selected cases Qualification: 50 calibration, 18 validation, 18 held-out; M1 11 incomplete and zero all-six passes; M2 23 all-six passes Remaining: Circuit-level correlation only; physical terminal charge, body effect and other PVT remain unqualified
-- **C008 — RAW_VERIFIED:** Independent WP07 SPICE panel contains 13 target passes and eight target failures Qualification: Target metrics and labels verified; full multi-metric screens not independently recalculated Remaining: No broader PVT or silicon inference
-- **C016 — RAW_VERIFIED:** All 84 selected WP07 SPICE/AMS correlation values reproduce archived percentages Qualification: Five correlation exclusions retained; this checks four selected metrics per case Remaining: Full WP04 waveform-level six-metric audit remains open
+![Archived SPICE/M0–M3 cycle comparisons at the stated TT, 27 °C, 1](../../documentation/presentation_materials/digital_twins/cycles.svg)
 
-## Figures and evidence
+*Figure: Archived SPICE/M0–M3 cycle comparisons at the stated TT, 27 °C, 1.2 V and load conditions; waveform-level six-metric audit remains the quantitative acceptance source.*
 
-### `documentation/presentation_materials/digital_twins/test_errors.svg`
+![Held-out FF-group median absolute errors](../../documentation/presentation_materials/digital_twins/test_errors.svg)
 
-Recheck caption, units and eligibility before final export
+*Figure: Held-out FF-group median absolute errors. Blank M0 metrics mean unsupported values, not zero error.*
 
-### `documentation/presentation_materials/validation/electrical.svg`
+![Archived WP07 electrical result visual; five correlation exclusions remain and this panel is distinct from the 86-condition WP04 partitions](../../documentation/presentation_materials/validation/electrical.svg)
 
-Recheck caption, units and eligibility before final export
+*Figure: Archived WP07 electrical result visual; five correlation exclusions remain and this panel is distinct from the 86-condition WP04 partitions.*
 
-## Historical code excerpts
+## Scientific limitations
 
-- `evidence_assets/D07/code_excerpts/run_113_145.txt` (commit `6f7e968`; exact lines recorded in file).
-- `evidence_assets/D07/code_excerpts/evaluate_61_101.txt` (commit `6f7e968`; exact lines recorded in file).
+SPICE correlation is not physical silicon validation. Keep calibration, validation and held-out groups separate. Five WP07 exclusions and incomplete M1 records remain explicit.
 
-## Failure analysis and limitations
+## Reproduction and review
 
-Five WP07 correlation exclusions remain. Circuit-level agreement is not physical charge validation or broad PVT evidence.
+The linked results are archived evidence and the cited independent audit outputs. They do not imply a fresh historical campaign. Run only the packaged audit scripts whose dependencies and inputs are present; see [reproducibility notes](../../audit/M04_reproduction_status.md) and the [release evidence index](../../audit/README.md).
 
-Original failed runs and excluded records remain at their historical paths. See the `m02_closure_report.md`, technical review log and discrepancy register in the audit directory.
+## Research relevance
 
-## Reproduction
-
-Start from repository root and use the command above only for archived report replay where indicated. Full fresh reproduction requires the documented PDK and native tools. No fresh-environment success is claimed. Historical raw data and simulator logs are not copied into this case study.
-
-## Research finding and proposed ATLab relevance
-
-This case demonstrates a bounded computational capability and identifies a research question for doctoral work. Future extensions are proposals; no specific ATLab equipment, project or collaboration is asserted without an authoritative source.
+This case establishes a bounded computational foundation and a set of testable follow-up questions for doctoral research. Future extensions are proposals; no specific laboratory equipment, collaboration or industrial qualification is asserted.
