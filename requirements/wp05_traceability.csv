@@ -1,0 +1,11 @@
+requirement,criterion,result,status,artifact
+05-01,Independent TT electrical measurements,7 new ngspice plus 3 cached and 10 AMS cycles,PASS execution,report/measurements.csv
+05-02,Electrical tester budget compliance,6 pass and 4 fail including two incomplete cycles,FAIL,report/measurements.csv
+05-03,Loaded inverter delay <=120 ps and transition <=250 ps,203.689 and 371.207 ps,FAIL,inv_loaded/spice/wave
+05-04,Contact fault delay <=120 ps,300.577 ps and incomplete transitions,FAIL,inv_contact/spice/wave
+05-05,Protected supply peak <=3 mA,3.430 direct and 3.993 loaded mA,FAIL,report/measurements.csv
+05-06,Driver loaded delay <=12000 ps and settling <=40000 ps,1393.39 and 4613.18 ps,PASS,driver_loaded/spice/wave
+05-07,Complete correlation and body restriction,5 eligible and 5 diagnostic,CONDITIONAL,report/wp06.json
+05-08,Delay and signed work refinement <=1%,6/6 within limit,PASS,report/correlation.csv
+05-09,Sampler filter codes and measurement fidelity,No clips and 10.65 to 13.05 ps apparent delay shift,PASS numerical only,final_tests.log
+05-10,Physical qualification,No measured fixture or silicon correlation,UNQUALIFIED,documentation/wp05.md

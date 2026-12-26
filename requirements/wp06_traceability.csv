@@ -1,0 +1,12 @@
+id,criterion,evidence,observed,status
+06-01,Disjoint coordinates and fixed TT,config.json and tests.log,4 calibration 32 pool 16 test,PASS
+06-02,Use only correlated anchors with body and charge guards,report/anchors.csv,5 eligible including 3 historical,PASS
+06-03,Protected new M3 peak error <=5%,report/validation/correlation.csv,8.36% and 8.35% rejected,FAIL
+06-04,SPICE confirmation of search and held-out labels,report/oracle.csv,52 valid target observations including 12 incomplete settling,PASS
+06-05,Primary mean held-out recall >=95%,report/summary.csv,97.14% timing and 100% current,PASS
+06-06,Primary timing SPICE reduction >=50%,report/scores.csv,50% excluding audit,PASS
+06-07,Primary current SPICE reduction >=50%,report/scores.csv,12.5% excluding audit,FAIL
+06-08,Matched baselines and cost control,report/trajectory.csv,70 replays across five seeds,PASS
+06-09,Closest opposing test timing signs stable,refinement/comparison.csv,2 of 2 unchanged,PASS
+06-10,Archive replay and frozen designs,integrity.log,7 tables and 17 design hashes,PASS
+06-11,Foundry reliability,documentation/wp06.md,no supporting qualification,UNQUALIFIED

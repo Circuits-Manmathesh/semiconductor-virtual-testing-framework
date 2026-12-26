@@ -1,0 +1,34 @@
+{
+  "cores": [
+    {
+      "dut": "inverter",
+      "schematic_devices": 2,
+      "lvs_devices": 2,
+      "pex_finger_records": 2,
+      "maximum_printed_width_difference_um": 0.0,
+      "source": "design/inverter/spice/inverter.spice",
+      "lvs": "results/runs/wp03_20261214T140751_928322729Z/core_selected/inverter/lvs/inverter_extracted.cir",
+      "pex": "design/wp03/cores/inverter/inverter_rc.spice",
+      "status": "CONNECTIVITY_MATCH_WITH_WIDTH_ROUNDING"
+    },
+    {
+      "dut": "output_driver",
+      "schematic_devices": 8,
+      "lvs_devices": 8,
+      "pex_finger_records": 12,
+      "maximum_printed_width_difference_um": 0.009999999999999787,
+      "source": "design/output_driver/spice/output_driver.spice",
+      "lvs": "results/runs/wp03_20261214T140751_928322729Z/core_selected/output_driver/lvs_cdl/output_driver_extracted.cir",
+      "pex": "design/wp03/cores/output_driver/output_driver_rc.spice",
+      "status": "CONNECTIVITY_MATCH_WITH_WIDTH_ROUNDING"
+    }
+  ],
+  "protection": {
+    "devices": 8,
+    "terminal_records": 24,
+    "max_probe_location_error_nm": 0.0,
+    "source": "results/runs/wp03c_20261214T153000Z/reconciled/mapping.json",
+    "hybrid": "results/runs/wp03c_20261214T153000Z/reconciled/research_testchip_hybrid.spice"
+  },
+  "scope": "Independent netlist graph comparison plus archived LVS and probe mapping; no fresh layout extraction or field-solver validation"
+}

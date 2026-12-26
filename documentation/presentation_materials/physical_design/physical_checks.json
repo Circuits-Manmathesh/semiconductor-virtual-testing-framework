@@ -1,0 +1,301 @@
+{
+  "inverter": {
+    "pins": {
+      "VIN": [
+        10,
+        -1550,
+        2300
+      ],
+      "VOUT": [
+        10,
+        1560,
+        2300
+      ],
+      "VSS": [
+        8,
+        -900,
+        -1400
+      ],
+      "VDD": [
+        8,
+        -900,
+        7300
+      ]
+    },
+    "bbox_nm": [
+      -3580,
+      -3635,
+      6060,
+      9480
+    ],
+    "area_um2": 126.4286,
+    "widths": [
+      {
+        "gate": "VIN",
+        "kind": "p",
+        "requested_nm": 2100,
+        "geometry_nm": 2100,
+        "fingers": 1
+      },
+      {
+        "gate": "VIN",
+        "kind": "n",
+        "requested_nm": 1000,
+        "geometry_nm": 1000,
+        "fingers": 1
+      }
+    ],
+    "drc_markers": 9,
+    "non_density_markers": 0,
+    "categories": {
+      "AFil.g": 1,
+      "GFil.g": 1,
+      "M1.j": 1,
+      "M2.j": 1,
+      "M3.j": 1,
+      "M4.j": 1,
+      "M5.j": 1,
+      "TM1.c": 1,
+      "TM2.c": 1
+    },
+    "lvs": "PASS",
+    "pex_port_order": [
+      "VIN",
+      "VOUT",
+      "VDD",
+      "VSS"
+    ],
+    "pex_resistors": 43,
+    "pex_capacitors": 14,
+    "pex_zero_capacitance": 0,
+    "pex_total_c_ff": 3.16345,
+    "pex_mos_fingers": 2,
+    "pex_esd_devices": 0,
+    "expected_esd_devices": 0,
+    "pex_status": "RC_INVENTORY"
+  },
+  "output_driver": {
+    "pins": {
+      "VIN": [
+        10,
+        -1550,
+        6220
+      ],
+      "VOUT": [
+        10,
+        19020,
+        6220
+      ],
+      "VSS": [
+        8,
+        -900,
+        -1400
+      ],
+      "VDD": [
+        8,
+        -900,
+        15810
+      ]
+    },
+    "bbox_nm": [
+      -3895,
+      -4040,
+      23025,
+      18395
+    ],
+    "area_um2": 603.9502,
+    "widths": [
+      {
+        "gate": "VIN",
+        "kind": "n",
+        "requested_nm": 500,
+        "geometry_nm": 500,
+        "fingers": 1
+      },
+      {
+        "gate": "VIN",
+        "kind": "p",
+        "requested_nm": 720,
+        "geometry_nm": 720,
+        "fingers": 1
+      },
+      {
+        "gate": "N1",
+        "kind": "n",
+        "requested_nm": 1617,
+        "geometry_nm": 1610,
+        "fingers": 1
+      },
+      {
+        "gate": "N1",
+        "kind": "p",
+        "requested_nm": 2328,
+        "geometry_nm": 2320,
+        "fingers": 1
+      },
+      {
+        "gate": "N2",
+        "kind": "n",
+        "requested_nm": 4021,
+        "geometry_nm": 4020,
+        "fingers": 1
+      },
+      {
+        "gate": "N2",
+        "kind": "p",
+        "requested_nm": 5790,
+        "geometry_nm": 5790,
+        "fingers": 1
+      },
+      {
+        "gate": "N3",
+        "kind": "n",
+        "requested_nm": 10000,
+        "geometry_nm": 9990,
+        "fingers": 3
+      },
+      {
+        "gate": "N3",
+        "kind": "p",
+        "requested_nm": 14400,
+        "geometry_nm": 14400,
+        "fingers": 3
+      }
+    ],
+    "drc_markers": 9,
+    "non_density_markers": 0,
+    "categories": {
+      "AFil.g": 1,
+      "GFil.g": 1,
+      "M1.j": 1,
+      "M2.j": 1,
+      "M3.j": 1,
+      "M4.j": 1,
+      "M5.j": 1,
+      "TM1.c": 1,
+      "TM2.c": 1
+    },
+    "lvs": "PASS",
+    "pex_port_order": [
+      "VIN",
+      "VOUT",
+      "VDD",
+      "VSS"
+    ],
+    "pex_resistors": 224,
+    "pex_capacitors": 50,
+    "pex_zero_capacitance": 0,
+    "pex_total_c_ff": 14.618090000000002,
+    "pex_mos_fingers": 12,
+    "pex_esd_devices": 0,
+    "expected_esd_devices": 0,
+    "pex_status": "RC_INVENTORY"
+  },
+  "inverter_access": {
+    "bbox_nm": [
+      -198000,
+      -40000,
+      220000,
+      226600
+    ],
+    "area_um2": 111438.8,
+    "drc_markers": 9,
+    "non_density_markers": 0,
+    "categories": {
+      "AFil.g": 1,
+      "GFil.g": 1,
+      "M1.j": 1,
+      "M2.j": 1,
+      "M3.j": 1,
+      "M4.j": 1,
+      "M5.j": 1,
+      "TM1.c": 1,
+      "TM2.c": 1
+    },
+    "lvs": "PASS",
+    "pex_port_order": [
+      "VIN",
+      "VOUT",
+      "VDD",
+      "VSS"
+    ],
+    "pex_resistors": 6499,
+    "pex_capacitors": 2114,
+    "pex_zero_capacitance": 246,
+    "pex_total_c_ff": 468.50929,
+    "pex_mos_fingers": 2,
+    "pex_esd_devices": 0,
+    "expected_esd_devices": 4,
+    "pex_status": "PARTIAL",
+    "pex_core_rc_connectivity": "PASS"
+  },
+  "output_driver_access": {
+    "bbox_nm": [
+      -198000,
+      -40000,
+      220000,
+      226600
+    ],
+    "area_um2": 111438.8,
+    "drc_markers": 9,
+    "non_density_markers": 0,
+    "categories": {
+      "AFil.g": 1,
+      "GFil.g": 1,
+      "M1.j": 1,
+      "M2.j": 1,
+      "M3.j": 1,
+      "M4.j": 1,
+      "M5.j": 1,
+      "TM1.c": 1,
+      "TM2.c": 1
+    },
+    "lvs": "PASS",
+    "pex_port_order": [
+      "VIN",
+      "VOUT",
+      "VDD",
+      "VSS"
+    ],
+    "pex_resistors": 6575,
+    "pex_capacitors": 2153,
+    "pex_zero_capacitance": 250,
+    "pex_total_c_ff": 469.35311999999993,
+    "pex_mos_fingers": 12,
+    "pex_esd_devices": 0,
+    "expected_esd_devices": 4,
+    "pex_status": "PARTIAL",
+    "pex_core_rc_connectivity": "PASS"
+  },
+  "research_testchip": {
+    "bbox_nm": [
+      -290000,
+      -142000,
+      840000,
+      348000
+    ],
+    "area_um2": 553700.0,
+    "drc_markers": 0,
+    "non_density_markers": 0,
+    "categories": {},
+    "lvs": "PASS",
+    "pex_port_order": [
+      "INV_VIN",
+      "INV_VOUT",
+      "INV_VDD",
+      "DRV_VIN",
+      "DRV_VOUT",
+      "DRV_VDD",
+      "VSS"
+    ],
+    "pex_resistors": 13037,
+    "pex_capacitors": 4295,
+    "pex_zero_capacitance": 496,
+    "pex_total_c_ff": 5941.535349999999,
+    "pex_mos_fingers": 14,
+    "pex_esd_devices": 0,
+    "expected_esd_devices": 8,
+    "pex_status": "PARTIAL",
+    "pex_core_rc_connectivity": "PASS"
+  }
+}

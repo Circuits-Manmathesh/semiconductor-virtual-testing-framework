@@ -1,0 +1,5 @@
+Copyright 2026 Manmathesh Mishra
+
+Project-owned source code, documentation, figures and research artifacts in this repository are licensed under the Apache License, Version 2.0, unless a file-level entry in audit/licensing_manifest.csv identifies an applicable third-party provenance or term.
+
+Some project design and simulation artifacts were produced using the IHP SG13G2 Open Source PDK. The PDK source itself is not distributed here. The PDK root LICENSE at the historical revision e8fba183eb8f40bbbb7319eecab7d68d040da51d identifies Apache License 2.0 and Copyright 2025 IHP PDK Authors. See THIRD_PARTY_NOTICES.md for source and scope.

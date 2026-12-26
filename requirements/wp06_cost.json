@@ -1,0 +1,6 @@
+{
+  "scope": "Secondary cost sensitivity declared before scoring, in addition to the primary equal search budgets.",
+  "policy": "adaptive_charged",
+  "debit": "Each new paired calibration SPICE query removes one adaptive search slot. Record both AMS step sizes separately. WP05 archive reads incur no new simulator calls.",
+  "diagnostics": "Report threshold accuracy, false-negative rate, 95 percent interval coverage, Brier score and mean absolute normalized error. Count uncertain held-out predictions separately. Include full-domain SPICE audit cost outside active queries."
+}

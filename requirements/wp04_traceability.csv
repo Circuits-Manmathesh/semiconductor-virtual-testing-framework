@@ -1,0 +1,12 @@
+id,criterion,observed,status,artifact_under_wp04_20261215T064240Z
+04-01,Disjoint process groups,50 calibration / 18 validation / 18 test,PASS,partition.json
+04-02,M0 logic crossing pairs,86/86 complete,PASS LOGIC ONLY,reports/accuracy.csv
+04-03,M1 settling,75/86 complete,FAIL,reports/accuracy.csv
+04-04,M2 six targets within 5%,23/86,FAIL,reports/accuracy.csv
+04-05,M3 six targets within 5%,86/86 including 18 FF,PASS SAMPLED,reports/accuracy.csv
+04-06,Half-step delay and energy below 1%,15/15 nominal comparisons,PASS,reports/convergence.csv
+04-07,Charge residual below 1e-9 fC,7.89e-16 fC maximum,PASS ALGEBRAIC,reports/accuracy.csv
+04-08,Independent integration paths,1.2104 fC maximum discrepancy,UNCERTAINTY,charge.log
+04-09,Known protected inverter peak below 3 mA,7/7 violations reproduced by M3,FAIL,reports/accuracy.csv
+04-10,Matched nominal timing benchmark,M3 inverter 16.03x driver 10.66x,MEASURED RUNTIME,reports/benchmark.csv
+04-11,Foundry reliability and physical release,Conditional simulation only,UNQUALIFIED / ON HOLD,index.json

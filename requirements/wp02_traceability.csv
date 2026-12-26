@@ -1,0 +1,10 @@
+requirement_id,acceptance_criterion,method,result,source_run,artifact,status
+WP02-ELEC-01,All nine frozen budgets pass,270-point deterministic matrix,0/270 violations; worst delay 109.544 ps transition 138.427 ps leakage 28.497 nA,wp02_20261214T095601_803949446Z,worst.csv;traceability.csv,PASS
+WP02-DEVICE-01,NMOS/PMOS characterization and gm/ID evidence,PDK model DC/ac grids and lookup,5 corners 3 temperatures 3 geometries 2 lengths 2 finger counts; TT gm/ID mid 10.370/9.229 V^-1,wp02_20261214T095601_803949446Z,devices.csv;devices/*;gm_id.pdf,PASS
+WP02-SCHEM-01,Canonical schematic equivalent topology,generated netlist crosscheck,See equivalence.csv,wp02_20261214T095601_803949446Z,equivalence.csv,PASS
+WP02-NUM-01,Transient extrema numerically stable,step/tolerance/integration comparison,Gear/trap extrema differ <13 uV at 0.1 ps,wp02_20261214T101559_983356130Z,refinement.csv,PASS
+WP02-STRESS-01,Terminal and junction stress screened,external terminal trace and PSP limit comparison,Excursions reproduced; ±1.6 V model screen is exceeded in exploratory fast-slew cases,wp02_20261214T101559_983356130Z,terminal_stress.csv;excursions.csv,UNQUALIFIED
+WP02-STAT-01,Seed replay and model variation behavior,64 seeds/mode and 8 fresh-process replays,16/16 replay byte identical; finite sample evidence only,wp02_20261214T101559_983356130Z,statistics.csv;pairs.csv,PASS
+WP02-FOUNDRY-01,Foundry transient lifetime/SOA limits established,documentation audit,No applicable pulse-width/lifetime/injection qualification located,wp02_20261214T101559_983356130Z,model_limits.json,NOT VERIFIED
+WP02-PHYS-01,Extracted layout DRC LVS and PPA,physical implementation and extraction,No layout or extraction performed,none,none,NOT VERIFIED
+WP02-DOC-01,Methods traceability and evidence package complete,document/run cross-reference,See software workflow and presentation indices,documentation,documentation/software_workflow.md;documentation/presentation_materials/README.md,PASS

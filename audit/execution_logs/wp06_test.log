@@ -1,0 +1,2 @@
+WP06_RUN=results/runs/wp06_20261215T0712Z OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=. .venv/bin/python -m pytest -q scripts/wp06/test_search.py
+..................                                                       [100%]

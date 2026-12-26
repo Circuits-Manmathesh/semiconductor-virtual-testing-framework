@@ -1,0 +1,13 @@
+{
+  "domain": "access",
+  "method": "adaptive",
+  "seed": 61,
+  "prior_anchor_count": 1,
+  "query_count": 3,
+  "held_out_predictions": 6,
+  "third_ucb_choice": 0,
+  "third_ucb_score": 0.6817397476819492,
+  "max_mean_delta": 1.1102230246251565e-16,
+  "max_sd_delta": 1.1934897514720433e-15,
+  "scope": "One archived GP path; not population calibration or all-seed verification"
+}

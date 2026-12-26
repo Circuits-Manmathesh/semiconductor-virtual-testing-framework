@@ -1,0 +1,30 @@
+WP05 inverter_timing_10_fine
+.lib cornerMOSlv.lib mos_tt
+.temp 27
+.options reltol=1e-5 abstol=1e-15 vntol=1e-7
+.include /home/manmathesh/projects/semiconductor-virtual-testing/design/wp03/cores/inverter/inverter_rc.spice
+Vin src 0 pulse(0 1.2 100p 20p 20p 480p 100n)
+Vdd supply 0 pwl(0 1.2 100p 1.2 200p 1.184 500p 1.184 600p 1.2)
+Rsrc src line 50
+Lline line tip 0.2n
+Rcontact tip pin 0.5
+Cin pin 0 200f
+Rpower supply feed 0.5
+Lpower feed rail 0.15n
+Rground ret rtn 0.5
+Lground rtn 0 0.15n
+Cdec rail ret 20p
+Xdut pin drive rail ret inverter
+Rprobe drive tipout 25
+Lprobe tipout rx 2n
+Cprobe rx 0 44f
+Rterm rx 0 1000000
+Cload rx 0 10f
+.control
+set wr_singlescale
+set numdgt=14
+tran 0.25p 1100p 0 0.25p
+wrdata wave v(src) v(rx) i(Vdd) v(pin) v(rail) v(ret) v(drive) v(supply) v(xdut.VDD.t1)-v(xdut.VDD.t0) v(xdut.VSS.t1)-v(xdut.VSS.t0)
+quit
+.endc
+.end

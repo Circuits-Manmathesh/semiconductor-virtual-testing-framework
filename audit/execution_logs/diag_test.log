@@ -1,0 +1,11 @@
+PYTHONPATH=. .venv/bin/python -m unittest scripts.diagnosis.test_engine -v
+test_archive (scripts.diagnosis.test_engine.DiagnosisTests.test_archive) ... ok
+test_factorial (scripts.diagnosis.test_engine.DiagnosisTests.test_factorial) ... ok
+test_incomplete (scripts.diagnosis.test_engine.DiagnosisTests.test_incomplete) ... ok
+test_missing (scripts.diagnosis.test_engine.DiagnosisTests.test_missing) ... ok
+test_threshold (scripts.diagnosis.test_engine.DiagnosisTests.test_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.098s
+
+OK

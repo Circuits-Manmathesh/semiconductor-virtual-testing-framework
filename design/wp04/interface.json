@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "source_checkpoint": "75c1d3d",
+  "run": "results/runs/wp04_20261215T064240Z",
+  "cases": {
+    "path": "results/runs/wp04_20261215T064240Z/cases.json",
+    "sha256": "0ab2d05d1ea8446a802843f9dcae5ee7aaed28244ed317f8c40848b411dd1b42"
+  },
+  "assets": {
+    "path": "results/runs/wp04_20261215T064240Z/index.json",
+    "sha256": "86014503744446f7086110de5574386f6c3f2c958ab050c62c89f26ae751a6b8"
+  },
+  "spec": {
+    "path": "requirements/wp04.json",
+    "sha256": "d6c20b01e902f439162b6b7ebfd0e9b470dc51f68b9e3bb7a59f6cbfae22961b"
+  },
+  "results": {
+    "path": "results/runs/wp04_20261215T064240Z/reports/accuracy.csv",
+    "sha256": "9ee42b7e18c71a7717fc892f0050b7794f75f96946d7477825c5ac37ce707b48"
+  },
+  "intrinsic": {
+    "path": "design/wp03/model_interface.json",
+    "sha256": "3c00cd9541e0e1e4287e37be64d083cf6ad5a3fb41c89182bcb56e779fc5f7f0"
+  },
+  "protected": {
+    "path": "design/wp03c/model_interface.json",
+    "sha256": "15318fbc2bc1f0d3a08dd1acc91dd5b2528b6b9bd29c6be27b59cb5abcf631e2"
+  },
+  "ports": [
+    "VIN",
+    "VDD",
+    "VSS",
+    "VOUT"
+  ],
+  "drive": "ideal pulse and fixed DC supply. Return is 0 V",
+  "waveform": [
+    "time_s",
+    "vin_v",
+    "receiver_v",
+    "idd_into_dut_a",
+    "iin_into_dut_a",
+    "max_abs_mos_pair_v",
+    "vout_pad_or_core_v"
+  ],
+  "m0_supported_columns": [
+    0,
+    1,
+    2
+  ],
+  "load": "already embedded in network. Replace the receiver stamp to change it",
+  "fixture": "fixture=true includes 25 ohm + 2 nH series and 100 fF plus 1 Mohm shunt once",
+  "pad": "pad=true includes standalone WP03C RC, clamp and substrate junctions. Never cascade with intrinsic.",
+  "axes": "only exact case records validated. Never extrapolate grids or substitute filled die.",
+  "status": "conditional research only",
+  "counts": {
+    "0": {
+      "calibration": {
+        "cases": 50,
+        "complete": 50,
+        "all_targets": null
+      },
+      "test": {
+        "cases": 18,
+        "complete": 18,
+        "all_targets": null
+      },
+      "validation": {
+        "cases": 18,
+        "complete": 18,
+        "all_targets": null
+      }
+    },
+    "1": {
+      "calibration": {
+        "cases": 50,
+        "complete": 46,
+        "all_targets": 0
+      },
+      "test": {
+        "cases": 18,
+        "complete": 18,
+        "all_targets": 0
+      },
+      "validation": {
+        "cases": 18,
+        "complete": 11,
+        "all_targets": 0
+      }
+    },
+    "2": {
+      "calibration": {
+        "cases": 50,
+        "complete": 50,
+        "all_targets": 17
+      },
+      "test": {
+        "cases": 18,
+        "complete": 18,
+        "all_targets": 1
+      },
+      "validation": {
+        "cases": 18,
+        "complete": 18,
+        "all_targets": 5
+      }
+    },
+    "3": {
+      "calibration": {
+        "cases": 50,
+        "complete": 50,
+        "all_targets": 50
+      },
+      "test": {
+        "cases": 18,
+        "complete": 18,
+        "all_targets": 18
+      },
+      "validation": {
+        "cases": 18,
+        "complete": 18,
+        "all_targets": 18
+      }
+    }
+  },
+  "foundry_reliability": "UNQUALIFIED",
+  "fabrication": "ON_HOLD"
+}

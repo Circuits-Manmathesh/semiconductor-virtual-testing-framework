@@ -1,0 +1,3 @@
+# Toolchain and reproduction boundary
+
+Historical commands were run in the original project environment. The archived records identify KLayout 0.30.12 and ngspice 43 in relevant logs; the numerical audit used GCC 13.3 and installed Eigen headers. SystemC and SystemC-AMS versions are recorded in `requirements/ams.sha256` only by artifact digest where explicit version text is unavailable. IHP SG13G2 PDK is an external licensed dependency. No fresh clean-environment installation or full campaign reproduction was performed for this candidate. See original requirements, Makefile and `scripts/environment.sh` before executing simulator targets.

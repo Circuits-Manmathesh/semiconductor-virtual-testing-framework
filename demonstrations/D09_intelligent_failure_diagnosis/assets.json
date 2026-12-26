@@ -1,0 +1,334 @@
+{
+  "demonstration": "D09",
+  "source_manifest": "evidence_assets/D09/asset_manifest.json",
+  "selected_figures": [
+    {
+      "asset_category": "selected_final_figure",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/diagnostic_factorial.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": "",
+      "sha256": "d23fdf41e46f1beeede74166dafac70e8fd1d829a3616ea2b90da774c0a26eac",
+      "packaged_path": "evidence_assets/D09/figures/diagnostic_factorial.svg"
+    },
+    {
+      "asset_category": "selected_final_figure",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/diagnostic_waveforms.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": "",
+      "sha256": "8155d8888d2260f80f0df7d5b347b819b3b45dddf561254d46c95fe17dbe07b8",
+      "packaged_path": "evidence_assets/D09/figures/diagnostic_waveforms.svg"
+    }
+  ],
+  "code_excerpts": [
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/diagnosis/engine.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 43-76; pin to historical commit",
+      "dependency": "",
+      "sha256": "0933f287d3170140e33bb1409cfe3983d24fded697b9c9da0ccee2a3d1661e05",
+      "excerpt_commit": "57aada7911d0dc6d948b3f84f5596905b841856e",
+      "excerpt_path": "evidence_assets/D09/code_excerpts/engine_43_76.txt",
+      "source_matches_current": true
+    },
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/diagnosis/engine.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 78-95; pin to historical commit",
+      "dependency": "",
+      "sha256": "0933f287d3170140e33bb1409cfe3983d24fded697b9c9da0ccee2a3d1661e05",
+      "excerpt_commit": "57aada7911d0dc6d948b3f84f5596905b841856e",
+      "excerpt_path": "evidence_assets/D09/code_excerpts/engine_78_95.txt",
+      "source_matches_current": true
+    }
+  ],
+  "all_matrix_categories": [
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/diagnosis/engine.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/diagnosis/verify_archive.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/diagnosis/plot.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "",
+      "status": "NOT_APPLICABLE",
+      "detail": "This demonstration introduces no native IC design",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "electrical_network",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/inverter_timing_00/spice/bench.cir",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "electrical_network",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/protected_supply_current_00/spice/bench.cir",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/diagnosis.json",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/inverter_timing_00/spice/wave",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/protected_supply_current_00/spice/wave",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "research_publication_v1/m02_diagnosis_screen_metrics.csv",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "research_publication_v1/m02_diagnosis_refinement.json",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "existing_figure",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/diagnostic_factorial.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "existing_figure",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/diagnostic_waveforms.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "scripts/diagnosis/engine.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "requirements/diagnosis.json",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "documentation/diagnosis_engine.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/diagnosis.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/sha256.txt",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "verification_report",
+      "existing_path": "documentation/diagnosis_engine.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/diagnosis/engine.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 43-76; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/diagnosis/engine.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 78-95; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "selected_final_figure",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/diagnostic_factorial.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "selected_final_figure",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/diagnostic_waveforms.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "proposed_explanatory_diagram",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "Conceptual 2\u00d72 intervention and observed pass/fail bracket with conditional attribution",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "missing_or_unresolved",
+      "existing_path": "",
+      "status": "MISSING",
+      "detail": "Universal device-level root cause, broad PVT attribution and hardware confirmation are unavailable",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "reproduction_command",
+      "existing_path": "Makefile",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "make diagnosis_verify DIAG_RUN=results/runs/diagnosis_20261215T123502_565321Z; make diagnosis_test",
+      "locator": "",
+      "dependency": "Project venv and archived diagnosis run for replay; SG13G2/ngspice only for new intervention"
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/diagnosis_engine.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D09",
+      "title": "Intelligent Failure Diagnosis",
+      "asset_category": "publication_readiness",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "M02 technical review and exact claim wording must close before D09 case study release",
+      "locator": "",
+      "dependency": ""
+    }
+  ]
+}

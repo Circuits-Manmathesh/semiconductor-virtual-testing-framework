@@ -1,0 +1,294 @@
+{
+  "demonstration": "D05",
+  "source_manifest": "evidence_assets/D05/asset_manifest.json",
+  "selected_figures": [
+    {
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/virtual_ate/inv_loaded.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": "",
+      "sha256": "88155448c5ca8cb8bbe64e47a1ab25ecff4af130e0915c2ee9af480b4927cfb4",
+      "packaged_path": "evidence_assets/D05/figures/inv_loaded.svg"
+    }
+  ],
+  "code_excerpts": [
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "src/wp05/ate.cpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "lines 7-36; pin to historical commit",
+      "dependency": "",
+      "sha256": "4ce62f35b7f78f78cdd465f4041dfb7d1243e8a1b7b015c4d3108f4ee41ecb67",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D05/code_excerpts/ate_7_36.txt",
+      "source_matches_current": true
+    },
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "src/wp05/ate.cpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "lines 78-85; pin to historical commit",
+      "dependency": "",
+      "sha256": "4ce62f35b7f78f78cdd465f4041dfb7d1243e8a1b7b015c4d3108f4ee41ecb67",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D05/code_excerpts/ate_78_85.txt",
+      "source_matches_current": true
+    }
+  ],
+  "all_matrix_categories": [
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "implementation_source",
+      "existing_path": "src/wp05/ate.cpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp05/run.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp05/fixture.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "",
+      "status": "NOT_APPLICABLE",
+      "detail": "This demonstration introduces no native IC design",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "electrical_network",
+      "existing_path": "design/wp05/wp06.json",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "electrical_network",
+      "existing_path": "results/runs/wp05_20261215T065841Z/inv_loaded/ams/wave",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp05_20261215T065841Z/inv_loaded/spice/wave",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp05_20261215T065841Z/inv_loaded/ams/wave",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp05_20261215T065841Z/report/measurements.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "research_publication_v1/m02_digitizer_schedule.csv",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/virtual_ate/inv_loaded.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/virtual_ate/driver_loaded.svg",
+      "status": "AVAILABLE_NOT_SELECTED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "src/wp05/ate.cpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "documentation/wp05.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp05_20261215T065841Z/report/correlation.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "verification_report",
+      "existing_path": "documentation/wp05.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "verification_report",
+      "existing_path": "requirements/wp05_traceability.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "src/wp05/ate.cpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "lines 7-36; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "src/wp05/ate.cpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "lines 78-85; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/virtual_ate/inv_loaded.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "proposed_explanatory_diagram",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "Conceptual TDF activation and Socket-internal electrical coupling diagram",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "missing_or_unresolved",
+      "existing_path": "",
+      "status": "MISSING",
+      "detail": "External ELN port cosimulation and real tester calibration are not part of the existing demonstrator",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "reproduction_command",
+      "existing_path": "Makefile",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "make wp05_test WP05_RUN=results/runs/wp05_20261215T065841Z; make wp05_report WP05_RUN=results/runs/wp05_20261215T065841Z",
+      "locator": "",
+      "dependency": "Compiled SystemC-AMS, C++17, Eigen3 and project venv; SG13G2/ngspice only for fresh SPICE"
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/wp05.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D05",
+      "title": "SystemC-AMS Virtual ATE",
+      "asset_category": "publication_readiness",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "M02 technical review and exact claim wording must close before D05 case study release",
+      "locator": "",
+      "dependency": ""
+    }
+  ]
+}

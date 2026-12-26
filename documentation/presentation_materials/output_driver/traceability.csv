@@ -1,0 +1,19 @@
+identifier,criterion,value,status,run,method,artifact
+delay_ns,≤ 12,2.0557260135456,PASS,wp02c_20261214T135519_532690996Z,Full canonical PVT and load sweep with fine Gear integration,canonical.csv / canonical/coarse_4_1.25_1.44_low_input_ss_125_1.08_5pf/attempt_0
+settling_ns,≤ 40,6.440452573618939,PASS,wp02c_20261214T135519_532690996Z,Full canonical PVT and load sweep with fine Gear integration,canonical.csv / canonical/coarse_4_1.25_1.44_low_input_ss_125_1.08_5pf/attempt_0
+transition_ns,≤ 24,3.927570419637616,PASS,wp02c_20261214T135519_532690996Z,Full canonical PVT and load sweep with fine Gear integration,canonical.csv / canonical/coarse_4_1.25_1.44_low_input_ss_125_1.08_5pf/attempt_0
+input_ff,≤ 12,1.8679817276598485,PASS,wp02c_20261214T135519_532690996Z,Full canonical PVT and load sweep with fine Gear integration,canonical.csv / canonical/coarse_4_1.25_1.44_low_input_ff_-40_1.08_1pf/attempt_0
+energy_excess_pj,≤ 3,0.25009886466005193,PASS,wp02c_20261214T135519_532690996Z,Full canonical PVT and load sweep with fine Gear integration,canonical.csv / canonical/coarse_4_1.25_1.44_low_input_ff_125_1.32_1pf/attempt_0
+peak_ma,≤ 40,5.37993996277025,PASS,wp02c_20261214T135519_532690996Z,Full canonical PVT and load sweep with fine Gear integration,canonical.csv / canonical/coarse_4_1.25_1.44_low_input_ff_-40_1.32_5pf/attempt_0
+leakage_ua,≤ 3,0.260486827991996,PASS,wp02c_20261214T135519_532690996Z,Full canonical PVT and load sweep with fine Gear integration,canonical.csv / canonical/coarse_4_1.25_1.44_low_input_ff_125_1.32_1pf/attempt_0
+gate_area_um2,≤ 40,5.11888,PASS,wp02c_20261214T135519_532690996Z,Full canonical PVT and load sweep with fine Gear integration,canonical.csv / canonical/coarse_4_1.25_1.44_low_input_tt_-40_1.08_1pf/attempt_0
+archive_eligibility,Reuse only measurement-compatible traces,0.0,PASS,wp02c_20261214T135519_532690996Z,Reprocess prior raw waveforms using corrected edge windows,archive_reprocessing.csv
+canonical_coverage,90/90 canonical observations valid,90.0,PASS,wp02c_20261214T135519_532690996Z,Native Xschem export and independent Gear PVT sweep,xschem.log / canonical.csv
+fixture_control,Direct and RLC receiver cases measured,0.42215289487593477,PASS,wp02c_20261214T135519_532690996Z,"Paired nominal direct and RLC loads, difference in settling in ns",canonical.csv / direct_load.csv
+energy_convergence_pj,≤ 0.05 pJ,0.0002089202536548207,PASS,wp02c_20261214T135519_532690996Z,20 ps trapezoidal vs 10 ps Gear,convergence.csv
+terminal_convergence_v,≤ 0.03 V,0.0024534315733502066,PASS,wp02c_20261214T135519_532690996Z,20 ps trapezoidal vs 10 ps Gear,convergence.csv
+measurement_ngspice,≤ 1 ps,0.009363058849721854,PASS,wp02c_20261214T135519_532690996Z,Native ngspice trigger/target crossings compared with interpolation,canonical.csv
+timing_convergence,≤ 0.2 ns,0.00038156846032000313,PASS,wp02c_20261214T135519_532690996Z,20 ps trapezoidal vs 10 ps Gear,convergence.csv
+model_screen_time_ps,Observe excursion above ±1.6 V,0.0,SCREEN ONLY,wp02c_20261214T135519_532690996Z,Signed terminal voltages and integrated time outside screen,canonical.csv / terminal_stress.csv
+foundry_reliability,Authoritative transient SOA and lifetime evidence,,UNQUALIFIED,wp02c_20261214T135519_532690996Z,PDK limits review,model_screens.json
+physical_release,Separate physical design authorization,,ON HOLD,wp02c_20261214T135519_532690996Z,Engineering review,design/output_driver/handoff.md

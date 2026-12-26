@@ -1,0 +1,36 @@
+[
+  {
+    "case": "inverter_timing",
+    "metric": "delay_ps",
+    "midpoint_coordinate": 47.0,
+    "midpoint_value": 119.80948265269774,
+    "observed_bracket": [
+      [
+        47.0,
+        47.5
+      ]
+    ],
+    "baseline_half_step_delta": 0.004098556700739664,
+    "correction_half_step_delta": 0.005626331846059429,
+    "tolerance": 0.1,
+    "raw_waveforms_checked": 5,
+    "status": "RAW_VERIFIED"
+  },
+  {
+    "case": "protected_supply_current",
+    "metric": "peak_ma",
+    "midpoint_coordinate": 15.25,
+    "midpoint_value": 3.02978319974212,
+    "observed_bracket": [
+      [
+        15.0,
+        15.25
+      ]
+    ],
+    "baseline_half_step_delta": 7.952721148019037e-05,
+    "correction_half_step_delta": 0.0025328868127298954,
+    "tolerance": 0.01,
+    "raw_waveforms_checked": 5,
+    "status": "RAW_VERIFIED"
+  }
+]

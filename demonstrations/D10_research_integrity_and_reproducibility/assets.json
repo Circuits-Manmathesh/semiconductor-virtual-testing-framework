@@ -1,0 +1,344 @@
+{
+  "demonstration": "D10",
+  "source_manifest": "evidence_assets/D10/asset_manifest.json",
+  "selected_figures": [
+    {
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/infrastructure/convergence.pdf",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": "",
+      "sha256": "a2e65ae6b2100d8dea3c8328b354241cd6a206c9a8afc69953c18fee86b69074",
+      "packaged_path": "evidence_assets/D10/figures/convergence.pdf"
+    }
+  ],
+  "code_excerpts": [
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/diagnosis/verify_archive.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 9-39; pin to historical commit",
+      "dependency": "",
+      "sha256": "85ac308c3ea3a86629cbbfd9e3b3713aee5fca12189f927152b8deab1d50a401",
+      "excerpt_commit": "57aada7911d0dc6d948b3f84f5596905b841856e",
+      "excerpt_path": "evidence_assets/D10/code_excerpts/verify_archive_9_39.txt",
+      "source_matches_current": true
+    },
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp07/test_validation.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 1-35; pin to historical commit",
+      "dependency": "",
+      "sha256": "aac17ee4b3cf411f9bc34897104b6b50d3d901b62121ac628903b4613660dcc0",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D10/code_excerpts/test_validation_1_35.txt",
+      "source_matches_current": true
+    }
+  ],
+  "all_matrix_categories": [
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/diagnosis/verify_archive.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp07/test_validation.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "implementation_source",
+      "existing_path": "research_publication_v1/scripts/m02_panel_waveform_audit.py",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "",
+      "status": "NOT_APPLICABLE",
+      "detail": "This demonstration introduces no native IC design",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "electrical_network",
+      "existing_path": "design/wp03c/model_interface.json",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "electrical_network",
+      "existing_path": "design/wp04/interface.json",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp04_20261215T064240Z/evidence.sha256",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp07_20261215T0724Z/evidence.sha256",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/diagnosis_20261215T123502_565321Z/sha256.txt",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "research_publication_v1/evidence_manifest.json",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "research_publication_v1/claim_registry.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/infrastructure/convergence.pdf",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/validation/benchmark.svg",
+      "status": "AVAILABLE_NOT_SELECTED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "requirements/wp04.json",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "requirements/wp07.json",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "documentation/engineering_requirements.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "verification_report",
+      "existing_path": "documentation/release_checklist.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "verification_report",
+      "existing_path": "research_publication_v1/technical_review_log.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "verification_report",
+      "existing_path": "research_publication_v1/discrepancy_register.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "verification_report",
+      "existing_path": "research_publication_v1/publication_status.yaml",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/diagnosis/verify_archive.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 9-39; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp07/test_validation.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 1-35; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/infrastructure/convergence.pdf",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "proposed_explanatory_diagram",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "Conceptual evidence provenance, claim-status and release-gate graph",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "missing_or_unresolved",
+      "existing_path": "",
+      "status": "MISSING",
+      "detail": "Exact requested /home/manmathesh/Downloads/Manmathesh_Skill_Technical_Demonstration(3).docx is missing; exact document reconciliation remains open",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "reproduction_command",
+      "existing_path": "Makefile",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "python3 research_publication_v1/scripts/m02_panel_waveform_audit.py; make diagnosis_verify DIAG_RUN=results/runs/diagnosis_20261215T123502_565321Z",
+      "locator": "",
+      "dependency": "Python scientific stack and local archived evidence; full fresh SG13G2 reproduction requires documented PDK/toolchain"
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/system_architecture.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/release_checklist.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "documentation_readiness",
+      "existing_path": "research_publication_v1/technical_review_log.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D10",
+      "title": "Research Integrity and Reproducibility",
+      "asset_category": "publication_readiness",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "M02 technical review and exact claim wording must close before D10 case study release",
+      "locator": "",
+      "dependency": ""
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+cmake -S . -B build -DWITH_AMS=ON
+-- Project SystemC-AMS library: /home/manmathesh/projects/semiconductor-virtual-testing/dependencies/ams/lib-linux64/libsystemc-ams.so
+-- Configuring done (0.2s)
+-- Generating done (0.2s)
+-- Build files have been written to: /home/manmathesh/projects/semiconductor-virtual-testing/build
+cmake --build build --target ate -j2
+gmake[1]: Entering directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[2]: Entering directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[3]: Entering directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[4]: Entering directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[4]: Leaving directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+[100%] Built target ate
+gmake[3]: Leaving directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[2]: Leaving directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[1]: Leaving directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+WP05_RUN=results/runs/wp05_20261215T065841Z PYTHONPATH=. .venv/bin/python -m pytest scripts/wp05/test_fixture.py scripts/measurements/test_transient.py
+.............                                                            [100%]
+13 passed in 4.42s

@@ -1,0 +1,12 @@
+id,criterion,artifact,result,status
+07-01,Disjoint TT challenge and frozen sources,freeze.json and tests.log,21 new coordinates across both DUTs,PASS
+07-02,All SPICE labels independently checked,report/panel.csv,21 valid target metrics including 2 incomplete settling observations,PASS
+07-03,WP05 complete correlation gate,report/correlation/correlation.csv,16 eligible and 5 excluded,FAIL
+07-04,No audit leakage and identical SPICE budgets,report/queries.csv,60 frozen primary sequences matched at 11 or 22 total calls,PASS
+07-05,Adaptive sampled recall >=95%,report/scores.csv,100% on 2 current and 6 timing positives per seed,PASS
+07-06,Current query reduction >=50% before audit,report/summary.csv,37.5%,FAIL
+07-07,Timing query reduction >=50% before audit,report/summary.csv,58.33%,PASS
+07-08,Report uncertainty and boundary limitations,report/edges.csv,64% timing and 68% current adaptive agreement,PASS
+07-09,Controlled sensitivity checks,report/summary.csv and diagnostics/refinement.csv,25 ablations and 6 post-score numerical checks,PASS
+07-10,Reproduction and integrity,verification.log,8 tables and 17 design hashes matched,PASS
+07-11,Foundry reliability,documentation/wp07.md,no qualification authority,UNQUALIFIED

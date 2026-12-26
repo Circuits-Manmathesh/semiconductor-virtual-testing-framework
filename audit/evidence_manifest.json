@@ -1,0 +1,952 @@
+{
+  "created_utc": "2026-12-26T07:48:41.299917+00:00",
+  "historical_source_checkpoint": "6f7e96816560101770474929c940a5bfcdc075f8",
+  "diagnosis_checkpoint": "57aada7",
+  "phase_a_boundary": "c113c14",
+  "entries": [
+    {
+      "path": "UNAVAILABLE_ORIGINAL_PATH:Manmathesh_Skill_Technical_Demonstration.docx",
+      "sha256": "002f453310749de5723bcb34897f428e0685ccccefaf7ae4692d27e41471024f",
+      "bytes": 2725349,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "UNAVAILABLE_ORIGINAL_PATH:Manmathesh_Virtual_Testing_Technical_Demonstration.docx",
+      "sha256": "93dc135db1c5dab8778a79ef6e733e77642f59c585dde5d2003ebf2c3efc1048",
+      "bytes": 2747752,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "f4d7f415be653775c874ca30b13e3f55da547b5df8332926d71adfe4fdfe85f8",
+      "bytes": 6846,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "Makefile",
+      "sha256": "0a9dd593630a8273a33aeb8d027136ea2a75d221c3d757cb3fd7f874e53e8a4e",
+      "bytes": 7183,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "audit_export/MASTER_EVIDENCE_INDEX.md",
+      "sha256": "82a98e428e9fb7faf7440f4e65c9f15444443f06d994aaf8ebab304354baebb5",
+      "bytes": 7733,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "audit_export/SHA256SUMS",
+      "sha256": "a44f24337ca92d8508968f9f953638557f0aa1512409428c86a3bcefed529a0a",
+      "bytes": 6256,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/inverter/spice/inverter.spice",
+      "sha256": "52f0d0d227e1991403b2d106f18174a7e6bcdd31be1f0365fe68a064f932bad7",
+      "bytes": 205,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/inverter/xschem/inverter.sch",
+      "sha256": "e3b910af471e71b5b280e217af2869b9691766930da7e1cdcbdd055972660ad1",
+      "bytes": 1126,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/inverter/xschem/inverter.sym",
+      "sha256": "9dcb8d558cb43f050ac8e4a6d71330fd8d62d7bbdffd9ca7a3f7c22a092269df",
+      "bytes": 574,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/output_driver/spice/output_driver.spice",
+      "sha256": "fd0d8372f0951ad2deee5a8db13e1a1436eeebc5a34ea97fc7d87eba98f17e04",
+      "bytes": 606,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/output_driver/testbenches/nominal_fixture.cir",
+      "sha256": "698fbb1382167b7d4758ad3b15d44dff63ab9d2517701537bd7010948106ef12",
+      "bytes": 1208,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/output_driver/xschem/output_driver.sch",
+      "sha256": "73ff40192906788ef6c19f858fc99d0a350d8fd41d162f6555fbd2c06f7ccf4a",
+      "bytes": 3247,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/output_driver/xschem/output_driver.sym",
+      "sha256": "cfb8fb1fecd0c41cab7015d57f97b72eb06e49370832c983bded83fbbff1ddb8",
+      "bytes": 441,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/access/inverter_access.cdl",
+      "sha256": "2fcfdc7ca647578ed893fa9da4719f948465f2ae3a9346a8f7d46f628cd8f274",
+      "bytes": 461,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/access/inverter_access.gds",
+      "sha256": "025908622132beaeef1327fbe80f8057947d2986d1ab1495766d35fd39efa029",
+      "bytes": 230352,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/access/inverter_access.oas",
+      "sha256": "29d4b3f6bebdf886d426d09d0b35d5fa1b4cf320a3455919882e107e79a707a8",
+      "bytes": 4270,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/access/output_driver_access.cdl",
+      "sha256": "9a01d9ce3967cdf849dd2c19b2ea07d9bf130bc59d0d538628c858ed3da8298c",
+      "bytes": 872,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/access/output_driver_access.gds",
+      "sha256": "42f9d9d75cc2278c33efd1fe4e563ca4cf4136eae87fc19409a9bf798e88c68d",
+      "bytes": 263900,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/access/output_driver_access.oas",
+      "sha256": "4b3236f17831be93632a73759f628db7f70840f42929ac845b0b4230fde52ab3",
+      "bytes": 5187,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/cores/inverter/geometry_reference.cdl",
+      "sha256": "a5afec720bb1e8843ab4b6f1ec59ff7b008f5a4f0ad3d44f74ed4f4252ceab77",
+      "bytes": 174,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/cores/inverter/inverter.gds",
+      "sha256": "7cdaa5d63b1f6bbe644a0f8dbbc6f4c03911dc94800e6fd57cae529085ccd15e",
+      "bytes": 14454,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/cores/inverter/inverter.oas",
+      "sha256": "230b39488d052eeaf2b9414f0dacd8534d716b91ea0e2cc87d4c236c14a55d32",
+      "bytes": 1258,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/cores/inverter/inverter_rc.spice",
+      "sha256": "91b46d4f71b2a090deddbd4ffd4603caf69c4f2e1027a51a10f73a92c578471a",
+      "bytes": 1741,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/cores/output_driver/geometry_reference.cdl",
+      "sha256": "18a340db82cb044be3e1010b440cc46fc1d4d8cee3b9d8f88158cfa9c1f7d8e2",
+      "bytes": 570,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/cores/output_driver/output_driver.gds",
+      "sha256": "0d4c84eff1de7ba487812345044340e58da3e0509d551bfd6c7fb6e41f41398e",
+      "bytes": 47980,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/cores/output_driver/output_driver.oas",
+      "sha256": "62949d859677bffd6570134b322dd943fc107fac04f30c47c30a5d2da688a5ce",
+      "bytes": 2173,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/cores/output_driver/output_driver_rc.spice",
+      "sha256": "1e5e22800e50b6f3f577022544a73191c0f156b50e2855a3d9f9a2e8c9b1d073",
+      "bytes": 9122,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/integration/research_testchip.cdl",
+      "sha256": "c1a201a86a6f153dda2a7f521e9fcf6e57fb81f54bb57847a74fe84b22f0084a",
+      "bytes": 1544,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/integration/research_testchip.gds",
+      "sha256": "34f62db36fcf714dd4c7dd6a07169018e82af47a2db737a734f8321641b40fdb",
+      "bytes": 353160,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03/integration/research_testchip.oas",
+      "sha256": "8baef0e26090d5d7872eec8c6fafc645545d516c5af1df36f67dbb2dc255acab",
+      "bytes": 11078,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "design/wp03c/protected_reference.spice",
+      "sha256": "77934235de864fc183eff848010f7038b8aac3ba713b857512df06bf81b73830",
+      "bytes": 1394,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "documentation/engineering_requirements.md",
+      "sha256": "ae4afe44a6cb65a3e16caf8dbb5e443bcbb9982b09fe54239411c5b97e929d5b",
+      "bytes": 2963,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "documentation/master_roadmap.md",
+      "sha256": "71a38b5d818acd40e3d53bac7b2df0c142799d78569b60d6b5e38332a33cb726",
+      "bytes": 3878,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "documentation/presentation_materials/circuit_design/inverter.sch",
+      "sha256": "e3b910af471e71b5b280e217af2869b9691766930da7e1cdcbdd055972660ad1",
+      "bytes": 1126,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "documentation/presentation_materials/circuit_design/inverter.spice",
+      "sha256": "52f0d0d227e1991403b2d106f18174a7e6bcdd31be1f0365fe68a064f932bad7",
+      "bytes": 205,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "documentation/presentation_materials/circuit_design/inverter.sym",
+      "sha256": "9dcb8d558cb43f050ac8e4a6d71330fd8d62d7bbdffd9ca7a3f7c22a092269df",
+      "bytes": 574,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "documentation/presentation_materials/output_driver/sources.sha256",
+      "sha256": "b3229ad3e027a85329ca7410bc04a7dba333299a7e6139cf6b18596b8c700b9e",
+      "bytes": 1841,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "documentation/presentation_materials/physical_design/sources.sha256",
+      "sha256": "cd263ef648d8dbf4d1849032fc97ada83eb84669b872b7e6bfbc10b33cb5b4aa",
+      "bytes": 1969,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "documentation/project_status.yaml",
+      "sha256": "da370f95da44c137b79dc2e25519dedd1e81ffd289222a4c4c9ec7fbbb3d33b8",
+      "bytes": 11500,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "documentation/release_checklist.md",
+      "sha256": "b0181d9dce3aab8410ede1c064987bbcd1a4cb89c25ba0ff2fbcbaa9ac65edb2",
+      "bytes": 3296,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "documentation/system_architecture.md",
+      "sha256": "ce25709a21f21c8a44fc22ef54906dcdce5012c55b6821a6e82a1871bd29615a",
+      "bytes": 2740,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "results/runs/20261214T091211_864648Z/evidence.sha256",
+      "sha256": "da4ade6c14b33955e9e1daf6601bb8cc74df29a558c2dd1c0675c709fdff12d9",
+      "bytes": 242,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "results/runs/phase_a_refined_grid_20261217/evidence.sha256",
+      "sha256": "f102ff9d36390cfc09cf63a14c29fc3604ef0d14249edd32f3836304b3027f80",
+      "bytes": 167991,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "results/runs/wp02_20261214T095601_803949446Z/evidence.sha256",
+      "sha256": "584a12f48b74091175e16695f37567679da3a7d8936273d030d457dc986699c6",
+      "bytes": 1181453,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "results/runs/wp03_20261214T140751_928322729Z/evidence.sha256",
+      "sha256": "5084a861882bd6eb95949eb9057a929055f7b379a510cfbf2a35b814a1d75d57",
+      "bytes": 375534,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "results/runs/wp03b_20261214T144845_148788903Z/evidence.sha256",
+      "sha256": "84d7331d3ee1dce7b8be42bba6bb8c214ddb87ac21e1829e96d2aed0e4e48822",
+      "bytes": 3745,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "results/runs/wp03c_20261214T153000Z/evidence.sha256",
+      "sha256": "915b9bf42dcdefa6065b6db392a3061efeec0ef9bfbca2fd38b4061e3c4b70d0",
+      "bytes": 39832,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "results/runs/wp04_20261215T064240Z/evidence.sha256",
+      "sha256": "a8ffed72b87a6bdf27f44f2279e0f01fe1d4bf1bed0e60d70971e73e8002a448",
+      "bytes": 156529,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "results/runs/wp05_20261215T065841Z/evidence.sha256",
+      "sha256": "dc61c4fa6bdf32781e8412db988d1cd1a9754b6c8cb33503bb05ee5a16f4d685",
+      "bytes": 15450,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "results/runs/wp05_demo_s2zooygv/evidence.sha256",
+      "sha256": "b1ac759fd60fc14ae9be7b1a591672e5fc62ed2bdafc6dc6b5530fca4a854fb2",
+      "bytes": 1132,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "results/runs/wp06_20261215T0712Z/evidence.sha256",
+      "sha256": "f185622f625ad91e2eacf3a6c6494a5c3a13015a92eed3aacd388507fe3791ba",
+      "bytes": 34568,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "results/runs/wp07_20261215T0724Z/evidence.sha256",
+      "sha256": "eea91c4bf4359a722581bc6a4570e397a54b1a8b764d7fc8e5fabaeaecf6c32f",
+      "bytes": 40781,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/diagnosis/engine.py",
+      "sha256": "0933f287d3170140e33bb1409cfe3983d24fded697b9c9da0ccee2a3d1661e05",
+      "bytes": 11338,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/diagnosis/plot.py",
+      "sha256": "753365a3d9163a2be7d36699562a60f805a7bcf9f6ccb8c92e0443538908468c",
+      "bytes": 2593,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/diagnosis/test_engine.py",
+      "sha256": "e1cdf5c8f2c541a3ba9ca12bf802af9040aa35f1d1bd66041274cf7b839d0278",
+      "bytes": 1681,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/diagnosis/verify_archive.py",
+      "sha256": "85ac308c3ea3a86629cbbfd9e3b3713aee5fca12189f927152b8deab1d50a401",
+      "bytes": 1971,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/access.py",
+      "sha256": "4d114bc32f84fcc0d3fe7697819e48a72b68f8f7c1cb2b78718404d9d1b8962b",
+      "bytes": 1598,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/bracket.py",
+      "sha256": "51ddbc9c0b8659b9b194cb02af39968d6b2788a322c1da6710b780f99b565953",
+      "bytes": 677,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/decision.py",
+      "sha256": "03b4a7abca32d023bce6d39b6f51afb860578d7194b8d5c1f62f4cb220316bcb",
+      "bytes": 2396,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/design.py",
+      "sha256": "c1d8bb81be329bc082c25bec7c9fe433600b0521692a780825a89a3d71fa82c8",
+      "bytes": 3082,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/inverter.py",
+      "sha256": "2289d0d46e0674b6c67914077b5a2da75bb60d5371a5400e4f1665930f819467",
+      "bytes": 6831,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/library.py",
+      "sha256": "020211f77d9267b28be544aa1f8e1040878a8bb51a42821a7e343e8166043cfe",
+      "bytes": 205,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/lookup.py",
+      "sha256": "9e11646382374c6472a1ed13f1d6518dc3bf26e636d16c31bcfb6ac571ef73ac",
+      "bytes": 940,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/reduce_stress.py",
+      "sha256": "bf86deb69d17b58502cd6329d9c695fae313129613b29b5e9c4a18516d0cc8c5",
+      "bytes": 6116,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/reliability.py",
+      "sha256": "c963e1a4ae70d715f62e4bc55756b283a206743caee19a9311b2d5091dd2df0e",
+      "bytes": 13070,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/reliability.sh",
+      "sha256": "89eeff726757a5d1edea382339fb2711d4183298dd91f9e7b86b231103a4d620",
+      "bytes": 517,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/report.py",
+      "sha256": "292ff516720c92808ca7d55b4181b5fef3eb658109b3a38193f10f10260ee77b",
+      "bytes": 9294,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/review.py",
+      "sha256": "262b21e7bf0224dd1fcf03508eda3ec30e0dd5bf8a6dcf9d0053c5508871129a",
+      "bytes": 9671,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/schematic.py",
+      "sha256": "6668528e08fa653b9b7b7de44424709ace347945cf11169ea5d33ec421436da7",
+      "bytes": 3295,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/sensitivity.py",
+      "sha256": "a3648675f67179f84b13ea3828570919dc13f7df0d1154bb436dc3ff877b0c70",
+      "bytes": 1361,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/spice.py",
+      "sha256": "b3466fe887efcc03970a6978b9bebfb587931b920ce6b2ccfc75808dfdbde448",
+      "bytes": 4622,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/start.sh",
+      "sha256": "1b348df53369133403c26a02d2288b2f5ced14f74eada8ed862f62f4198b6747",
+      "bytes": 1320,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/statistics_probe.py",
+      "sha256": "e7111a82e5652f8d06be3a817f77f78cae7a304e18047b15f0be9205924b8fa1",
+      "bytes": 3110,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/stress.py",
+      "sha256": "63094cbb67e3a43425f6eea233ab2ed3c6c21913f46611a1ce17685c86ebb5e5",
+      "bytes": 5333,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/test_design.py",
+      "sha256": "30e28d35573124e4f2889de7b60b578c05f4f634b1ce9df461d074a0b5795730",
+      "bytes": 3221,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02/verify.py",
+      "sha256": "c69bba441b7fdc287af47da969bdcb0699a7e0a5c816895de1faed3448d89b38",
+      "bytes": 2596,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02c/driver.py",
+      "sha256": "1ebd37d6e96018aeb677049181dee6250bae85af1fbfa07482e4ccc9f830bca9",
+      "bytes": 23638,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02c/native.py",
+      "sha256": "882acb2cff8a55c365840ab0aed8ba7d48c396a3831b296efd9fdd2ce2bb5e0c",
+      "bytes": 2767,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02c/render.py",
+      "sha256": "de0fc706e24d89eb3258b167e47d417c937ebf142351e42cff37dff770e2c06a",
+      "bytes": 9411,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp02c/run.sh",
+      "sha256": "86440d9a535c79f6e7a049475373d2dfbf842767eb58af0dd49dbcdf81115782",
+      "bytes": 1348,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/assembly.py",
+      "sha256": "e86f8feecb4cc39d66bcd378fd648fc8c3fd8dcab4504b908f3638780ea9c5d9",
+      "bytes": 5768,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/branch_currents.py",
+      "sha256": "5a2af9fca73cb45a822f869023de871114949687d49b6134348db1f8fc193f4e",
+      "bytes": 3080,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/check_assembly.sh",
+      "sha256": "f7ac50edb30826005478a18711217caa8fd7250551f229000e30e375989e74ed",
+      "bytes": 739,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/check_core.sh",
+      "sha256": "d28301f2e17ec8d7b687cfff21a6d2955e9cb967061533f878ed4b65652ed77c",
+      "bytes": 1058,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/check_variant.py",
+      "sha256": "59843b77c937b7e0a8d2cbcaedcf39b28bc454f9d42401c8dd8dcbe602fe8eeb",
+      "bytes": 1966,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/compare.py",
+      "sha256": "c3333a4e88d56bd7551630371d3425754cba20a98a539b9e4bd81b9c003bcae1",
+      "bytes": 7051,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/electrical.py",
+      "sha256": "d21c4aabdc947fe311b09902dd6fe5a75a00affee4a51e811cb315d2229ac6aa",
+      "bytes": 10112,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/extract.tcl",
+      "sha256": "df5b104edc9c7d9319b762f70c60a3c25805cb819907b7fe8bf13bebd8be9515",
+      "bytes": 853,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/extract_core.sh",
+      "sha256": "f9fb48fcc16e651f1c081b0854973cb76a7f2a52f63145d5d15688aef3db7d63",
+      "bytes": 368,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/layout.py",
+      "sha256": "1745162672ae531c487808f7bcfc99cbfc84bc36e14f30530405cc6cfe83d1e5",
+      "bytes": 8935,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/layout_image.py",
+      "sha256": "0b64a7f986c6002d04599bf3dcc30889d166fe174aa6a6d24c736341d187c9aa",
+      "bytes": 928,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/netlists.py",
+      "sha256": "f6cc45376c7aa327d087aec4c6e31d9e1194af6a893f05e54ce91c75f58d8d2d",
+      "bytes": 6148,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/physical_summary.py",
+      "sha256": "0a22b25b211583cfc69fcb03608fcff0b0fea0e30d16c9d31c8854dcdc5c47a8",
+      "bytes": 4180,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/run_assembly.sh",
+      "sha256": "82e49b0e4f12086d1637274f885e7ad481670a29b047f650796760753b1de50c",
+      "bytes": 1147,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/run_electrical.sh",
+      "sha256": "a53f9b98a8806cd6b28e22d84cbc2788f51584a26f31235b172abcc96718a2d0",
+      "bytes": 610,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03/test_netlists.py",
+      "sha256": "d0983240f50e68d8d41b25b6a4fea8341d0f7e9810835a07605885d0282e3694",
+      "bytes": 1065,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/capacitance.py",
+      "sha256": "70cc405af3e8b116fd2660e40303d521ffc22b679cfd14826c4574546661da56",
+      "bytes": 5640,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/close.py",
+      "sha256": "414b660dd04ec55d560bfb0eafc952bfa198c5b62bf17b63560beb234382324a",
+      "bytes": 8029,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/compare.py",
+      "sha256": "3a595a036e9d44368ed5d2be1fac96c175b0a6db67afffd03c8c0407dd3124b8",
+      "bytes": 4074,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/curate.py",
+      "sha256": "6252db117c128352c1bb0d25dbea66f8488c48c5f1c39feb4a83a138d9f754be",
+      "bytes": 7747,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/die_test.py",
+      "sha256": "84e3bbf685aea4f109493f858e6731d57f876c4c1f093e29e6e26f765c585a03",
+      "bytes": 7721,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/discover.py",
+      "sha256": "20662fee7370799a766b6c63299a982f2ee543cbc7a6d73253607da34e1fb8ef",
+      "bytes": 4719,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/electrical.py",
+      "sha256": "58d2c7f5127410cf86f43fffb4e3056a669232426dfe2a3757d480c72650d5b5",
+      "bytes": 10904,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/fill_comparison.py",
+      "sha256": "615272eb4e0b090fa36436555f2a20546f58badcbeadee1f4f34de4166d45c9a",
+      "bytes": 4615,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/fill_geometry.py",
+      "sha256": "701672b4430ce5d1d1ad8370c9ba8c8887f02388312c476cbe696af5f624cde8",
+      "bytes": 2258,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/handoff.py",
+      "sha256": "0c38f63d568d3eb9bd2b176fd269b8403d6cbfaa701d7dfe2c070fb7ef488a30",
+      "bytes": 8384,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/magic_adapter.py",
+      "sha256": "70442b884e2626e65beca2f95c9474351ac349f04cb8f87d41b946c0b0f795d3",
+      "bytes": 1951,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/output_cap.py",
+      "sha256": "ffd35e2255e3cf6d70ba8d74ef34cfcd61e5309fe4b9a88bb248ebbe65c1af9f",
+      "bytes": 2888,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/plot.py",
+      "sha256": "b643e5e5afd1cce8d0955394bd10e078fb44755160deaa45bb0555490b38933e",
+      "bytes": 11158,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/protected_reference.py",
+      "sha256": "04af24b98fca20ab5d1a9db17acd132236648b89be3d63bedf1832a47f18638a",
+      "bytes": 1278,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/reconcile.py",
+      "sha256": "701ea88a1152376909adfd9f3958b966edb2a274c6793d066fc85c88efd04de9",
+      "bytes": 7402,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/recover.py",
+      "sha256": "056ad526b02d9a2ecf499c9cce9126b6d6258c0e50bdc1eeab1ab0c50e41c741",
+      "bytes": 4057,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/refine.py",
+      "sha256": "c3522e7f00616a6c73268420ed0ff6f8fa7edb48f2cad813433e0331e2bdfe4b",
+      "bytes": 3231,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/refine_fallback.py",
+      "sha256": "5ea42e8ecc32eb5001b09c1742a7d898c8e630975472f89bbb3c3b11ec3b9d9c",
+      "bytes": 2846,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/run_extraction.py",
+      "sha256": "dbf9084b453a128d2f4b9c69191c3b378d7f0d909aba9ef2e309aec90ce6735b",
+      "bytes": 3997,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/spice_env.py",
+      "sha256": "79ee4cab77b4ae02b78b1e16b9e5577f4c36ce0a030bc4b9d2cb7249b5e5da69",
+      "bytes": 739,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/terminal_resistance.py",
+      "sha256": "cf296aebf4e65714b99d51c00e39b0c5608354ec511bc7fad427d652377060fd",
+      "bytes": 3917,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/test_archive.py",
+      "sha256": "00c78c4ff338e374a2d52fe46153d510ca486c8e24361485c809b4a4f8e1783a",
+      "bytes": 6806,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/test_reconcile.py",
+      "sha256": "2433b9c23c3169a859bcc86363afeedf3a2f5cb30a852dfc27536ab55bba7a93",
+      "bytes": 5234,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/verify_frozen.py",
+      "sha256": "a236d78fef982f2715429075fdc93804ceb952711d1c6561a2b88b25252c4a44",
+      "bytes": 1608,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/verify_presentation.py",
+      "sha256": "4441ce82f6f57dfd48be16a8183da8231ac00634ae3335fd1aa644f1587c1136",
+      "bytes": 3278,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/xyce_compare.py",
+      "sha256": "36a9530e55a531b49809254eceaa694549e87a34aa7e4cf458a1cdbf8aa6e6d1",
+      "bytes": 1733,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp03c/xyce_reference.py",
+      "sha256": "e57f8ad77c08ec22ed812e19ed0cb69b31cd6a7b9eca6f964d76e4aeebed5eba",
+      "bytes": 2032,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp04/benchmark.py",
+      "sha256": "1a0e387456e9e05bea27b280877c788e57956e1d8e48058620398b85df3ac1d7",
+      "bytes": 1564,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp04/charge.py",
+      "sha256": "93ca2629d68a88968d59048a13955ff46b8f0f2f61b30c057730932de0e5c0f4",
+      "bytes": 923,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp04/demo.py",
+      "sha256": "ac2aa888845b500230b700b31ee942574cf10e2276c94047f93334e9eef71874",
+      "bytes": 831,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp04/grid.py",
+      "sha256": "36be6dd723ea7184f1ff373bf3307215de6f6dd8c78153fa6c6fc11b4ab6f9f7",
+      "bytes": 4059,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp04/handoff.py",
+      "sha256": "26afdb6e9d8452fae1a2e01134f1c5b264be2922dfc8c5ed5e42933d1be49cf8",
+      "bytes": 3190,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp04/report.py",
+      "sha256": "c160d30509892aaaca60a5be8fe596f82bd2009bde19bfdfd881e16239833113",
+      "bytes": 5672,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp04/run.py",
+      "sha256": "0994ea235c524294c78adc6b1affead248e4200f04d1cb0b5421ab82a7b82e6c",
+      "bytes": 8608,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp04/test_twin.py",
+      "sha256": "feadde051835f212602114e4cc74734e42e643041c5d88c2692db904807c48ff",
+      "bytes": 3409,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp05/demo.py",
+      "sha256": "04f1f482f93a0549c1bf3a64dced1b8ec5245d840b454ebf420034f3f01566a5",
+      "bytes": 2163,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp05/fixture.py",
+      "sha256": "e2b27b5db4dcbd3230fdabee2abf66b64f873c7613f81d456e9f83aee718b4cb",
+      "bytes": 4759,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp05/plot.py",
+      "sha256": "943dd21f275f034d19ee76a937ed0f2eca98960091e1ef270ab7cb37acc49270",
+      "bytes": 1628,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp05/report.py",
+      "sha256": "346997a7d951189d30d9cb40c4623b2043ed816d7b65af2b7c35280432c2e419",
+      "bytes": 7459,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp05/run.py",
+      "sha256": "f962c1c095c4b7b97c173090a0e8ebfb306e51c4a48f644cfb7e1568c3290dac",
+      "bytes": 5019,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp05/test_fixture.py",
+      "sha256": "d352d69cbb418330237cdfc30555ad783a6204de706968cad52e4e563b105733",
+      "bytes": 3802,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp06/benchmark.py",
+      "sha256": "9ade63955052fea04ee76386e6636f67436e3d7c9ab5be6f53b2839ad3715033",
+      "bytes": 3650,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp06/campaign.py",
+      "sha256": "8140eada16a52a9bac71c5cb2f72d8a3a5226abc5ca778d2d20372ee7ab4308e",
+      "bytes": 2715,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp06/oracle.py",
+      "sha256": "5bde6c2bbb0e960f8242d8e781844062b55eeb660f65c75712dbdf33a8f1677c",
+      "bytes": 4288,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp06/refine.py",
+      "sha256": "f39d7e1717c2fccf700859189c97c31ded3cfbb755df60db7f5b28b983f05486",
+      "bytes": 1396,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp06/search.py",
+      "sha256": "a0dacac72af7997d8da61426ed9e8739d3cb195fa400619a3bc6d1d8f4cea7da",
+      "bytes": 4123,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp06/test_search.py",
+      "sha256": "329d57ff7dcf01714ef021814ef0539a3bde31b6d7b06f035d10b5b75ea5a05d",
+      "bytes": 3773,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp06/visual.py",
+      "sha256": "677bdb4ece07cf80894ef9a2bc1c19441322fec4beccabc90575f74b692aea0b",
+      "bytes": 4185,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp07/evaluate.py",
+      "sha256": "43d4443f577b5ed34a68f3c678666b18e90d24421fbaaf3b59c3069b68204cc9",
+      "bytes": 5479,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp07/figures.py",
+      "sha256": "1e9c963b5e07517d21ca6eaa3d8f8ff4ef7c9fb36f29718161eb37c87fe07924",
+      "bytes": 3707,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp07/panel.py",
+      "sha256": "7ce184c3760114f9941f808f299348392b2d41c6b346c635ab646a5af8d44d1e",
+      "bytes": 2749,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp07/refine.py",
+      "sha256": "da65b724054d591be5b1eb603eb2f323d896a1b69355eb0ae0524c9db4e8b071",
+      "bytes": 1816,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp07/report.py",
+      "sha256": "d9fd801eb705803c8e11f85a3f84b58e28e56e7610abafaf732ba9a8ff9bbb7a",
+      "bytes": 3854,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "scripts/wp07/test_validation.py",
+      "sha256": "aac17ee4b3cf411f9bc34897104b6b50d3d901b62121ac628903b4613660dcc0",
+      "bytes": 3063,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "src/domains.cpp",
+      "sha256": "440dac4ae48d0be5885d1b8cb0c0fc076f395d0f78461550c8e9acdf0ae095c6",
+      "bytes": 3070,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "src/events.cpp",
+      "sha256": "2e043976469ac418312f84a8c64646220159c0cd4631550ec7cb3dd1b627ffbe",
+      "bytes": 426,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "src/rc.cir",
+      "sha256": "2b5ae17a1bf0ed8bc4265280b5963b1e293c72e4e61a7ba8a74769eca9bc1460",
+      "bytes": 220,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "src/wp04/grid_test.cpp",
+      "sha256": "6b7a4cb1c590f6245d27909a3128fa51d8a675902b078c029684b195f7265648",
+      "bytes": 915,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "src/wp04/main.cpp",
+      "sha256": "16f5d96619ae87e917d9c50580cd13360b89a288ecd4bfd41ed82fe6f4a45cee",
+      "bytes": 2476,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "src/wp04/network.hpp",
+      "sha256": "ccc2616526ca91705f695b8c8d43ba14730a3824f3c4be3a95a8107cb09ba3f2",
+      "bytes": 7503,
+      "meaning": "file_integrity_only"
+    },
+    {
+      "path": "src/wp05/ate.cpp",
+      "sha256": "4ce62f35b7f78f78cdd465f4041dfb7d1243e8a1b7b015c4d3108f4ee41ecb67",
+      "bytes": 3345,
+      "meaning": "file_integrity_only"
+    }
+  ],
+  "missing_inventory_roots": [],
+  "note": "Hashes establish identity, not simulation validity or publication rights."
+}

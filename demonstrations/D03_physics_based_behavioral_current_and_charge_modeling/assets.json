@@ -1,0 +1,386 @@
+{
+  "demonstration": "D03",
+  "source_manifest": "evidence_assets/D03/asset_manifest.json",
+  "selected_figures": [
+    {
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/device_characterization/nmos.pdf",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": "",
+      "sha256": "652be4b1aa02b579baf4f5713c7bde3119d198ac8c21078cd86679aa325e230a",
+      "packaged_path": "evidence_assets/D03/figures/nmos.pdf"
+    },
+    {
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/device_characterization/pmos.pdf",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": "",
+      "sha256": "282b7824090f2291454c01d0916e155da4fb2a4dba97e313a8498b9321d6a380",
+      "packaged_path": "evidence_assets/D03/figures/pmos.pdf"
+    }
+  ],
+  "code_excerpts": [
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp04/grid.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 64-82; pin to historical commit",
+      "dependency": "",
+      "sha256": "36be6dd723ea7184f1ff373bf3307215de6f6dd8c78153fa6c6fc11b4ab6f9f7",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D03/code_excerpts/grid_64_82.txt",
+      "source_matches_current": true
+    },
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp04/charge.py",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "lines 8-23; pin to historical commit",
+      "dependency": "",
+      "sha256": "93ca2629d68a88968d59048a13955ff46b8f0f2f61b30c057730932de0e5c0f4",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D03/code_excerpts/charge_8_23.txt",
+      "source_matches_current": true
+    },
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "src/wp04/network.hpp",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 22-33; pin to historical commit",
+      "dependency": "",
+      "sha256": "ccc2616526ca91705f695b8c8d43ba14730a3824f3c4be3a95a8107cb09ba3f2",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D03/code_excerpts/network_22_33.txt",
+      "source_matches_current": true
+    }
+  ],
+  "all_matrix_categories": [
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp04/grid.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp04/charge.py",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "implementation_source",
+      "existing_path": "src/wp04/network.hpp",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "",
+      "status": "NOT_APPLICABLE",
+      "detail": "This demonstration introduces no native IC design",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "electrical_network",
+      "existing_path": "design/wp03/cores/inverter/inverter_rc.spice",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "electrical_network",
+      "existing_path": "results/runs/wp03c_20261214T153000Z/inverter_access/reconciled/inverter_access_hybrid.spice",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp02_20261214T095601_803949446Z/devices.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp04_20261215T064240Z/tt_27/dc.dat",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp04_20261215T064240Z/tt_27/g.dat",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp04_20261215T064240Z/tt_27/d.dat",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp04_20261215T064240Z/tt_27/zero.txt",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "research_publication_v1/m02_charge_reconstruction.json",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/device_characterization/nmos.pdf",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/device_characterization/pmos.pdf",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/device_characterization/gm_id.svg",
+      "status": "AVAILABLE_NOT_SELECTED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "scripts/wp04/charge.py",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "src/wp04/network.hpp",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "documentation/wp04.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp04_20261215T064240Z/tt_27/audit.json",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp04_20261215T064240Z/reports/accuracy.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "verification_report",
+      "existing_path": "documentation/wp04.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp04/grid.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 64-82; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp04/charge.py",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "lines 8-23; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "src/wp04/network.hpp",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 22-33; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/device_characterization/nmos.pdf",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/device_characterization/pmos.pdf",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "proposed_explanatory_diagram",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "Conceptual gate/drain two-path charge integration diagram with zero-bias origin and measured discrepancy",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "missing_or_unresolved",
+      "existing_path": "",
+      "status": "MISSING",
+      "detail": "Independent frequency and grid-density convergence of AC-derived charge; nonzero source-body bias validation",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "reproduction_command",
+      "existing_path": "Makefile",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "make wp04_test WP04_RUN=results/runs/wp04_20261215T064240Z",
+      "locator": "",
+      "dependency": "Archived tables and project venv for replay; SG13G2 PDK and ngspice for fresh characterization"
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/wp02.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/wp04.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D03",
+      "title": "Physics-Based Behavioral Modeling",
+      "asset_category": "publication_readiness",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "M02 technical review and exact claim wording must close before D03 case study release",
+      "locator": "",
+      "dependency": ""
+    }
+  ]
+}

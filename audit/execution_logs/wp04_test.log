@@ -1,0 +1,30 @@
+cmake -S . -B build -DWITH_AMS=ON
+-- Project SystemC-AMS library: /home/manmathesh/projects/semiconductor-virtual-testing/dependencies/ams/lib-linux64/libsystemc-ams.so
+-- Configuring done (0.4s)
+-- Generating done (0.2s)
+-- Build files have been written to: /home/manmathesh/projects/semiconductor-virtual-testing/build
+cmake --build build --target twin -j2
+gmake[1]: Entering directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[2]: Entering directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[3]: Entering directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[4]: Entering directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[4]: Leaving directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+[100%] Built target twin
+gmake[3]: Leaving directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[2]: Leaving directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[1]: Leaving directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+cmake --build build --target grid_test -j2
+gmake[1]: Entering directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[2]: Entering directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[3]: Entering directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[4]: Entering directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[4]: Leaving directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+[100%] Built target grid_test
+gmake[3]: Leaving directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[2]: Leaving directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+gmake[1]: Leaving directory '/home/manmathesh/projects/semiconductor-virtual-testing/build'
+build/grid_test results/runs/wp04_20261215T064240Z/*/zero.txt
+max normalized two-sided difference 1.24742e-10
+WP04_RUN=results/runs/wp04_20261215T064240Z PYTHONPATH=. .venv/bin/python -m pytest scripts/wp04/test_twin.py scripts/measurements/test_transient.py
+..............                                                           [100%]
+14 passed in 10.17s

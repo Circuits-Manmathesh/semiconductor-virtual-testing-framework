@@ -1,0 +1,14 @@
+======================================================
+ IHP SG13G2 AUTOMATION ENVIRONMENT
+======================================================
+VIRTUAL_ENV = /home/manmathesh/ihp_env
+PDK_ROOT    = /home/manmathesh/ihp_workspace/IHP-Open-PDK
+PDK         = ihp-sg13g2
+PDKPATH     = /home/manmathesh/ihp_workspace/IHP-Open-PDK/ihp-sg13g2
+Python      = /home/manmathesh/ihp_env/bin/python
+ngspice     = /home/manmathesh/eda/openic/opt/ngspice-43/bin/ngspice
+Xyce        = /home/manmathesh/eda/openic/opt/xyce-7.8/bin/Xyce
+Xschem      = /home/manmathesh/eda/openic/opt/xschem-3.4.6/bin/xschem
+KLayout     = /usr/bin/klayout
+openEMS     = /home/manmathesh/eda/openic/opt/openEMS/bin/openEMS
+======================================================

@@ -1,0 +1,5 @@
+.subckt inverter VIN VOUT VDD VSS
+*.PININFO VIN:I VOUT:O VDD:B VSS:B
+XMP VOUT VIN VDD VDD sg13_lv_pmos w=2.1u l=0.13u ng=1 m=1 mm_ok=0
+XMN VOUT VIN VSS VSS sg13_lv_nmos w=1u l=0.13u ng=1 m=1 mm_ok=0
+.ends

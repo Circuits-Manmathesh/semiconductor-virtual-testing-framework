@@ -1,0 +1,63 @@
+{
+  "source_run": "wp03c_20261214T153000Z",
+  "tables": {
+    "wp03c_electrical.csv": {
+      "rows": 18,
+      "sha256": "deda44d4d3241bd3b5bc65b4f62f581ee75bbfaed24f1051081147cc29da5b5d",
+      "sources": [
+        "results/runs/wp03c_20261214T153000Z/nominal_results.json",
+        "results/runs/wp03c_20261214T153000Z/focused_results.json",
+        "results/runs/wp03c_20261214T153000Z/recovery/output_driver_sf_27_1.2_5_20_gear_2p5ps/results.json"
+      ]
+    },
+    "wp03c_capacitance.csv": {
+      "rows": 3,
+      "sha256": "e5e3ad178e2bd5f76d55618ff2d066330f11b88e42644a39c9241cb5baffb53d",
+      "sources": [
+        "results/runs/wp03c_20261214T153000Z/capacitance/results.json"
+      ]
+    },
+    "wp03c_terminal_mapping.csv": {
+      "rows": 24,
+      "sha256": "8352073104aa99690cd7f5c8f5eb42cb13bac88ac9ac5e5eb2e0f6e8f5b72fbd",
+      "sources": [
+        "results/runs/wp03c_20261214T153000Z/reconciled/mapping.json",
+        "results/runs/wp03c_20261214T153000Z/reconciled/terminal_resistance.json"
+      ]
+    },
+    "wp03c_die_electrical.csv": {
+      "rows": 6,
+      "sha256": "970c731156b86fd2612fe99ff15b63b30a00bd084f4c9db332c34485f9edcce0",
+      "sources": [
+        "results/runs/wp03c_20261214T153000Z/sim/full_die_nominal/results.json",
+        "results/runs/wp03c_20261214T153000Z/sim/full_die_ff_light/results.json",
+        "results/runs/wp03c_20261214T153000Z/sim/full_die_ss_heavy/results.json"
+      ]
+    },
+    "wp03c_mos_stress.csv": {
+      "rows": 252,
+      "sha256": "c820d2a9052a0a01844455906d0fc1c724f887859c7a88f29aa62e3b8c29c274",
+      "sources": [
+        "results/runs/wp03c_20261214T153000Z/sim/full_die_nominal/results.json",
+        "results/runs/wp03c_20261214T153000Z/sim/full_die_ff_light/results.json",
+        "results/runs/wp03c_20261214T153000Z/sim/full_die_ss_heavy/results.json"
+      ]
+    },
+    "wp03c_protection_stress.csv": {
+      "rows": 24,
+      "sha256": "37c8ed497b9fd8bfd4c5a591edc7650f2e23010a61818073bf6e871a4afb9f9b",
+      "sources": [
+        "results/runs/wp03c_20261214T153000Z/sim/full_die_nominal/results.json",
+        "results/runs/wp03c_20261214T153000Z/sim/full_die_ff_light/results.json",
+        "results/runs/wp03c_20261214T153000Z/sim/full_die_ss_heavy/results.json"
+      ]
+    },
+    "wp03c_engineering_status.json": {
+      "rows": 1,
+      "sha256": "23fec5d5c281e6c47da70a34e78b42071d2465ca74689bdbbca90bb65234a9e8",
+      "sources": [
+        "results/runs/wp03c_20261214T153000Z/engineering_status.json"
+      ]
+    }
+  }
+}

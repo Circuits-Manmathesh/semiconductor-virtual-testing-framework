@@ -1,0 +1,31 @@
+WP05 protected_supply_current_11
+.lib cornerMOSlv.lib mos_tt
+.temp 27
+.options reltol=1e-5 abstol=1e-15 vntol=1e-7
+.include /home/manmathesh/projects/semiconductor-virtual-testing/results/runs/wp03c_20261214T153000Z/inverter_access/reconciled/inverter_access_hybrid.spice
+Vin src 0 pulse(0 1.2 500p 20p 20p 5000p 100n)
+.include /home/manmathesh/ihp_workspace/IHP-Open-PDK/ihp-sg13g2/libs.tech/ngspice/models/sg13g2_esd.lib
+Vdd supply 0 pwl(0 1.2 500p 1.2 600p 1.188 900p 1.188 1000p 1.2)
+Rsrc src line 50
+Lline line tip 0.2n
+Rcontact tip pin 0.5
+Cin pin 0 200f
+Rpower supply feed 0.5
+Lpower feed rail 0.15n
+Rground ret rtn 0.5
+Lground rtn 0 0.15n
+Cdec rail ret 20p
+Xdut pin drive rail ret inverter_access_hybrid
+Rprobe drive tipout 25
+Lprobe tipout rx 2n
+Cprobe rx 0 80f
+Rterm rx 0 1000000
+Cload rx 0 10f
+.control
+set wr_singlescale
+set numdgt=14
+tran 2p 10540p 0 2p
+wrdata wave v(src) v(rx) i(Vdd) v(pin) v(rail) v(ret) v(drive) v(supply) v(xdut.p03c_003_vss.t1)-v(xdut.p03c_003_vss.t0) v(xdut.p03c_003_vdd.t1)-v(xdut.p03c_003_vdd.t0)
+quit
+.endc
+.end

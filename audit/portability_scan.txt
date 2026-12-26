@@ -1,0 +1,7 @@
+absolute_path_hits=6
+audit/d01_d10_publication_asset_matrix.csv
+audit/missing_evidence_register.csv
+audit/evidence_manifest.json
+publications/committee_research_presentation.md
+demonstrations/D10_research_integrity_and_reproducibility/assets.json
+documentation/presentation_materials/physical_design/wp03c_figures.json

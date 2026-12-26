@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "scope": "research protected-access electrical screening on frozen die geometry",
+  "source_checkpoint": "e66fc83",
+  "foundry_reliability": "UNQUALIFIED",
+  "production_and_fabrication_release": "ON_HOLD",
+  "process_corners": [
+    "tt",
+    "ss",
+    "ff",
+    "sf",
+    "fs"
+  ],
+  "temperatures_c": [
+    -40,
+    27,
+    125
+  ],
+  "supply_v": [
+    1.08,
+    1.2,
+    1.32
+  ],
+  "inverter": {
+    "slew_ps": [
+      20,
+      100
+    ],
+    "receiver_load_ff": [
+      2,
+      10,
+      25
+    ],
+    "screen_limits": {
+      "propagation_delay_ns": 1.0,
+      "transition_ns": 1.5,
+      "settling_ns": 3.0,
+      "cycle_energy_pj": 1.2,
+      "input_capacitance_ff": 500,
+      "peak_supply_current_ma": 3.0
+    }
+  },
+  "output_driver": {
+    "slew_ps": [
+      20
+    ],
+    "receiver_load_pf": [
+      1,
+      5
+    ],
+    "fixture": {
+      "series_r_ohm": 25,
+      "series_l_h": 2e-09,
+      "shunt_capacitance_f": 1e-13,
+      "termination_ohm": 1000000
+    },
+    "screen_limits": {
+      "propagation_delay_ns": 10.0,
+      "transition_ns": 24.0,
+      "settling_ns": 40.0,
+      "cycle_energy_pj": 15.0,
+      "input_capacitance_ff": 500,
+      "peak_supply_current_ma": 10.0
+    }
+  },
+  "measurement": {
+    "input_crossing_fraction": 0.5,
+    "output_crossing_fraction": 0.5,
+    "rise_fall_fractions": [
+      0.1,
+      0.9
+    ],
+    "settling_band_fraction": 0.02,
+    "numerical_refinement_factor": 2,
+    "max_workers": 2
+  },
+  "acceptance_note": "Research screening targets fixed before protected transient simulation. Violations are retained. Compact-model terminal screens and model diode simulations do not establish foundry reliability or ESD qualification."
+}

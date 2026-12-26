@@ -1,0 +1,52 @@
+{
+  "corners": [
+    "tt",
+    "ss",
+    "ff",
+    "sf",
+    "fs"
+  ],
+  "supply_v": [
+    1.08,
+    1.2,
+    1.32
+  ],
+  "temperature_c": [
+    -40,
+    27,
+    125
+  ],
+  "slew_ps": [
+    20,
+    100
+  ],
+  "load_ff": [
+    2,
+    10,
+    25
+  ],
+  "width_nm": [
+    500,
+    1000,
+    1500
+  ],
+  "length_nm": [
+    130,
+    180
+  ],
+  "fingers": [
+    1,
+    2
+  ],
+  "limits": {
+    "trip_offset": 0.08,
+    "margin_deficit": 0.2,
+    "delay_ps": 120,
+    "transition_ps": 250,
+    "skew": 0.35,
+    "leakage_na": 100,
+    "excess_fj": 10,
+    "cin_ff": 10,
+    "area_um2": 0.9
+  }
+}

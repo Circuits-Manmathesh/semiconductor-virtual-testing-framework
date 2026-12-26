@@ -1,0 +1,347 @@
+{
+  "schema": 1,
+  "status": "STRUCTURAL_VERIFIED",
+  "top": "research_testchip",
+  "primary_ports": [
+    "INV_VIN",
+    "INV_VOUT",
+    "INV_VDD",
+    "DRV_VIN",
+    "DRV_VOUT",
+    "DRV_VDD",
+    "VSS"
+  ],
+  "device_count": 8,
+  "terminal_count": 24,
+  "original_pex_sha256": "2a3449ee30bd214e3bfe341e0ae4651324765d3c6b5295e9800b919a2a420a19",
+  "probed_pex_sha256": "c7649655400ddb8919cc160756ee7505c3537a0ccfe4f64603951b6b7042bba4",
+  "frozen_gds_sha256": "34f62db36fcf714dd4c7dd6a07169018e82af47a2db737a734f8321641b40fdb",
+  "lvs_sha256": "da072694e897e0fdb46039f1478f2cd0c3e7351534d1abff1f615239fcf4279d",
+  "pdk_model_sha256": "4a4fb26a87f64bc6ed807f161cc7b3afaeb8d5ca7230b08ebba728e805caa925",
+  "original_magic_capacitance": {
+    "nonzero_count": 3799,
+    "zero_count": 496,
+    "element_sum_f": 5.9415353499999995e-12
+  },
+  "probed_magic_capacitance": {
+    "nonzero_count": 3808,
+    "zero_count": 496,
+    "element_sum_f": 5.94153542e-12
+  },
+  "netlist": "results/runs/wp03c_20261214T153000Z/reconciled/research_testchip_hybrid.spice",
+  "netlist_sha256": "ea641159de5650b17b3a5f2bb3c44dafd2337ffece1a1a0f56f7360c6d7e7fab",
+  "devices": [
+    {
+      "id": "p03c_000",
+      "model": "diodevdd_2kv",
+      "multiplicity": 1,
+      "terminal_order": [
+        "VDD",
+        "PAD",
+        "VSS"
+      ],
+      "terminals": {
+        "VDD": {
+          "spice_node": "p03c_000_vdd",
+          "dc_net": "INV_VDD",
+          "port_index": 8,
+          "gds_x_nm": -151850,
+          "gds_y_nm": 88990,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        },
+        "PAD": {
+          "spice_node": "p03c_000_pad",
+          "dc_net": "INV_VIN",
+          "port_index": 9,
+          "gds_x_nm": -161320,
+          "gds_y_nm": 88535,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        },
+        "VSS": {
+          "spice_node": "p03c_000_vss",
+          "dc_net": "VSS",
+          "port_index": 10,
+          "gds_x_nm": -156140,
+          "gds_y_nm": 70675,
+          "layer": "metal1",
+          "location_error_nm": 0.0
+        }
+      }
+    },
+    {
+      "id": "p03c_001",
+      "model": "diodevss_2kv",
+      "multiplicity": 1,
+      "terminal_order": [
+        "VDD",
+        "PAD",
+        "VSS"
+      ],
+      "terminals": {
+        "VDD": {
+          "spice_node": "p03c_001_vdd",
+          "dc_net": "INV_VDD",
+          "port_index": 11,
+          "gds_x_nm": -91140,
+          "gds_y_nm": 106375,
+          "layer": "metal1",
+          "location_error_nm": 0.0
+        },
+        "PAD": {
+          "spice_node": "p03c_001_pad",
+          "dc_net": "INV_VIN",
+          "port_index": 12,
+          "gds_x_nm": -96200,
+          "gds_y_nm": 88535,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        },
+        "VSS": {
+          "spice_node": "p03c_001_vss",
+          "dc_net": "VSS",
+          "port_index": 13,
+          "gds_x_nm": -86850,
+          "gds_y_nm": 88990,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        }
+      }
+    },
+    {
+      "id": "p03c_002",
+      "model": "diodevdd_2kv",
+      "multiplicity": 1,
+      "terminal_order": [
+        "VDD",
+        "PAD",
+        "VSS"
+      ],
+      "terminals": {
+        "VDD": {
+          "spice_node": "p03c_002_vdd",
+          "dc_net": "INV_VDD",
+          "port_index": 14,
+          "gds_x_nm": 87150,
+          "gds_y_nm": 88990,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        },
+        "PAD": {
+          "spice_node": "p03c_002_pad",
+          "dc_net": "INV_VOUT",
+          "port_index": 15,
+          "gds_x_nm": 77680,
+          "gds_y_nm": 88535,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        },
+        "VSS": {
+          "spice_node": "p03c_002_vss",
+          "dc_net": "VSS",
+          "port_index": 16,
+          "gds_x_nm": 82860,
+          "gds_y_nm": 70675,
+          "layer": "metal1",
+          "location_error_nm": 0.0
+        }
+      }
+    },
+    {
+      "id": "p03c_003",
+      "model": "diodevss_2kv",
+      "multiplicity": 1,
+      "terminal_order": [
+        "VDD",
+        "PAD",
+        "VSS"
+      ],
+      "terminals": {
+        "VDD": {
+          "spice_node": "p03c_003_vdd",
+          "dc_net": "INV_VDD",
+          "port_index": 17,
+          "gds_x_nm": 148860,
+          "gds_y_nm": 106375,
+          "layer": "metal1",
+          "location_error_nm": 0.0
+        },
+        "PAD": {
+          "spice_node": "p03c_003_pad",
+          "dc_net": "INV_VOUT",
+          "port_index": 18,
+          "gds_x_nm": 143800,
+          "gds_y_nm": 88535,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        },
+        "VSS": {
+          "spice_node": "p03c_003_vss",
+          "dc_net": "VSS",
+          "port_index": 19,
+          "gds_x_nm": 153150,
+          "gds_y_nm": 88990,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        }
+      }
+    },
+    {
+      "id": "p03c_004",
+      "model": "diodevdd_2kv",
+      "multiplicity": 1,
+      "terminal_order": [
+        "VDD",
+        "PAD",
+        "VSS"
+      ],
+      "terminals": {
+        "VDD": {
+          "spice_node": "p03c_004_vdd",
+          "dc_net": "DRV_VDD",
+          "port_index": 20,
+          "gds_x_nm": 348150,
+          "gds_y_nm": 88990,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        },
+        "PAD": {
+          "spice_node": "p03c_004_pad",
+          "dc_net": "DRV_VIN",
+          "port_index": 21,
+          "gds_x_nm": 338680,
+          "gds_y_nm": 88535,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        },
+        "VSS": {
+          "spice_node": "p03c_004_vss",
+          "dc_net": "VSS",
+          "port_index": 22,
+          "gds_x_nm": 343860,
+          "gds_y_nm": 70675,
+          "layer": "metal1",
+          "location_error_nm": 0.0
+        }
+      }
+    },
+    {
+      "id": "p03c_005",
+      "model": "diodevss_2kv",
+      "multiplicity": 1,
+      "terminal_order": [
+        "VDD",
+        "PAD",
+        "VSS"
+      ],
+      "terminals": {
+        "VDD": {
+          "spice_node": "p03c_005_vdd",
+          "dc_net": "DRV_VDD",
+          "port_index": 23,
+          "gds_x_nm": 408860,
+          "gds_y_nm": 106375,
+          "layer": "metal1",
+          "location_error_nm": 0.0
+        },
+        "PAD": {
+          "spice_node": "p03c_005_pad",
+          "dc_net": "DRV_VIN",
+          "port_index": 24,
+          "gds_x_nm": 403800,
+          "gds_y_nm": 88535,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        },
+        "VSS": {
+          "spice_node": "p03c_005_vss",
+          "dc_net": "VSS",
+          "port_index": 25,
+          "gds_x_nm": 413150,
+          "gds_y_nm": 88990,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        }
+      }
+    },
+    {
+      "id": "p03c_006",
+      "model": "diodevdd_2kv",
+      "multiplicity": 1,
+      "terminal_order": [
+        "VDD",
+        "PAD",
+        "VSS"
+      ],
+      "terminals": {
+        "VDD": {
+          "spice_node": "p03c_006_vdd",
+          "dc_net": "DRV_VDD",
+          "port_index": 26,
+          "gds_x_nm": 587150,
+          "gds_y_nm": 88990,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        },
+        "PAD": {
+          "spice_node": "p03c_006_pad",
+          "dc_net": "DRV_VOUT",
+          "port_index": 27,
+          "gds_x_nm": 577680,
+          "gds_y_nm": 88535,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        },
+        "VSS": {
+          "spice_node": "p03c_006_vss",
+          "dc_net": "VSS",
+          "port_index": 28,
+          "gds_x_nm": 582860,
+          "gds_y_nm": 70675,
+          "layer": "metal1",
+          "location_error_nm": 0.0
+        }
+      }
+    },
+    {
+      "id": "p03c_007",
+      "model": "diodevss_2kv",
+      "multiplicity": 1,
+      "terminal_order": [
+        "VDD",
+        "PAD",
+        "VSS"
+      ],
+      "terminals": {
+        "VDD": {
+          "spice_node": "p03c_007_vdd",
+          "dc_net": "DRV_VDD",
+          "port_index": 29,
+          "gds_x_nm": 648860,
+          "gds_y_nm": 106375,
+          "layer": "metal1",
+          "location_error_nm": 0.0
+        },
+        "PAD": {
+          "spice_node": "p03c_007_pad",
+          "dc_net": "DRV_VOUT",
+          "port_index": 30,
+          "gds_x_nm": 643800,
+          "gds_y_nm": 88535,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        },
+        "VSS": {
+          "spice_node": "p03c_007_vss",
+          "dc_net": "VSS",
+          "port_index": 31,
+          "gds_x_nm": 653150,
+          "gds_y_nm": 88990,
+          "layer": "metal2",
+          "location_error_nm": 0.0
+        }
+      }
+    }
+  ]
+}

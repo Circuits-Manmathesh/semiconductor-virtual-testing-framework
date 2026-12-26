@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this preliminary research portfolio. Cite a versioned release when available."
+title: "Physics-Based Digital Twins and Intelligent Virtual Semiconductor Testing"
+authors:
+  - family-names: Mishra
+    given-names: Manmathesh
+type: software
+version: "1.0.0"
+license: Apache-2.0
+abstract: >-
+  Preliminary independent research demonstrating a physics-aware SG13G2
+  virtual semiconductor testing framework. The portfolio reports qualified
+  simulation evidence and limitations; it does not claim physical silicon
+  validation or a qualified commercial ATE product.

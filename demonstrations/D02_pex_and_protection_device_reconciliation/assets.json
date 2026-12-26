@@ -1,0 +1,404 @@
+{
+  "demonstration": "D02",
+  "source_manifest": "evidence_assets/D02/asset_manifest.json",
+  "selected_figures": [
+    {
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/wp03c_terminal_resistance.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": "",
+      "sha256": "d7e737f7239d0248c4205c356b47cd08e95017b2a321b541583362de4fea4763",
+      "packaged_path": "evidence_assets/D02/figures/wp03c_terminal_resistance.svg"
+    },
+    {
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/wp03c_fill_capacitance.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": "",
+      "sha256": "c861c67f26e6da154b13bca24c7a2b369e9c0fa03b044f281d37a894812c9319",
+      "packaged_path": "evidence_assets/D02/figures/wp03c_fill_capacitance.svg"
+    }
+  ],
+  "code_excerpts": [
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp03c/reconcile.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 77-106; pin to historical commit",
+      "dependency": "",
+      "sha256": "701ea88a1152376909adfd9f3958b966edb2a274c6793d066fc85c88efd04de9",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D02/code_excerpts/reconcile_77_106.txt",
+      "source_matches_current": true
+    },
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp03c/terminal_resistance.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 1-45; pin to historical commit",
+      "dependency": "",
+      "sha256": "cf296aebf4e65714b99d51c00e39b0c5608354ec511bc7fad427d652377060fd",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D02/code_excerpts/terminal_resistance_1_45.txt",
+      "source_matches_current": true
+    }
+  ],
+  "all_matrix_categories": [
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp03c/discover.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp03c/magic_adapter.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp03c/reconcile.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp03c/terminal_resistance.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp03c/capacitance.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "design/wp03/access/inverter_access.gds",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "design/wp03/access/output_driver_access.gds",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "design/wp03/integration/research_testchip.gds",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "electrical_network",
+      "existing_path": "results/runs/wp03c_20261214T153000Z/reconciled/research_testchip_hybrid.spice",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "electrical_network",
+      "existing_path": "results/runs/wp03c_20261214T153000Z/inverter_access/reconciled/inverter_access_hybrid.spice",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "electrical_network",
+      "existing_path": "results/runs/wp03c_20261214T153000Z/reconciled/mapping.json",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp03c_20261214T153000Z/reconciled/terminal_resistance.json",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp03c_20261214T153000Z/capacitance/results.json",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp03c_20261214T153000Z/capacitance/model_pair_0.2/admittance.dat",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp03c_20261214T153000Z/fill_comparison_ihp/results.json",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "research_publication_v1/m02_pex_reconciliation.json",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/wp03c_terminal_resistance.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/wp03c_capacitance_cv.svg",
+      "status": "AVAILABLE_NOT_SELECTED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/wp03c_fill_capacitance.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "scripts/wp03c/terminal_resistance.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "scripts/wp03c/capacitance.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "documentation/wp03c.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp03c_20261214T153000Z/reconciled/mapping.json",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp03c_20261214T153000Z/reconciled/terminal_resistance.json",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "verification_report",
+      "existing_path": "documentation/wp03c.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp03c/reconcile.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 77-106; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp03c/terminal_resistance.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 1-45; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/wp03c_terminal_resistance.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/wp03c_fill_capacitance.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "proposed_explanatory_diagram",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "Conceptual ownership diagram for Magic RC, compact MOS charge, PDK protection junctions and external fixture",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "missing_or_unresolved",
+      "existing_path": "",
+      "status": "MISSING",
+      "detail": "Independent field-solver calibration of floating-fill capacitance; full protected factorial matrix; individual dynamic diode current validation",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "reproduction_command",
+      "existing_path": "Makefile",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "make wp03c_test; make wp03c_handoff",
+      "locator": "",
+      "dependency": "Project venv and archived WP03C run for replay; IHP SG13G2 PDK, KLayout, Magic, ngspice for fresh extraction"
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/wp03b.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/wp03c.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D02",
+      "title": "PEX and Extraction Reconciliation",
+      "asset_category": "publication_readiness",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "M02 technical review and exact claim wording must close before D02 case study release",
+      "locator": "",
+      "dependency": ""
+    }
+  ]
+}

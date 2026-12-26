@@ -1,0 +1,176 @@
+{
+  "status": "PASS",
+  "terminal_count": 24,
+  "terminals": [
+    {
+      "device": "p03c_000",
+      "terminal": "VDD",
+      "external_port": "INV_VDD",
+      "effective_resistance_ohm": 31.97468746895099,
+      "graph_edges": 2252
+    },
+    {
+      "device": "p03c_001",
+      "terminal": "VDD",
+      "external_port": "INV_VDD",
+      "effective_resistance_ohm": 30.57238748351886,
+      "graph_edges": 2252
+    },
+    {
+      "device": "p03c_002",
+      "terminal": "VDD",
+      "external_port": "INV_VDD",
+      "effective_resistance_ohm": 34.18718748222334,
+      "graph_edges": 2252
+    },
+    {
+      "device": "p03c_003",
+      "terminal": "VDD",
+      "external_port": "INV_VDD",
+      "effective_resistance_ohm": 37.68168748378129,
+      "graph_edges": 2252
+    },
+    {
+      "device": "p03c_000",
+      "terminal": "PAD",
+      "external_port": "INV_VIN",
+      "effective_resistance_ohm": 28.35632189026328,
+      "graph_edges": 337
+    },
+    {
+      "device": "p03c_001",
+      "terminal": "PAD",
+      "external_port": "INV_VIN",
+      "effective_resistance_ohm": 30.961621899442047,
+      "graph_edges": 337
+    },
+    {
+      "device": "p03c_000",
+      "terminal": "VSS",
+      "external_port": "VSS",
+      "effective_resistance_ohm": 45.99530556533804,
+      "graph_edges": 4921
+    },
+    {
+      "device": "p03c_001",
+      "terminal": "VSS",
+      "external_port": "VSS",
+      "effective_resistance_ohm": 39.72247800679139,
+      "graph_edges": 4921
+    },
+    {
+      "device": "p03c_002",
+      "terminal": "VSS",
+      "external_port": "VSS",
+      "effective_resistance_ohm": 36.05111733533263,
+      "graph_edges": 4921
+    },
+    {
+      "device": "p03c_003",
+      "terminal": "VSS",
+      "external_port": "VSS",
+      "effective_resistance_ohm": 30.20974834582104,
+      "graph_edges": 4921
+    },
+    {
+      "device": "p03c_004",
+      "terminal": "VSS",
+      "external_port": "VSS",
+      "effective_resistance_ohm": 45.58845938273465,
+      "graph_edges": 4921
+    },
+    {
+      "device": "p03c_005",
+      "terminal": "VSS",
+      "external_port": "VSS",
+      "effective_resistance_ohm": 40.48726694875869,
+      "graph_edges": 4921
+    },
+    {
+      "device": "p03c_006",
+      "terminal": "VSS",
+      "external_port": "VSS",
+      "effective_resistance_ohm": 37.24987753620276,
+      "graph_edges": 4921
+    },
+    {
+      "device": "p03c_007",
+      "terminal": "VSS",
+      "external_port": "VSS",
+      "effective_resistance_ohm": 31.11132096063124,
+      "graph_edges": 4921
+    },
+    {
+      "device": "p03c_002",
+      "terminal": "PAD",
+      "external_port": "INV_VOUT",
+      "effective_resistance_ohm": 28.145909378497123,
+      "graph_edges": 1440
+    },
+    {
+      "device": "p03c_003",
+      "terminal": "PAD",
+      "external_port": "INV_VOUT",
+      "effective_resistance_ohm": 30.79070938784368,
+      "graph_edges": 1440
+    },
+    {
+      "device": "p03c_004",
+      "terminal": "VDD",
+      "external_port": "DRV_VDD",
+      "effective_resistance_ohm": 31.97468749769231,
+      "graph_edges": 2262
+    },
+    {
+      "device": "p03c_005",
+      "terminal": "VDD",
+      "external_port": "DRV_VDD",
+      "effective_resistance_ohm": 30.572387491349566,
+      "graph_edges": 2262
+    },
+    {
+      "device": "p03c_006",
+      "terminal": "VDD",
+      "external_port": "DRV_VDD",
+      "effective_resistance_ohm": 34.18718749936929,
+      "graph_edges": 2262
+    },
+    {
+      "device": "p03c_007",
+      "terminal": "VDD",
+      "external_port": "DRV_VDD",
+      "effective_resistance_ohm": 37.681687492726766,
+      "graph_edges": 2262
+    },
+    {
+      "device": "p03c_004",
+      "terminal": "PAD",
+      "external_port": "DRV_VIN",
+      "effective_resistance_ohm": 28.356321890228575,
+      "graph_edges": 337
+    },
+    {
+      "device": "p03c_005",
+      "terminal": "PAD",
+      "external_port": "DRV_VIN",
+      "effective_resistance_ohm": 30.961621899432593,
+      "graph_edges": 337
+    },
+    {
+      "device": "p03c_006",
+      "terminal": "PAD",
+      "external_port": "DRV_VOUT",
+      "effective_resistance_ohm": 28.14590937849704,
+      "graph_edges": 1443
+    },
+    {
+      "device": "p03c_007",
+      "terminal": "PAD",
+      "external_port": "DRV_VOUT",
+      "effective_resistance_ohm": 30.790709387843602,
+      "graph_edges": 1443
+    }
+  ],
+  "min_resistance_ohm": 28.14590937849704,
+  "max_resistance_ohm": 45.99530556533804
+}

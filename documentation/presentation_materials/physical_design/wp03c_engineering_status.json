@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "run": "wp03c_20261214T153000Z",
+  "mapping": {
+    "research_testchip": {
+      "status": "STRUCTURAL_VERIFIED",
+      "devices": 8,
+      "terminals": 24,
+      "resistance_status": "PASS",
+      "min_ohm": 28.14590937849704,
+      "max_ohm": 45.99530556533804
+    },
+    "inverter_access": {
+      "status": "STRUCTURAL_VERIFIED",
+      "devices": 4,
+      "terminals": 12,
+      "resistance_status": "PASS",
+      "min_ohm": 28.145909378497123,
+      "max_ohm": 45.94577312574177
+    },
+    "output_driver_access": {
+      "status": "STRUCTURAL_VERIFIED",
+      "devices": 4,
+      "terminals": 12,
+      "resistance_status": "PASS",
+      "min_ohm": 28.145909378519697,
+      "max_ohm": 45.8313878583226
+    }
+  },
+  "frozen_files_passed": 17,
+  "nominal_count": 5,
+  "focused_count": 12,
+  "focused_reused": 1,
+  "focused_initial_failures": 1,
+  "focused_recovery_status": "PASS",
+  "protection_capacitance_cv": "PASS",
+  "full_die": "PASS_MEASUREMENT",
+  "focused_die": {
+    "full_die_nominal": "PASS_MEASUREMENT",
+    "full_die_ff_light": "PASS_MEASUREMENT",
+    "full_die_ss_heavy": "PASS_MEASUREMENT"
+  },
+  "focused_die_screen_violations": [],
+  "max_mos_terminal_abs_v": 1.3875774464,
+  "max_mos_duration_beyond_model_1p6_s": 0.0,
+  "compact_model_terminal_screen": "PASS",
+  "numerical_refinement": [
+    "FAILED",
+    "FAILED"
+  ],
+  "inverter_fallback_refinement": "PASS",
+  "driver_fallback_refinement": "PASS",
+  "fill_comparison": "PASS",
+  "output_pad_ac": "PASS",
+  "floating_fill_parasitic_accuracy": "UNQUALIFIED_WITHOUT_INDEPENDENT_FIELD_CORRELATION",
+  "extraction_validation": "PASS",
+  "waveform_measurements": "PASS_WITH_PRESERVED_NUMERICAL_FAILURE",
+  "protected_research_screen": "FAIL",
+  "screen_violations": [
+    {
+      "dut": "inverter",
+      "level": "protected_extracted",
+      "corner": "tt",
+      "temperature_c": 27,
+      "supply_v": 1.2,
+      "load": 10,
+      "metric": "peak_current"
+    },
+    {
+      "dut": "inverter",
+      "level": "protected_extracted",
+      "corner": "tt",
+      "temperature_c": 27,
+      "supply_v": 1.2,
+      "load": 2,
+      "metric": "peak_current"
+    },
+    {
+      "dut": "inverter",
+      "level": "protected_extracted",
+      "corner": "tt",
+      "temperature_c": 27,
+      "supply_v": 1.2,
+      "load": 25,
+      "metric": "peak_current"
+    },
+    {
+      "dut": "inverter",
+      "level": "protected_extracted",
+      "corner": "ss",
+      "temperature_c": 125,
+      "supply_v": 1.08,
+      "load": 25,
+      "metric": "peak_current"
+    },
+    {
+      "dut": "inverter",
+      "level": "protected_extracted",
+      "corner": "ff",
+      "temperature_c": -40,
+      "supply_v": 1.32,
+      "load": 2,
+      "metric": "peak_current"
+    },
+    {
+      "dut": "inverter",
+      "level": "protected_extracted",
+      "corner": "sf",
+      "temperature_c": 27,
+      "supply_v": 1.2,
+      "load": 10,
+      "metric": "peak_current"
+    },
+    {
+      "dut": "inverter",
+      "level": "protected_extracted",
+      "corner": "fs",
+      "temperature_c": 27,
+      "supply_v": 1.2,
+      "load": 10,
+      "metric": "peak_current"
+    }
+  ],
+  "full_factorial_protected_matrix": "NOT_EXECUTED",
+  "foundry_reliability": "UNQUALIFIED",
+  "production_and_fabrication_release": "ON_HOLD"
+}

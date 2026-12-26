@@ -1,0 +1,60 @@
+{
+  "cases": 86,
+  "comparisons": 258,
+  "max_absolute_percentage_point_delta": {
+    "output_rms_over_supply_pct": 3.552713678800501e-15,
+    "delay_pct": 0.0,
+    "transition_pct": 0.0,
+    "settling_pct": 0.0,
+    "energy_pct": 6.661338147750939e-14,
+    "peak_pct": 0.0
+  },
+  "by_partition_level": {
+    "calibration_M1": {
+      "total": 50,
+      "all_six_pass": 0,
+      "incomplete": 4
+    },
+    "calibration_M2": {
+      "total": 50,
+      "all_six_pass": 17,
+      "incomplete": 0
+    },
+    "calibration_M3": {
+      "total": 50,
+      "all_six_pass": 50,
+      "incomplete": 0
+    },
+    "test_M1": {
+      "total": 18,
+      "all_six_pass": 0,
+      "incomplete": 0
+    },
+    "test_M2": {
+      "total": 18,
+      "all_six_pass": 1,
+      "incomplete": 0
+    },
+    "test_M3": {
+      "total": 18,
+      "all_six_pass": 18,
+      "incomplete": 0
+    },
+    "validation_M1": {
+      "total": 18,
+      "all_six_pass": 0,
+      "incomplete": 7
+    },
+    "validation_M2": {
+      "total": 18,
+      "all_six_pass": 5,
+      "incomplete": 0
+    },
+    "validation_M3": {
+      "total": 18,
+      "all_six_pass": 18,
+      "incomplete": 0
+    }
+  },
+  "source": "archived WP04 reference and M1-M3 waveforms; no simulation run"
+}

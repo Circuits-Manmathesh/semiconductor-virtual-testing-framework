@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "source": "75c1d3d",
+  "group": "MOS process corner across all DUTs, loads, temperatures, supplies and boundaries",
+  "calibration": [
+    "tt",
+    "sf",
+    "fs"
+  ],
+  "validation": [
+    "ss"
+  ],
+  "test": [
+    "ff"
+  ],
+  "component_data": "Independent static PDK device grids at requested process and temperature are model inputs. Only calibration circuit responses may train coefficients.",
+  "targets_percent": {
+    "output_rms_over_supply": 5,
+    "delay": 5,
+    "transition": 5,
+    "settling": 5,
+    "energy": 5,
+    "peak": 5
+  },
+  "half_step_delay_energy_percent": 1,
+  "max_charge_residual_fC": 1e-09,
+  "known_case": "Protected inverter 3 mA violations previously disclosed, excluded from blind claims",
+  "scope": "Intrinsic and standalone protected access. Filled die reserved. No qualification or release."
+}

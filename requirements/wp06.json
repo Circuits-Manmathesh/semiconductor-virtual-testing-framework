@@ -1,0 +1,155 @@
+{
+  "base": "d975093",
+  "corner": "tt",
+  "temperature_c": 27,
+  "vdd_v": 1.2,
+  "seeds": [
+    61,
+    137,
+    907,
+    1601,
+    2203
+  ],
+  "methods": [
+    "adaptive",
+    "spice_gp",
+    "grid",
+    "random",
+    "sobol",
+    "lhs"
+  ],
+  "access": {
+    "metric": "peak_ma",
+    "axes": {
+      "dip_mv": [
+        0,
+        3,
+        6,
+        9,
+        11,
+        14,
+        16,
+        19
+      ]
+    },
+    "test": [
+      [
+        2
+      ],
+      [
+        7
+      ],
+      [
+        13
+      ],
+      [
+        18
+      ]
+    ],
+    "calibration": [
+      [
+        1
+      ],
+      [
+        10
+      ]
+    ],
+    "budget": 5,
+    "prior": [
+      "pad_loaded"
+    ]
+  },
+  "inverter": {
+    "metric": "delay_ps",
+    "axes": {
+      "probe_ff": [
+        10,
+        25,
+        40,
+        55,
+        70,
+        85
+      ],
+      "dip_mv": [
+        0,
+        6,
+        13,
+        20
+      ]
+    },
+    "test": [
+      [
+        16,
+        3
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        32,
+        8
+      ],
+      [
+        32,
+        15
+      ],
+      [
+        47,
+        3
+      ],
+      [
+        47,
+        17
+      ],
+      [
+        50,
+        8
+      ],
+      [
+        50,
+        15
+      ],
+      [
+        63,
+        3
+      ],
+      [
+        63,
+        17
+      ],
+      [
+        78,
+        8
+      ],
+      [
+        78,
+        15
+      ]
+    ],
+    "calibration": [
+      [
+        28,
+        10
+      ],
+      [
+        52,
+        18
+      ]
+    ],
+    "budget": 10,
+    "prior": [
+      "inv_light",
+      "inv_static"
+    ]
+  },
+  "kernel_length": 0.45,
+  "prior_sigma": 0.6,
+  "jitter": 1e-06,
+  "ucb_beta": 1.5,
+  "policy": "Exact fixture points only. No charge inference. SPICE oracle for all new points. Paired calibration via WP05 gates only. Alternate UCB and straddle after two space-filling starts. Target metric only if both edges measurable. Holdout strictly after fitting. No known WP05 coordinates scored.",
+  "targets": {
+    "recall": 0.95,
+    "query_reduction": 0.5
+  }
+}

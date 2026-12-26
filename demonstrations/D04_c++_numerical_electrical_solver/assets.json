@@ -1,0 +1,314 @@
+{
+  "demonstration": "D04",
+  "source_manifest": "evidence_assets/D04/asset_manifest.json",
+  "selected_figures": [
+    {
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/digital_twins/cycles.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": "",
+      "sha256": "90edb7bcc12f44240cdf7cc46d82cbe35050436269499d58e4e60c500c786ef2",
+      "packaged_path": "evidence_assets/D04/figures/cycles.svg"
+    }
+  ],
+  "code_excerpts": [
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "src/wp04/network.hpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "lines 72-92; pin to historical commit",
+      "dependency": "",
+      "sha256": "ccc2616526ca91705f695b8c8d43ba14730a3824f3c4be3a95a8107cb09ba3f2",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D04/code_excerpts/network_72_92.txt",
+      "source_matches_current": true
+    },
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "src/wp04/network.hpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "lines 121-173; pin to historical commit",
+      "dependency": "",
+      "sha256": "ccc2616526ca91705f695b8c8d43ba14730a3824f3c4be3a95a8107cb09ba3f2",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D04/code_excerpts/network_121_173.txt",
+      "source_matches_current": true
+    }
+  ],
+  "all_matrix_categories": [
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "implementation_source",
+      "existing_path": "src/wp04/network.hpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "implementation_source",
+      "existing_path": "src/wp04/grid_test.cpp",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "implementation_source",
+      "existing_path": "src/wp04/main.cpp",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "",
+      "status": "NOT_APPLICABLE",
+      "detail": "This demonstration introduces no native IC design",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "electrical_network",
+      "existing_path": "results/runs/wp04_20261215T064240Z/case019/network",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp04_20261215T064240Z/case019/M3/wave",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp04_20261215T064240Z/reports/convergence.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp07_20261215T0724Z/report/peaks.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "research_publication_v1/m02_synthetic_solver_results.json",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/digital_twins/cycles.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/digital_twins/test_errors.svg",
+      "status": "AVAILABLE_NOT_SELECTED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "src/wp04/network.hpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "documentation/wp04.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp04_20261215T064240Z/case019/M3/log",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp04_20261215T064240Z/reports/convergence.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "verification_report",
+      "existing_path": "research_publication_v1/tests/synthetic_solver/interior_lead_failure.log",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "verification_report",
+      "existing_path": "documentation/wp04.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "verification_report",
+      "existing_path": "documentation/wp07.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "src/wp04/network.hpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "lines 72-92; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "src/wp04/network.hpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "lines 121-173; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/digital_twins/cycles.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "proposed_explanatory_diagram",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "Conceptual RLC companion stamp and Schur/Newton retained-node flow",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "missing_or_unresolved",
+      "existing_path": "",
+      "status": "MISSING",
+      "detail": "Broader conditioning study and protected-current peak convergence remain qualified; interior-node inductor endpoint is unsupported",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "reproduction_command",
+      "existing_path": "Makefile",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "make wp04_test WP04_RUN=results/runs/wp04_20261215T064240Z",
+      "locator": "",
+      "dependency": "C++17, Eigen3, SystemC, SystemC-AMS and project venv; archived grid and topology"
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/wp04.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/wp07.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D04",
+      "title": "C++ Numerical Electrical Solver",
+      "asset_category": "publication_readiness",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "M02 technical review and exact claim wording must close before D04 case study release",
+      "locator": "",
+      "dependency": ""
+    }
+  ]
+}

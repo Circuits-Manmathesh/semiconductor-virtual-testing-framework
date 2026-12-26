@@ -1,0 +1,8 @@
+name,dut,route,issues,dip_mv,value,probe_ff
+access_calibration_00,access,spice,peak_ma_pct,1,-0.18093077635931332,
+access_calibration_01,access,spice,peak_ma_pct,10,-0.18080531352299667,
+pad_loaded,access,m3_anchor,,20,0.31801595580830644,
+inverter_calibration_00,inverter,m3_anchor,,10,-0.25083372695374273,28.0
+inverter_calibration_01,inverter,m3_anchor,,18,0.06066571101207541,52.0
+inv_light,inverter,m3_anchor,,20,-0.5567739785515331,5.0
+inv_static,inverter,m3_anchor,,0,-0.5532674759662988,5.0

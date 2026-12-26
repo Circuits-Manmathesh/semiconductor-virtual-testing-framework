@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
+  <title id="title">Research lifecycle architecture: verified SG13G2 foundation and proposed research extensions</title>
+  <desc id="desc">A left-to-right lifecycle from physical IC design and extraction through device models, numerical simulation, virtual ATE, evidence and test optimization. Verified baseline blocks are green and solid. Future research extensions are blue and dashed. A feedback loop from future hardware correlation is proposed.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#36566f"/></marker>
+    <style>
+      .title { font: 700 28px sans-serif; fill: #17324d; }
+      .sub { font: 16px sans-serif; fill: #40566b; }
+      .label { font: 700 17px sans-serif; fill: #16324a; }
+      .body { font: 14px sans-serif; fill: #243b50; }
+      .small { font: 13px sans-serif; fill: #40566b; }
+      .base { fill: #e7f3ed; stroke: #287653; stroke-width: 3; }
+      .future { fill: #eef3fb; stroke: #315d99; stroke-width: 3; stroke-dasharray: 10 7; }
+      .link { stroke: #36566f; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .feedback { stroke: #315d99; stroke-width: 3; fill: none; stroke-dasharray: 10 7; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1400" height="820" fill="#ffffff"/>
+  <text x="48" y="52" class="title">From physics-aware virtual IC testing to coupled test digital twins</text>
+  <text x="48" y="82" class="sub">Research lifecycle architecture · current verified scope and proposed extensions are visually separated</text>
+
+  <rect x="48" y="122" width="1304" height="70" rx="12" class="base"/>
+  <text x="72" y="151" class="label">VERIFIED BASELINE · D01–D10</text>
+  <text x="72" y="176" class="body">SG13G2 physical design / selected PEX · bounded device LUTs · backward-Euler solver · SystemC-AMS virtual ATE · SPICE-referenced audits · finite-pool search · conditional diagnosis</text>
+
+  <text x="48" y="236" class="label">Integrated design-to-test flow</text>
+  <rect x="48" y="260" width="190" height="112" rx="10" class="base"/>
+  <text x="68" y="292" class="label">1 · Design</text><text x="68" y="319" class="body">Schematic, layout,</text><text x="68" y="341" class="body">selected DRC/LVS</text>
+  <path d="M238 316 H272" class="link"/>
+  <rect x="280" y="260" width="190" height="112" rx="10" class="base"/>
+  <text x="300" y="292" class="label">2 · Extract</text><text x="300" y="319" class="body">RC networks, terminal</text><text x="300" y="341" class="body">reconciliation</text>
+  <path d="M470 316 H504" class="link"/>
+  <rect x="512" y="260" width="190" height="112" rx="10" class="base"/>
+  <text x="532" y="292" class="label">3 · Model</text><text x="532" y="319" class="body">Current–charge LUTs,</text><text x="532" y="341" class="body">bounded validity</text>
+  <path d="M702 316 H736" class="link"/>
+  <rect x="744" y="260" width="190" height="112" rx="10" class="base"/>
+  <text x="764" y="292" class="label">4 · Simulate</text><text x="764" y="319" class="body">C++ transient solver,</text><text x="764" y="341" class="body">SPICE comparison</text>
+  <path d="M934 316 H968" class="link"/>
+  <rect x="976" y="260" width="190" height="112" rx="10" class="base"/>
+  <text x="996" y="292" class="label">5 · Measure</text><text x="996" y="319" class="body">SystemC-AMS TDF,</text><text x="996" y="341" class="body">assumed fixture</text>
+  <path d="M1166 316 H1200" class="link"/>
+  <rect x="1208" y="260" width="144" height="112" rx="10" class="base"/>
+  <text x="1224" y="292" class="label">6 · Decide</text><text x="1224" y="319" class="body">Search +</text><text x="1224" y="341" class="body">diagnosis</text>
+
+  <text x="48" y="427" class="label">Proposed research extensions (not implemented or validated in V1.0)</text>
+  <rect x="48" y="454" width="294" height="105" rx="10" class="future"/>
+  <text x="68" y="484" class="label">Device + thermal twin</text><text x="68" y="511" class="body">Charge validity, temperature,</text><text x="68" y="533" class="body">electrothermal coupling · T1</text>
+  <rect x="368" y="454" width="294" height="105" rx="10" class="future"/>
+  <text x="388" y="484" class="label">EM + IP-aware handoff</text><text x="388" y="511" class="body">Full-wave multiport, passive</text><text x="388" y="533" class="body">causal ROM, ownership · T2–3</text>
+  <rect x="688" y="454" width="294" height="105" rx="10" class="future"/>
+  <text x="708" y="484" class="label">Robust coupled solver</text><text x="708" y="511" class="body">TR-BDF2, adaptive step, general</text><text x="708" y="533" class="body">RLC + thermal solve · T4</text>
+  <rect x="1008" y="454" width="344" height="105" rx="10" class="future"/>
+  <text x="1028" y="484" class="label">Hardware correlation + applications</text><text x="1028" y="511" class="body">Calibrated ATE, HV DUTs, robust</text><text x="1028" y="533" class="body">search, lifecycle optimization · T5–8</text>
+
+  <path d="M195 454 V406 H610 V382" class="feedback"/>
+  <path d="M515 454 V405 H380 V382" class="feedback"/>
+  <path d="M835 454 V405 H835 V382" class="feedback"/>
+  <path d="M1180 454 V405 H1068 V382" class="feedback"/>
+
+  <rect x="48" y="616" width="1304" height="112" rx="10" fill="#f6f8fa" stroke="#b8c4ce" stroke-width="2"/>
+  <text x="72" y="649" class="label">Proposed end-to-end validation loop</text>
+  <text x="72" y="678" class="body">Qualified model and network interfaces → held-out simulation references → calibrated hardware boundary (when available) → measured correlation and uncertainty</text>
+  <text x="72" y="704" class="body">→ test-decision / guardband evaluation → traceable updates to design, extraction and test models.</text>
+  <path d="M1150 616 C1150 590, 1140 580, 1130 560" class="feedback"/>
+
+  <rect x="50" y="758" width="24" height="22" rx="4" class="base"/><text x="84" y="775" class="small">Verified baseline, qualified to stated conditions</text>
+  <rect x="435" y="758" width="24" height="22" rx="4" class="future"/><text x="469" y="775" class="small">Proposed extension; not a V1.0 achievement</text>
+  <text x="930" y="775" class="small">Dashed arrows: proposed integration / feedback</text>
+</svg>

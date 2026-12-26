@@ -1,0 +1,142 @@
+{
+  "prediction_rows_checked": 750,
+  "groups_checked": 85,
+  "panel_cases": 21,
+  "pool_size": {
+    "access": 8,
+    "inverter": 24
+  },
+  "mismatches": 0,
+  "adaptive": [
+    {
+      "dut": "access",
+      "seed": "137",
+      "method": "adaptive",
+      "tp": 2,
+      "fp": 2,
+      "tn": 2,
+      "fn": 0,
+      "recall": 1.0,
+      "precision": 0.5,
+      "spice_total": 11,
+      "audit_calls": 6
+    },
+    {
+      "dut": "access",
+      "seed": "1601",
+      "method": "adaptive",
+      "tp": 2,
+      "fp": 0,
+      "tn": 4,
+      "fn": 0,
+      "recall": 1.0,
+      "precision": 1.0,
+      "spice_total": 11,
+      "audit_calls": 6
+    },
+    {
+      "dut": "access",
+      "seed": "2203",
+      "method": "adaptive",
+      "tp": 2,
+      "fp": 2,
+      "tn": 2,
+      "fn": 0,
+      "recall": 1.0,
+      "precision": 0.5,
+      "spice_total": 11,
+      "audit_calls": 6
+    },
+    {
+      "dut": "access",
+      "seed": "61",
+      "method": "adaptive",
+      "tp": 2,
+      "fp": 2,
+      "tn": 2,
+      "fn": 0,
+      "recall": 1.0,
+      "precision": 0.5,
+      "spice_total": 11,
+      "audit_calls": 6
+    },
+    {
+      "dut": "access",
+      "seed": "907",
+      "method": "adaptive",
+      "tp": 2,
+      "fp": 2,
+      "tn": 2,
+      "fn": 0,
+      "recall": 1.0,
+      "precision": 0.5,
+      "spice_total": 11,
+      "audit_calls": 6
+    },
+    {
+      "dut": "inverter",
+      "seed": "137",
+      "method": "adaptive",
+      "tp": 6,
+      "fp": 2,
+      "tn": 4,
+      "fn": 0,
+      "recall": 1.0,
+      "precision": 0.75,
+      "spice_total": 22,
+      "audit_calls": 12
+    },
+    {
+      "dut": "inverter",
+      "seed": "1601",
+      "method": "adaptive",
+      "tp": 6,
+      "fp": 3,
+      "tn": 3,
+      "fn": 0,
+      "recall": 1.0,
+      "precision": 0.6666666666666666,
+      "spice_total": 22,
+      "audit_calls": 12
+    },
+    {
+      "dut": "inverter",
+      "seed": "2203",
+      "method": "adaptive",
+      "tp": 6,
+      "fp": 1,
+      "tn": 5,
+      "fn": 0,
+      "recall": 1.0,
+      "precision": 0.8571428571428571,
+      "spice_total": 22,
+      "audit_calls": 12
+    },
+    {
+      "dut": "inverter",
+      "seed": "61",
+      "method": "adaptive",
+      "tp": 6,
+      "fp": 2,
+      "tn": 4,
+      "fn": 0,
+      "recall": 1.0,
+      "precision": 0.75,
+      "spice_total": 22,
+      "audit_calls": 12
+    },
+    {
+      "dut": "inverter",
+      "seed": "907",
+      "method": "adaptive",
+      "tp": 6,
+      "fp": 2,
+      "tn": 4,
+      "fn": 0,
+      "recall": 1.0,
+      "precision": 0.75,
+      "spice_total": 22,
+      "audit_calls": 12
+    }
+  ]
+}

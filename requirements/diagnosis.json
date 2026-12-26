@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "baseline": "6f7e968",
+  "max_spice_calls": 14,
+  "cases": [
+    {
+      "id": "inverter_timing",
+      "dut": "inverter",
+      "metric": "delay_ps",
+      "limit": 120,
+      "baseline": {
+        "probe_ff": 51,
+        "dip_mv": 16
+      },
+      "interventions": {
+        "probe_ff": 44,
+        "dip_mv": 4
+      },
+      "correction": "probe_ff",
+      "boundary_axis": "probe_ff",
+      "boundary_fixed": {
+        "dip_mv": 16
+      },
+      "boundary_bracket": [
+        46.5,
+        47.5
+      ],
+      "tolerance": 0.1
+    },
+    {
+      "id": "protected_supply_current",
+      "dut": "access",
+      "metric": "peak_ma",
+      "limit": 3,
+      "baseline": {
+        "probe_ff": 100,
+        "dip_mv": 17
+      },
+      "interventions": {
+        "probe_ff": 80,
+        "dip_mv": 12
+      },
+      "correction": "dip_mv",
+      "boundary_axis": "dip_mv",
+      "boundary_fixed": {
+        "probe_ff": 100
+      },
+      "boundary_bracket": [
+        15,
+        15.5
+      ],
+      "tolerance": 0.01
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+{
+  "schema": 1,
+  "source": "results/runs/wp06_20261215T0712Z",
+  "config_sha256": "6d55bc75290597de9c0e24eda41e230e4479fe0b76dee6840a7b4e66051e70d9",
+  "scope": "Discrete TT research points only. Confirm new conditions with SPICE.",
+  "records": [
+    {
+      "case": {
+        "name": "access_calibration_00",
+        "dut": "access",
+        "mode": "fixture",
+        "f": {
+          "source_ohm": 50,
+          "contact_ohm": 0.5,
+          "input_nh": 0.2,
+          "input_ff": 200,
+          "rail_ohm": 0.5,
+          "rail_nh": 0.15,
+          "return_ohm": 0.5,
+          "return_nh": 0.15,
+          "decouple_pf": 20,
+          "output_ohm": 25,
+          "output_nh": 2,
+          "probe_ff": 100,
+          "termination_ohm": 1000000,
+          "dip_mv": 1,
+          "dip_ramp_ps": 100,
+          "dip_hold_ps": 300
+        },
+        "a": 500,
+        "b": 5520,
+        "end": 10540,
+        "s": 20,
+        "dt": 2,
+        "load": 10
+      },
+      "files": {
+        "spice": {
+          "path": "results/runs/wp06_20261215T0712Z/access_calibration_00/spice/wave",
+          "sha256": "784c78a62ba18e3215523d80cc24210de2d226dd2290430c51371e1f78c7e19e"
+        },
+        "ams": {
+          "path": "results/runs/wp06_20261215T0712Z/access_calibration_00/ams/wave",
+          "sha256": "9d57fdcbb9edfe8bd9d19c20f396856512c0b402228dc407a578c316084b07ab"
+        },
+        "fine": {
+          "path": "results/runs/wp06_20261215T0712Z/access_calibration_00/fine/wave",
+          "sha256": "65523235b12bb21184b3a9dd9d6af204647a48afe25b53cef06bc37eca0940af"
+        },
+        "adc": {
+          "path": "results/runs/wp06_20261215T0712Z/access_calibration_00/ams/samples",
+          "sha256": "7f7cd42b54f2e2ce0f0d46d7c48a19fdd2de6fd311f04c72fda4e07f2922a4c3"
+        }
+      },
+      "spice": {
+        "status": "ok/ok",
+        "recrossings": 0,
+        "overshoot_mv": 69.83555322374002,
+        "undershoot_mv": 71.05897210942359,
+        "delay_ps": 598.5016038112454,
+        "transition_ps": 1160.2430531810353,
+        "settling_ps": 1910.0996335396324,
+        "ring_mv": 0.00013575316715197516,
+        "energy_pj": 0.48624487965874247,
+        "peak_ma": 2.68128852491012,
+        "droop_mv": 26.89607990869991,
+        "bounce_mv": 26.881533997195397,
+        "supply_loss_mv": 26.89607990869991,
+        "input_delta_mv": 758.2024410720301,
+        "pad_delta_mv": 73.78888890562908,
+        "vsb_mv": 2.50166572698312,
+        "decap_delta_pj": 1.04400368750035e-05,
+        "local_vdd_work_pj": 0.48615488292411174,
+        "violations": "",
+        "screen": "PASS"
+      },
+      "model": {
+        "status": "ok/ok",
+        "recrossings": 0,
+        "overshoot_mv": 61.741887578550035,
+        "undershoot_mv": 62.7507748209523,
+        "delay_ps": 598.145595888127,
+        "transition_ps": 1163.6140607688922,
+        "settling_ps": 1928.875943651826,
+        "ring_mv": 0.0,
+        "energy_pj": 0.48625415003297834,
+        "peak_ma": 2.45720767092206,
+        "droop_mv": 22.480232975619963,
+        "bounce_mv": 22.482157045780298,
+        "supply_loss_mv": 22.480232975619963,
+        "input_delta_mv": 735.068256208007,
+        "pad_delta_mv": 60.22669708244336,
+        "vsb_mv": 2.5039567308001898,
+        "decap_delta_pj": 2.279108197722479e-06,
+        "local_vdd_work_pj": 0.48618334977980016,
+        "violations": "",
+        "screen": "PASS"
+      },
+      "adc": {
+        "status": "ok/ok",
+        "recrossings": 0,
+        "overshoot_mv": 49.69474969474996,
+        "undershoot_mv": 51.3064713064713,
+        "delay_ps": 610.9052631578948,
+        "transition_ps": 1165.8736842105263,
+        "settling_ps": 1946.6736842104922,
+        "ring_mv": 3.2478632478600833
+      },
+      "normalized_violation": {
+        "delay_ps": -0.4014983961887546,
+        "transition_ps": -0.2265046312126432,
+        "settling_ps": -0.36330012215345586,
+        "energy_pj": -0.5947959336177147,
+        "peak_ma": -0.10623715836329328
+      },
+      "correlation": {
+        "delay_ps_pct": 0.05948320286051079,
+        "transition_ps_pct": 0.2905432252849671,
+        "settling_ps_pct": 0.9830016080050852,
+        "peak_ma_pct": 8.357207809091394,
+        "energy_pj_pct": 0.0019065237750970354,
+        "rx_rms_pct": 0.10351237802677887,
+        "rx_max_error_milli": 10.329654453884645,
+        "current_rms_pct": 0.44682345347097857,
+        "current_max_error_milli": 0.21589574609392645,
+        "pin_rms_pct": 0.12211294283730273,
+        "pin_max_error_milli": 23.134184864023076,
+        "rail_rms_pct": 0.023424760003166505,
+        "rail_max_error_milli": 5.998132453602478,
+        "return_rms_pct": 0.023541408108999885,
+        "return_max_error_milli": 6.048254411076289,
+        "adc_delay_shift_ps": 12.75966726976776,
+        "delay_ps_step_pct": 0.015077304485311416,
+        "energy_pj_step_pct": 0.004323004886863657
+      },
+      "eligible": false,
+      "issues": [
+        "peak_ma_pct"
+      ],
+      "known_prior": false,
+      "supplemental": false
+    },
+    {
+      "case": {
+        "name": "access_calibration_01",
+        "dut": "access",
+        "mode": "fixture",
+        "f": {
+          "source_ohm": 50,
+          "contact_ohm": 0.5,
+          "input_nh": 0.2,
+          "input_ff": 200,
+          "rail_ohm": 0.5,
+          "rail_nh": 0.15,
+          "return_ohm": 0.5,
+          "return_nh": 0.15,
+          "decouple_pf": 20,
+          "output_ohm": 25,
+          "output_nh": 2,
+          "probe_ff": 100,
+          "termination_ohm": 1000000,
+          "dip_mv": 10,
+          "dip_ramp_ps": 100,
+          "dip_hold_ps": 300
+        },
+        "a": 500,
+        "b": 5520,
+        "end": 10540,
+        "s": 20,
+        "dt": 2,
+        "load": 10
+      },
+      "files": {
+        "spice": {
+          "path": "results/runs/wp06_20261215T0712Z/access_calibration_01/spice/wave",
+          "sha256": "9ca958d9dcf7090547eaf2a96ba056082c07067f69db63e92e35bad0b730f1f2"
+        },
+        "ams": {
+          "path": "results/runs/wp06_20261215T0712Z/access_calibration_01/ams/wave",
+          "sha256": "71ec371a54d77798d260852e3c5d47f7c1d252648ac2763ed56863ac3ecb164c"
+        },
+        "fine": {
+          "path": "results/runs/wp06_20261215T0712Z/access_calibration_01/fine/wave",
+          "sha256": "7c3736806d2e9a6d1c1f85f52b3b28d49ffc27f8d3d681db2238a2764b86eb9d"
+        },
+        "adc": {
+          "path": "results/runs/wp06_20261215T0712Z/access_calibration_01/ams/samples",
+          "sha256": "60735947e6d7740244fe616be7049da46e0b2a7dbc58308521c8a93c44d797a7"
+        }
+      },
+      "spice": {
+        "status": "ok/ok",
+        "recrossings": 0,
+        "overshoot_mv": 68.82799081486013,
+        "undershoot_mv": 71.0540448698384,
+        "delay_ps": 598.5710559757769,
+        "transition_ps": 1160.2420723895734,
+        "settling_ps": 1910.1001991640876,
+        "ring_mv": 0.00680428962951396,
+        "energy_pj": 0.487579523976917,
+        "peak_ma": 2.68134830351219,
+        "droop_mv": 26.891291169530042,
+        "bounce_mv": 26.8781352897356,
+        "supply_loss_mv": 26.891291169530042,
+        "input_delta_mv": 758.200570118843,
+        "pad_delta_mv": 73.77879724854198,
+        "vsb_mv": 2.51760309358313,
+        "decap_delta_pj": 1.045562924906207e-05,
+        "local_vdd_work_pj": 0.48598327190758933,
+        "violations": "",
+        "screen": "PASS"
+      },
+      "model": {
+        "status": "ok/ok",
+        "recrossings": 0,
+        "overshoot_mv": 60.82131567140014,
+        "undershoot_mv": 62.75074699765371,
+        "delay_ps": 598.2315740938136,
+        "transition_ps": 1163.6137359823135,
+        "settling_ps": 1928.8756801969118,
+        "ring_mv": 0.0010361735247599313,
+        "energy_pj": 0.4876187458061777,
+        "peak_ma": 2.45758405943101,
+        "droop_mv": 22.480039736449964,
+        "bounce_mv": 22.4823493538331,
+        "supply_loss_mv": 22.480039736449964,
+        "input_delta_mv": 735.0682215560311,
+        "pad_delta_mv": 60.22671658849595,
+        "vsb_mv": 2.51807339595096,
+        "decap_delta_pj": 2.2815867595227246e-06,
+        "local_vdd_work_pj": 0.4860724341791954,
+        "violations": "",
+        "screen": "PASS"
+      },
+      "adc": {
+        "status": "ok/ok",
+        "recrossings": 0,
+        "overshoot_mv": 48.76678876678997,
+        "undershoot_mv": 51.3064713064713,
+        "delay_ps": 610.9052631578948,
+        "transition_ps": 1165.8736842105263,
+        "settling_ps": 1946.6736842104922,
+        "ring_mv": 3.2478632478600833
+      },
+      "normalized_violation": {
+        "delay_ps": -0.40142894402422313,
+        "transition_ps": -0.22650528507361767,
+        "settling_ps": -0.36329993361197077,
+        "energy_pj": -0.5936837300192358,
+        "peak_ma": -0.10621723216260337
+      },
+      "correlation": {
+        "delay_ps_pct": 0.05671538551256239,
+        "transition_ps_pct": 0.29060001123697443,
+        "settling_ps_pct": 0.9829579118959764,
+        "peak_ma_pct": 8.345213629578819,
+        "energy_pj_pct": 0.008044191220490937,
+        "rx_rms_pct": 0.10336813921084957,
+        "rx_max_error_milli": 10.327445702751763,
+        "current_rms_pct": 0.7928650211135373,
+        "current_max_error_milli": 0.21499951893517869,
+        "pin_rms_pct": 0.12211571870508485,
+        "pin_max_error_milli": 23.132348562811988,
+        "rail_rms_pct": 0.023537859310790103,
+        "rail_max_error_milli": 5.996714258159841,
+        "return_rms_pct": 0.02364670433296573,
+        "return_max_error_milli": 6.059647956597643,
+        "adc_delay_shift_ps": 12.673689064081145,
+        "delay_ps_step_pct": 0.016171810260101616,
+        "energy_pj_step_pct": 0.0072318774122615
+      },
+      "eligible": false,
+      "issues": [
+        "peak_ma_pct"
+      ],
+      "known_prior": false,
+      "supplemental": false
+    },
+    {
+      "case": {
+        "name": "inverter_calibration_00",
+        "dut": "inverter",
+        "mode": "fixture",
+        "f": {
+          "source_ohm": 50,
+          "contact_ohm": 0.5,
+          "input_nh": 0.2,
+          "input_ff": 200,
+          "rail_ohm": 0.5,
+          "rail_nh": 0.15,
+          "return_ohm": 0.5,
+          "return_nh": 0.15,
+          "decouple_pf": 20,
+          "output_ohm": 25,
+          "output_nh": 2,
+          "probe_ff": 28,
+          "termination_ohm": 1000000,
+          "dip_mv": 10,
+          "dip_ramp_ps": 100,
+          "dip_hold_ps": 300
+        },
+        "a": 100,
+        "b": 600,
+        "end": 1100,
+        "s": 20,
+        "dt": 0.5,
+        "load": 10
+      },
+      "files": {
+        "spice": {
+          "path": "results/runs/wp06_20261215T0712Z/inverter_calibration_00/spice/wave",
+          "sha256": "5f058b594e714b4263605f8989aaffb35304eb451da8a78e88267c428bf48245"
+        },
+        "ams": {
+          "path": "results/runs/wp06_20261215T0712Z/inverter_calibration_00/ams/wave",
+          "sha256": "9219ccd12d72cb95a27d33fb38d6f7ed6ae275f13f5a45f253dab9d4b2dd5435"
+        },
+        "fine": {
+          "path": "results/runs/wp06_20261215T0712Z/inverter_calibration_00/fine/wave",
+          "sha256": "baca5d31ac215eee19e98bbf0d45f013b9bfce4f5b6976d1b015c9027be0c6a1"
+        },
+        "adc": {
+          "path": "results/runs/wp06_20261215T0712Z/inverter_calibration_00/ams/samples",
+          "sha256": "4b0c78d1c381fcde85809706a03dd2f742177c5c757ed083653d0e61b5545b14"
+        }
+      },
+      "spice": {
+        "status": "ok/ok",
+        "recrossings": 0,
+        "overshoot_mv": 36.94637108641996,
+        "undershoot_mv": 28.3021584147811,
+        "delay_ps": 90.17871868258283,
+        "transition_ps": 134.0871586893115,
+        "settling_ps": 234.02013334426314,
+        "ring_mv": 0.67845572727121,
+        "energy_pj": 0.025009169797974563,
+        "peak_ma": 2.08890965657416,
+        "droop_mv": 12.853410095799989,
+        "bounce_mv": 3.6967931911662903,
+        "supply_loss_mv": 3.149640542140064,
+        "input_delta_mv": 620.0909117617159,
+        "pad_delta_mv": 123.17410691819997,
+        "vsb_mv": 2.84389884723174,
+        "decap_delta_pj": -0.03941699012100619,
+        "local_vdd_work_pj": 0.06313409883607107,
+        "violations": "",
+        "screen": "PASS"
+      },
+      "model": {
+        "status": "ok/ok",
+        "recrossings": 0,
+        "overshoot_mv": 34.255549727580046,
+        "undershoot_mv": 26.2712407498263,
+        "delay_ps": 89.89995276555088,
+        "transition_ps": 134.91005185421676,
+        "settling_ps": 236.3173127581356,
+        "ring_mv": 0.6575595663333988,
+        "energy_pj": 0.024823224689927613,
+        "peak_ma": 2.07592629067984,
+        "droop_mv": 12.825178458520048,
+        "bounce_mv": 3.49792821491956,
+        "supply_loss_mv": 3.027034620219915,
+        "input_delta_mv": 613.988906874257,
+        "pad_delta_mv": 105.21278272388001,
+        "vsb_mv": 2.7482629077553002,
+        "decap_delta_pj": -0.039393763110302515,
+        "local_vdd_work_pj": 0.06293126334808033,
+        "violations": "",
+        "screen": "PASS"
+      },
+      "adc": {
+        "status": "ok/ok",
+        "recrossings": 0,
+        "overshoot_mv": 19.072039072040027,
+        "undershoot_mv": 12.796092796092701,
+        "delay_ps": 103.1103100216294,
+        "transition_ps": 139.26992481203123,
+        "settling_ps": 251.73473684209836,
+        "ring_mv": 1.8559218559217605
+      },
+      "normalized_violation": {
+        "delay_ps": -0.24851067764514312,
+        "transition_ps": -0.46365136524275397
+      },
+      "correlation": {
+        "delay_ps_pct": 0.3091260566843612,
+        "transition_ps_pct": 0.6137002028747229,
+        "settling_ps_pct": 0.9816161460318051,
+        "peak_ma_pct": 0.6215379326462989,
+        "energy_pj_pct": 0.7435077195645623,
+        "rx_rms_pct": 0.0929215184166634,
+        "rx_max_error_milli": 4.788549534010533,
+        "current_rms_pct": 0.4722258912380883,
+        "current_max_error_milli": 0.01785991072880992,
+        "pin_rms_pct": 0.15734051178696307,
+        "pin_max_error_milli": 9.045819892613437,
+        "rail_rms_pct": 0.010125099419770115,
+        "rail_max_error_milli": 0.6850352778688951,
+        "return_rms_pct": 0.010119782237206821,
+        "return_max_error_milli": 0.678445876783164,
+        "adc_delay_shift_ps": 13.210357256078524,
+        "delay_ps_step_pct": 0.026526041182417526,
+        "energy_pj_step_pct": 0.2943528032102405
+      },
+      "eligible": true,
+      "issues": [],
+      "known_prior": false,
+      "supplemental": false
+    },
+    {
+      "case": {
+        "name": "inverter_calibration_01",
+        "dut": "inverter",
+        "mode": "fixture",
+        "f": {
+          "source_ohm": 50,
+          "contact_ohm": 0.5,
+          "input_nh": 0.2,
+          "input_ff": 200,
+          "rail_ohm": 0.5,
+          "rail_nh": 0.15,
+          "return_ohm": 0.5,
+          "return_nh": 0.15,
+          "decouple_pf": 20,
+          "output_ohm": 25,
+          "output_nh": 2,
+          "probe_ff": 52,
+          "termination_ohm": 1000000,
+          "dip_mv": 18,
+          "dip_ramp_ps": 100,
+          "dip_hold_ps": 300
+        },
+        "a": 100,
+        "b": 600,
+        "end": 1100,
+        "s": 20,
+        "dt": 0.5,
+        "load": 10
+      },
+      "files": {
+        "spice": {
+          "path": "results/runs/wp06_20261215T0712Z/inverter_calibration_01/spice/wave",
+          "sha256": "d1a75a6a73bca6ce668dd5efaf2e4adb6a60171fa2ed5ce32265126104aab171"
+        },
+        "ams": {
+          "path": "results/runs/wp06_20261215T0712Z/inverter_calibration_01/ams/wave",
+          "sha256": "26f751d59abcd0d95e24746ac8258fe5a28bf646afcf3c1cdb04341e4a865995"
+        },
+        "fine": {
+          "path": "results/runs/wp06_20261215T0712Z/inverter_calibration_01/fine/wave",
+          "sha256": "40c81e430223d17a68bf1f94c435f0bdadc49eecaccf4b94e8c5fd33a163ce02"
+        },
+        "adc": {
+          "path": "results/runs/wp06_20261215T0712Z/inverter_calibration_01/ams/samples",
+          "sha256": "1c8eea0bd112a0ec37d04a3f5cd47bf8d087fce85d36df6c83bc9f01ca827915"
+        }
+      },
+      "spice": {
+        "status": "ok/ok",
+        "recrossings": 0,
+        "overshoot_mv": 23.567176793670043,
+        "undershoot_mv": 16.0376200448935,
+        "delay_ps": 127.47845572514613,
+        "transition_ps": 211.3628675118325,
+        "settling_ps": 364.0395438236139,
+        "ring_mv": 0.0,
+        "energy_pj": 0.04365635981577358,
+        "peak_ma": 3.60249278035552,
+        "droop_mv": 23.534551826619897,
+        "bounce_mv": 6.59635858952521,
+        "supply_loss_mv": 5.534551826619882,
+        "input_delta_mv": 620.168146083313,
+        "pad_delta_mv": 128.47287433244014,
+        "vsb_mv": 2.84416724589322,
+        "decap_delta_pj": -0.05796794358837509,
+        "local_vdd_work_pj": 0.09738598514197154,
+        "violations": "delay_ps",
+        "screen": "FAIL"
+      },
+      "model": {
+        "status": "ok/ok",
+        "recrossings": 0,
+        "overshoot_mv": 22.004813821160152,
+        "undershoot_mv": 14.5385092512647,
+        "delay_ps": 127.27988532144906,
+        "transition_ps": 212.1416409948028,
+        "settling_ps": 367.76991685501,
+        "ring_mv": 0.0,
+        "energy_pj": 0.042852996759160766,
+        "peak_ma": 3.58672203535923,
+        "droop_mv": 23.488297806779855,
+        "bounce_mv": 6.46743428140359,
+        "supply_loss_mv": 5.4882978067798405,
+        "input_delta_mv": 614.0660910151449,
+        "pad_delta_mv": 110.27498672977987,
+        "vsb_mv": 2.7458957801400503,
+        "decap_delta_pj": -0.05833891983518136,
+        "local_vdd_work_pj": 0.09697856126714913,
+        "violations": "delay_ps",
+        "screen": "FAIL"
+      },
+      "adc": {
+        "status": "ok/ok",
+        "recrossings": 0,
+        "overshoot_mv": 12.112332112329982,
+        "undershoot_mv": 5.83638583638579,
+        "delay_ps": 140.5446224256293,
+        "transition_ps": 214.93734335839602,
+        "settling_ps": 382.77894736841534,
+        "ring_mv": 0.9279609279608803
+      },
+      "normalized_violation": {
+        "delay_ps": 0.062320464376217855,
+        "transition_ps": -0.15454852995267
+      },
+      "correlation": {
+        "delay_ps_pct": 0.15576781391610783,
+        "transition_ps_pct": 0.36845331071537757,
+        "settling_ps_pct": 1.0247164338837766,
+        "peak_ma_pct": 0.4377731187217959,
+        "energy_pj_pct": 1.8401970755302144,
+        "rx_rms_pct": 0.08392914990956157,
+        "rx_max_error_milli": 2.8787418025428835,
+        "current_rms_pct": 0.531895453674134,
+        "current_max_error_milli": 0.03473615452911005,
+        "pin_rms_pct": 0.15742467220165388,
+        "pin_max_error_milli": 9.017217660520272,
+        "rail_rms_pct": 0.010955498366532264,
+        "rail_max_error_milli": 0.7143086133782894,
+        "return_rms_pct": 0.010945056879118915,
+        "return_max_error_milli": 0.705959816622286,
+        "adc_delay_shift_ps": 13.264737104180256,
+        "delay_ps_step_pct": 0.0330968838115675,
+        "energy_pj_step_pct": 0.7362205148033762
+      },
+      "eligible": true,
+      "issues": [],
+      "known_prior": false,
+      "supplemental": false
+    }
+  ]
+}

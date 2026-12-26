@@ -1,0 +1,18 @@
+14-Dec-2026 19:42:37 | INFO    | Your Klayout version is: KLayout 0.30.12 (required >= 0.30.5)
+14-Dec-2026 19:42:37 | INFO    | Running SG13G2 LVS checks on design /home/manmathesh/projects/semiconductor-virtual-testing/results/runs/wp03_20261214T140751_928322729Z/core_b/output_driver.gds on cell output_driver
+14-Dec-2026 19:42:41 | INFO    | ==============================================================================
+14-Dec-2026 19:42:41 | INFO    | Important Summary
+14-Dec-2026 19:42:41 | INFO    | +------------------+-----------------------------------------------------------------------------------------------------------------------------------+
+14-Dec-2026 19:42:41 | INFO    | | Status           | FAIL                                                                                                                              |
+14-Dec-2026 19:42:41 | INFO    | | Mode             | COMPARE                                                                                                                           |
+14-Dec-2026 19:42:41 | INFO    | | Outcome          | Comparison mode: FAIL (netlists do not match).                                                                                    |
+14-Dec-2026 19:42:41 | INFO    | | Layout           | output_driver.gds                                                                                                                 |
+14-Dec-2026 19:42:41 | INFO    | | Top Cell         | output_driver                                                                                                                     |
+14-Dec-2026 19:42:41 | INFO    | | Results Dir      | /home/manmathesh/projects/semiconductor-virtual-testing/results/runs/wp03_20261214T140751_928322729Z/core_b/output_driver/lvs_cdl |
+14-Dec-2026 19:42:41 | INFO    | | Warnings         | 0                                                                                                                                 |
+14-Dec-2026 19:42:41 | INFO    | | Errors           | 1                                                                                                                                 |
+14-Dec-2026 19:42:41 | INFO    | | Run Time (s)     | 4.219                                                                                                                             |
+14-Dec-2026 19:42:41 | INFO    | +------------------+-----------------------------------------------------------------------------------------------------------------------------------+
+14-Dec-2026 19:42:41 | ERROR   | Key errors:
+14-Dec-2026 19:42:41 | ERROR   |   - 2026-12-14 19:42:41 +0530: Memory Usage (454708K) : ERROR : Netlists don't match
+14-Dec-2026 19:42:41 | INFO    | ==============================================================================

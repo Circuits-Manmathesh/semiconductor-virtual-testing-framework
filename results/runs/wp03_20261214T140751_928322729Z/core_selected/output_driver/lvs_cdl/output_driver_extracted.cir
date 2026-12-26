@@ -1,0 +1,20 @@
+* Extracted by KLayout with SG13G2 LVS runset on : 14/12/2026 19:42
+
+.SUBCKT output_driver VDD VIN VOUT VSS
+M$1 VSS VIN \$5 VSS sg13_lv_nmos L=0.13u W=0.5u AS=0.17p AD=0.17p PS=1.68u
++ PD=1.68u rfmode=0
+M$2 VSS \$5 \$4 VSS sg13_lv_nmos L=0.13u W=1.61u AS=0.5474p AD=0.5474p PS=3.9u
++ PD=3.9u rfmode=0
+M$3 VSS \$4 \$2 VSS sg13_lv_nmos L=0.13u W=4.02u AS=1.3668p AD=1.3668p PS=8.72u
++ PD=8.72u rfmode=0
+M$4 VSS \$2 VOUT VSS sg13_lv_nmos L=0.13u W=9.99u AS=2.3976p AD=2.3976p
++ PS=14.76u PD=14.76u rfmode=0
+M$7 VDD VIN \$5 VDD sg13_lv_pmos L=0.13u W=0.72u AS=0.2448p AD=0.2448p PS=2.12u
++ PD=2.12u rfmode=0
+M$8 VDD \$5 \$4 VDD sg13_lv_pmos L=0.13u W=2.32u AS=0.7888p AD=0.7888p PS=5.32u
++ PD=5.32u rfmode=0
+M$9 VDD \$2 VOUT VDD sg13_lv_pmos L=0.13u W=14.4u AS=3.456p AD=3.456p PS=20.64u
++ PD=20.64u rfmode=0
+M$12 VDD \$4 \$2 VDD sg13_lv_pmos L=0.13u W=5.79u AS=1.9686p AD=1.9686p
++ PS=12.26u PD=12.26u rfmode=0
+.ENDS output_driver

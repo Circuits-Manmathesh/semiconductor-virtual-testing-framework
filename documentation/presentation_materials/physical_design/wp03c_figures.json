@@ -1,0 +1,278 @@
+{
+  "wp03c_inverter_nominal": {
+    "source_run": "results/runs/wp03c_20261214T153000Z",
+    "conditions": {
+      "corner": "tt",
+      "temperature_c": 27,
+      "supply_v": 1.2,
+      "load": 10,
+      "load_unit": "fF",
+      "slew_ps": 20,
+      "waveforms": [
+        {
+          "path": "results/runs/wp03c_20261214T153000Z/electrical/inverter/protected_schematic/tt_27_1.2_10_20/wave.dat",
+          "sha256": "ab0b529ca69011e410fa4c111da4d03408b4462e5e0edc221f03360538d08ea3"
+        },
+        {
+          "path": "results/runs/wp03c_20261214T153000Z/electrical/inverter/protected_extracted/tt_27_1.2_10_20/wave.dat",
+          "sha256": "a69c16f03bfa1ab422480b811984b94a2be7c20fd20b290fcd7835d84bbc4c54"
+        }
+      ]
+    },
+    "interpretation": "Matched pad-boundary schematic and extracted waveforms; fixture trace is separate.",
+    "files": {
+      "pdf": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_inverter_nominal.pdf",
+        "sha256": "dda01ba57eabad1c3782bbc6045f036f5e6eab46bfd155aa9d83880220520a62"
+      },
+      "svg": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_inverter_nominal.svg",
+        "sha256": "568e5cb5041a3e37335ef789b1f35f717941e95b83288be796d71e53849e2e66"
+      },
+      "png": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_inverter_nominal.png",
+        "sha256": "ec58c16b7d63cdf3b46e316b011c71fd2a1d52bbbc00e77b130fee950c912a89"
+      }
+    }
+  },
+  "wp03c_output_driver_nominal": {
+    "source_run": "results/runs/wp03c_20261214T153000Z",
+    "conditions": {
+      "corner": "tt",
+      "temperature_c": 27,
+      "supply_v": 1.2,
+      "load": 5,
+      "load_unit": "pF",
+      "slew_ps": 20,
+      "waveforms": [
+        {
+          "path": "results/runs/wp03c_20261214T153000Z/electrical/output_driver/protected_schematic/tt_27_1.2_5_20/wave.dat",
+          "sha256": "af69ae6cd2d2d8493c8b01f775e30d463b8da32b4dbee1f4c2aab253fae180b0"
+        },
+        {
+          "path": "results/runs/wp03c_20261214T153000Z/electrical/output_driver/protected_extracted/tt_27_1.2_5_20/wave.dat",
+          "sha256": "b98d4bbde64c246dbbe6364d571ddcd3f73f112393c6e80b1c5bb51bb821c2e4"
+        },
+        {
+          "path": "results/runs/wp03c_20261214T153000Z/electrical/output_driver/protected_fixture/tt_27_1.2_5_20/wave.dat",
+          "sha256": "8a72cd98e507b60e6b7ebec920926c44ce92261a8efb313f7f09784c48f02445"
+        }
+      ]
+    },
+    "interpretation": "Matched pad-boundary schematic and extracted waveforms; fixture trace is separate.",
+    "files": {
+      "pdf": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_output_driver_nominal.pdf",
+        "sha256": "cd14f7ea3446eeead46700335de402a12983ed3e7140b3f3a00705c1d07e12cf"
+      },
+      "svg": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_output_driver_nominal.svg",
+        "sha256": "8aceebfa8010eff8e678f1abbda1738614cd532301b428132fc68869641e8a23"
+      },
+      "png": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_output_driver_nominal.png",
+        "sha256": "a196b2648beeb2b0e596dbbef413db1afa11ae99c6b67d9a81a15efab9bce2e6"
+      }
+    }
+  },
+  "wp03c_terminal_resistance": {
+    "source_run": "results/runs/wp03c_20261214T153000Z",
+    "conditions": {
+      "source": "results/runs/wp03c_20261214T153000Z/reconciled/terminal_resistance.json",
+      "sha256": "c115dd0c7fed9e13c2afb517c47786b1d00d60aa59c32fd2676072ac36796bd1",
+      "terminals": 24
+    },
+    "interpretation": "All 24 diode ports have nonzero distributed resistance paths to their expected external nets.",
+    "files": {
+      "pdf": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_terminal_resistance.pdf",
+        "sha256": "cff22096b85d9590adc7b5d3de74b0d5158b1c03bf8cf348d4b3f31088ea6fe9"
+      },
+      "svg": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_terminal_resistance.svg",
+        "sha256": "d7e737f7239d0248c4205c356b47cd08e95017b2a321b541583362de4fea4763"
+      },
+      "png": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_terminal_resistance.png",
+        "sha256": "e2e8dfaacd6ce1ba219f600cde2346381d9facfb05e938cabae724dc5df0ff79"
+      }
+    }
+  },
+  "wp03c_capacitance_cv": {
+    "source_run": "results/runs/wp03c_20261214T153000Z",
+    "conditions": {
+      "source": "results/runs/wp03c_20261214T153000Z/capacitance/results.json",
+      "sha256": "b4582afe4d4537c9492cd32f6f511fd107ee31b8b3b84e8ebd13ed3cb739878c"
+    },
+    "interpretation": "Bias-dependent compact-model contribution is isolated by matched network subtraction; bare is diagnostic only.",
+    "files": {
+      "pdf": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_capacitance_cv.pdf",
+        "sha256": "5d91056e3a3223507574e7dfaf696f85e30e19b3e400ea33e86e1a68a87a61a8"
+      },
+      "svg": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_capacitance_cv.svg",
+        "sha256": "46651ca13f8f2a3aa67f47e454acd5917dee395aa092fbb252821684e2e7f1a9"
+      },
+      "png": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_capacitance_cv.png",
+        "sha256": "9af9606dcc79532bbec281bec250bc6a138b03cb86d883d3c43bb5ccb6923bef"
+      }
+    }
+  },
+  "wp03c_focused_delay": {
+    "source_run": "results/runs/wp03c_20261214T153000Z",
+    "conditions": {
+      "focused": "results/runs/wp03c_20261214T153000Z/focused_results.json",
+      "focused_sha256": "ee45af9ec5121fa95bf5caa023c79be6358d68b4d25edb94a52e4d2c6e187548",
+      "recovery": "results/runs/wp03c_20261214T153000Z/recovery/output_driver_sf_27_1.2_5_20_gear_2p5ps/results.json",
+      "recovery_sha256": "d05918d5b6bd702eac8d0eeec5114fc829de960ea7a709d0c256e44ff3fd39a7"
+    },
+    "interpretation": "Focused conditions show delay variation; * denotes the separately refined SF case. This is not a full factorial PVT claim.",
+    "files": {
+      "pdf": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_focused_delay.pdf",
+        "sha256": "e34aeb9e30b40966597247a0bc710d83d293c008c01dda409a47fbedb3579787"
+      },
+      "svg": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_focused_delay.svg",
+        "sha256": "4e4805919c2e06ffcbaee7d364058dc65669b211a128868181ab3cf50d348a4c"
+      },
+      "png": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_focused_delay.png",
+        "sha256": "13e12b06478e30a0294558ebd5eeab4f13bf7c68b024b0a6fb6db062c0bf64c9"
+      }
+    }
+  },
+  "wp03c_fill_capacitance": {
+    "source_run": "results/runs/wp03c_20261214T153000Z",
+    "conditions": {
+      "source": "results/runs/wp03c_20261214T153000Z/capacitance/output_pad/results.json",
+      "sha256": "ef0d0a75f5c8618b6f085aa51e3ae2cd2fde559af88bbd6aada8634634316712",
+      "input_v": 0,
+      "output_bias_v": 1.2,
+      "frequency_hz": 1000000.0
+    },
+    "interpretation": "Filled research die has a lower installed-Magic effective pad capacitance than standalone access; field-solver correlation is unavailable.",
+    "files": {
+      "pdf": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_fill_capacitance.pdf",
+        "sha256": "8be77599fa3dbbfd6d86c7131198aa0aadd55228885e236b64ff774444078b08"
+      },
+      "svg": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_fill_capacitance.svg",
+        "sha256": "c861c67f26e6da154b13bca24c7a2b369e9c0fa03b044f281d37a894812c9319"
+      },
+      "png": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_fill_capacitance.png",
+        "sha256": "632b24b40084020d3ede10318bc0ea454396ac2f0f087a3049eb24704d5cd021"
+      }
+    }
+  },
+  "wp03c_full_die_nominal": {
+    "source_run": "results/runs/wp03c_20261214T153000Z",
+    "conditions": {
+      "result": "results/runs/wp03c_20261214T153000Z/sim/full_die_nominal/results.json",
+      "result_sha256": "50ec8a6b0b82e4525024a58fcad4d6885e68bd9292427f4ec10a2695ed54288d",
+      "waveform": "results/runs/wp03c_20261214T153000Z/sim/full_die_nominal/wave.dat",
+      "waveform_sha256": "114511d3dacb07043fe5fc4f9db43723fdd30c6aa88ace6095d8db1e9d0ea87d",
+      "corner": "tt",
+      "temperature_c": 27,
+      "supply_v": 1.2
+    },
+    "interpretation": "Both protected DUTs operate simultaneously on the actual extracted die network.",
+    "files": {
+      "pdf": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_full_die_nominal.pdf",
+        "sha256": "339e709f7f76488b07fb527ecb7a33434f9fb11429de1ec79b2f098c92692637"
+      },
+      "svg": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_full_die_nominal.svg",
+        "sha256": "5f3b3b86e7523ff94d4a705cfb371ab5c6f15e00dbe009b934ebdbe092fcfa0b"
+      },
+      "png": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_full_die_nominal.png",
+        "sha256": "a9f27cfd99af08f91815b17a955c9b4119765504c9b8d79c554f1c4054a00c5c"
+      }
+    }
+  },
+  "wp03c_terminal_stress": {
+    "source_run": "results/runs/wp03c_20261214T153000Z",
+    "conditions": {
+      "result": "results/runs/wp03c_20261214T153000Z/sim/full_die_nominal/results.json",
+      "sha256": "50ec8a6b0b82e4525024a58fcad4d6885e68bd9292427f4ec10a2695ed54288d",
+      "metrics": [
+        "vgs",
+        "vgd",
+        "vds",
+        "vgb",
+        "vdb",
+        "vsb"
+      ],
+      "corner": "tt",
+      "temperature_c": 27,
+      "supply_v": 1.2
+    },
+    "interpretation": "Nominal compact-model voltage screen; no foundry reliability claim.",
+    "files": {
+      "pdf": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_terminal_stress.pdf",
+        "sha256": "5ac0f9acec1ba0751ac276d0a326e683703abb94e31f9f552e37cc6546bc4a3d"
+      },
+      "svg": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_terminal_stress.svg",
+        "sha256": "cdc6226b266fa1e00434f54548c97d4632dc9a037e6a91553b1724ee2fa8f012"
+      },
+      "png": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_terminal_stress.png",
+        "sha256": "954b5fe734137c0ac641beab10e16e2c1aa35f11cecf6ebe85291d09a390e270"
+      }
+    }
+  },
+  "wp03c_focused_terminal_stress": {
+    "source_run": "results/runs/wp03c_20261214T153000Z",
+    "conditions": {
+      "results": [
+        {
+          "path": "results/runs/wp03c_20261214T153000Z/sim/full_die_nominal/results.json",
+          "sha256": "50ec8a6b0b82e4525024a58fcad4d6885e68bd9292427f4ec10a2695ed54288d"
+        },
+        {
+          "path": "results/runs/wp03c_20261214T153000Z/sim/full_die_ff_light/results.json",
+          "sha256": "199a3fd02f73860f4e1acf838445bafacb8d62b71e2896ad12fb68b0f7a9451e"
+        },
+        {
+          "path": "results/runs/wp03c_20261214T153000Z/sim/full_die_ss_heavy/results.json",
+          "sha256": "fe811bdf5851a7d39d7b2ba1620cafcffdd9e87f850ece1ee6a2568245fb7793"
+        }
+      ],
+      "loads": {
+        "inverter_ff": [
+          10,
+          2,
+          25
+        ],
+        "driver_pf": [
+          5,
+          1,
+          5
+        ]
+      }
+    },
+    "interpretation": "Three executed die conditions; compact-model voltage comparison does not establish foundry reliability.",
+    "files": {
+      "pdf": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_focused_terminal_stress.pdf",
+        "sha256": "078c8873dbac64a5a88fbc05c6e6262e5f4d19753eb1d6a0afbc9b5beadccb20"
+      },
+      "svg": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_focused_terminal_stress.svg",
+        "sha256": "55300fae303db4c9349aaa6e3b8189e685c442dcde1402d2cb327001e0cee192"
+      },
+      "png": {
+        "path": "documentation/presentation_materials/physical_design/wp03c_focused_terminal_stress.png",
+        "sha256": "b4ac97dc18a1d7c857faaf52a78b560ba4c7b38d7143055501dde67e18d233a3"
+      }
+    }
+  }
+}

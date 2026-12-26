@@ -1,0 +1,18 @@
+dut,metric,limit,worst,points,passing,status,source
+inverter,trip_offset,0.08,0.05155049206095785,270,270,PASS,low_cap/inverter.csv / low_cap/sf_125_1.08
+inverter,margin_deficit,0.2,0.18102001616925634,270,270,PASS,low_cap/inverter.csv / low_cap/sf_125_1.32
+inverter,delay_ps,120.0,113.46060639401553,270,270,PASS,low_cap/inverter.csv / low_cap/ss_125_1.08
+inverter,transition_ps,250.0,145.0428211591966,270,270,PASS,low_cap/inverter.csv / low_cap/ss_125_1.08
+inverter,skew,0.35,0.12840216259134626,270,270,PASS,low_cap/inverter.csv / low_cap/sf_125_1.08
+inverter,leakage_na,100.0,28.4965295804795,270,270,PASS,low_cap/inverter.csv / low_cap/ff_125_1.32
+inverter,excess_fj,10.0,9.980389813726752,270,270,PASS,low_cap/inverter.csv / low_cap/ss_125_1.32
+inverter,cin_ff,10.0,5.840859027619852,270,270,PASS,low_cap/inverter.csv / low_cap/ff_-40_1.08
+inverter,area_um2,0.9,0.403,270,270,PASS,low_cap/inverter.csv / low_cap/ff_125_1.32
+output_driver,delay_ns,12.0,2.1168337454532105,90,90,PASS,pvt/output_driver.csv / pvt/output_driver/ss_125_1.08_5pf
+output_driver,settling_ns,40.0,6.677682933814908,90,90,PASS,pvt/output_driver.csv / pvt/output_driver/ss_125_1.08_5pf
+output_driver,transition_ns,24.0,4.0476483184262735,90,90,PASS,pvt/output_driver.csv / pvt/output_driver/ss_125_1.08_5pf
+output_driver,input_ff,12.0,2.826531722480693,90,90,PASS,pvt/output_driver.csv / pvt/output_driver/ff_-40_1.08_1pf
+output_driver,energy_excess_pj,3.0,0.27895960756136695,90,90,PASS,pvt/output_driver.csv / pvt/output_driver/ff_125_1.32_1pf
+output_driver,peak_ma,40.0,5.12115501815769,90,90,PASS,pvt/output_driver.csv / pvt/output_driver/ff_-40_1.32_5pf
+output_driver,leakage_ua,3.0,0.260356868508893,90,90,PASS,pvt/output_driver.csv / pvt/output_driver/ff_125_1.32_1pf
+output_driver,gate_area_um2,40.0,5.1155,90,90,PASS,pvt/output_driver.csv / pilot/output_driver/tt_27_1.2_1pf

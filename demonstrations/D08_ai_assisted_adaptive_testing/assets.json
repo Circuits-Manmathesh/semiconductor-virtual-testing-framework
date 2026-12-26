@@ -1,0 +1,356 @@
+{
+  "demonstration": "D08",
+  "source_manifest": "evidence_assets/D08/asset_manifest.json",
+  "selected_figures": [
+    {
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/validation/benchmark.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": "",
+      "sha256": "2119991bd19d1a518ab9fd56f9325d6de3af0e0d07d5de17047bf04780ac7ef8",
+      "packaged_path": "evidence_assets/D08/figures/benchmark.svg"
+    }
+  ],
+  "code_excerpts": [
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp06/search.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 9-11; pin to historical commit",
+      "dependency": "",
+      "sha256": "a0dacac72af7997d8da61426ed9e8739d3cb195fa400619a3bc6d1d8f4cea7da",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D08/code_excerpts/search_9_11.txt",
+      "source_matches_current": true
+    },
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp06/search.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 58-89; pin to historical commit",
+      "dependency": "",
+      "sha256": "a0dacac72af7997d8da61426ed9e8739d3cb195fa400619a3bc6d1d8f4cea7da",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D08/code_excerpts/search_58_89.txt",
+      "source_matches_current": true
+    },
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp07/evaluate.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 51-101; pin to historical commit",
+      "dependency": "",
+      "sha256": "43d4443f577b5ed34a68f3c678666b18e90d24421fbaaf3b59c3069b68204cc9",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D08/code_excerpts/evaluate_51_101.txt",
+      "source_matches_current": true
+    }
+  ],
+  "all_matrix_categories": [
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp06/search.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp06/campaign.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp07/evaluate.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "",
+      "status": "NOT_APPLICABLE",
+      "detail": "This demonstration introduces no native IC design",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "electrical_network",
+      "existing_path": "",
+      "status": "NOT_APPLICABLE",
+      "detail": "Search operates on archived electrical labels",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp06_20261215T0712Z/report/oracle.csv",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp06_20261215T0712Z/report/trajectory.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp07_20261215T0724Z/report/predictions.csv",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp07_20261215T0724Z/report/scores.csv",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "research_publication_v1/m02_search_confusion_recount.json",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "research_publication_v1/m02_gp_spot_check.json",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/intelligent_testing/search.svg",
+      "status": "AVAILABLE_NOT_SELECTED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/validation/benchmark.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "scripts/wp06/search.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "requirements/wp06.json",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "requirements/wp07.json",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp06_20261215T0712Z/report/scores.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp07_20261215T0724Z/report/scores.csv",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "verification_report",
+      "existing_path": "documentation/wp06.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "verification_report",
+      "existing_path": "documentation/wp07.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp06/search.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 9-11; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp06/search.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 58-89; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp07/evaluate.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 51-101; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/validation/benchmark.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "proposed_explanatory_diagram",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "Conceptual finite-pool acquisition with calibration, search and independent audit call accounting",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "missing_or_unresolved",
+      "existing_path": "",
+      "status": "MISSING",
+      "detail": "General runtime advantage and population-level recall are unsupported; uncertainty calibration across independent fixtures remains open",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "reproduction_command",
+      "existing_path": "Makefile",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "make wp06_test WP06_RUN=results/runs/wp06_20261215T0712Z; make wp07_test WP07_RUN=results/runs/wp07_20261215T0724Z",
+      "locator": "",
+      "dependency": "Project venv with NumPy, SciPy, scikit-learn; archived oracle and panel"
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/wp06.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/wp07.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D08",
+      "title": "AI-Assisted Adaptive Testing",
+      "asset_category": "publication_readiness",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "M02 technical review and exact claim wording must close before D08 case study release",
+      "locator": "",
+      "dependency": ""
+    }
+  ]
+}

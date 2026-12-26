@@ -1,0 +1,304 @@
+{
+  "demonstration": "D06",
+  "source_manifest": "evidence_assets/D06/asset_manifest.json",
+  "selected_figures": [
+    {
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/virtual_ate/pad_loaded.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": "",
+      "sha256": "c4533add714c66377fe83ed8b0a4fae9c5b6b0e6b2a2bc94115f07965fb69891",
+      "packaged_path": "evidence_assets/D06/figures/pad_loaded.svg"
+    }
+  ],
+  "code_excerpts": [
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp05/fixture.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 60-90; pin to historical commit",
+      "dependency": "",
+      "sha256": "e2b27b5db4dcbd3230fdabee2abf66b64f873c7613f81d456e9f83aee718b4cb",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D06/code_excerpts/fixture_60_90.txt",
+      "source_matches_current": true
+    },
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "src/wp05/ate.cpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "lines 40-55; pin to historical commit",
+      "dependency": "",
+      "sha256": "4ce62f35b7f78f78cdd465f4041dfb7d1243e8a1b7b015c4d3108f4ee41ecb67",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D06/code_excerpts/ate_40_55.txt",
+      "source_matches_current": true
+    }
+  ],
+  "all_matrix_categories": [
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp05/fixture.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "implementation_source",
+      "existing_path": "src/wp05/ate.cpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp05/report.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "",
+      "status": "NOT_APPLICABLE",
+      "detail": "This demonstration introduces no native IC design",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "electrical_network",
+      "existing_path": "results/runs/wp05_20261215T065841Z/pad_loaded/spice/bench.cir",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "electrical_network",
+      "existing_path": "results/runs/wp05_20261215T065841Z/pad_loaded/ams/wave",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp05_20261215T065841Z/pad_loaded/spice/wave",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp05_20261215T065841Z/pad_loaded/ams/samples",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp05_20261215T065841Z/report/measurements.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "research_publication_v1/m02_fixture_parity.csv",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/virtual_ate/pad_loaded.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/virtual_ate/driver_loaded.svg",
+      "status": "AVAILABLE_NOT_SELECTED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "src/wp05/ate.cpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "scripts/wp05/fixture.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "requirements/wp05.json",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp05_20261215T065841Z/report/measurements.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp05_20261215T065841Z/report/correlation.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "verification_report",
+      "existing_path": "documentation/wp05.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp05/fixture.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 60-90; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "src/wp05/ate.cpp",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "lines 40-55; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/virtual_ate/pad_loaded.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "proposed_explanatory_diagram",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "Conceptual input/rail/return/output fixture circuit with each assumed component and measurement boundary",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "missing_or_unresolved",
+      "existing_path": "",
+      "status": "MISSING",
+      "detail": "Measured fixture S-parameters, instrument calibration and proprietary tester equivalence are unavailable",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "reproduction_command",
+      "existing_path": "Makefile",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "make wp05_test WP05_RUN=results/runs/wp05_20261215T065841Z",
+      "locator": "",
+      "dependency": "Project venv and archived waves for replay; SystemC-AMS/C++ toolchain for executable model"
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/wp05.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D06",
+      "title": "Test Interface and Instrument Modeling",
+      "asset_category": "publication_readiness",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "M02 technical review and exact claim wording must close before D06 case study release",
+      "locator": "",
+      "dependency": ""
+    }
+  ]
+}

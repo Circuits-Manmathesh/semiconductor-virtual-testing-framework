@@ -1,0 +1,43 @@
+{
+  "baseline": "21e7d98",
+  "archive": "results/runs/wp06_20261215T0712Z",
+  "demo": "results/runs/wp05_demo_s2zooygv",
+  "access_dip_mv": [
+    4,
+    12,
+    14.5,
+    15,
+    15.5,
+    17
+  ],
+  "inverter_probe_ff": [
+    20,
+    44,
+    46.5,
+    47.5,
+    51,
+    74
+  ],
+  "inverter_dip_mv": [
+    4,
+    16
+  ],
+  "driver_probe_dip": [
+    [
+      10,
+      0
+    ],
+    [
+      60,
+      12
+    ],
+    [
+      95,
+      19
+    ]
+  ],
+  "protocol": "Fresh TT 27 C 1.2 V full fixture conditions are audit only. Independent SPICE labels. Paired M3 and half step for diagnostic WP05 point gates only. No fresh point may train or change acquisition. Driver is correlation control only.",
+  "search": "Frozen WP06 pool, seeds, targets, scaling and algorithms. Debit both new calibration SPICE calls from adaptive budget, count four AMS calls separately. Charge every method the full evaluation panel per task. WP05 priors sunk. Count calibration time even when rejected.",
+  "ablation": "Equal search steps for gated prior versus none, UCB only versus alternating, and rejected-anchor counterfactual for access only. No eligibility change.",
+  "statistics": "Per-seed and pooled counts, Brier, coverage, bracket agreement, sign accuracy, pool regret. Exact binomial intervals descriptive per seed only. Report optimizer and measured campaign wall separately from serial cost replay."
+}

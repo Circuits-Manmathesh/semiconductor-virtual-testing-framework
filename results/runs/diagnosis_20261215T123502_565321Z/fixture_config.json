@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "baseline": "1868875",
+  "corner": "tt",
+  "temperature_c": 27,
+  "vdd_v": 1.2,
+  "instrument": {
+    "bandwidth_ghz": 12,
+    "sample_ps": 4,
+    "noise_mv": 0.5,
+    "bits": 12,
+    "min_v": -0.3,
+    "max_v": 1.6,
+    "seed": 501
+  },
+  "fixture": {
+    "source_ohm": 50,
+    "contact_ohm": 0.5,
+    "input_nh": 0.2,
+    "input_ff": 200,
+    "rail_ohm": 0.5,
+    "rail_nh": 0.15,
+    "return_ohm": 0.5,
+    "return_nh": 0.15,
+    "decouple_pf": 20,
+    "output_ohm": 25,
+    "output_nh": 2,
+    "probe_ff": 100,
+    "termination_ohm": 1000000,
+    "dip_mv": 20,
+    "dip_ramp_ps": 100,
+    "dip_hold_ps": 300
+  },
+  "timing": {
+    "inverter": [
+      100,
+      600,
+      1100,
+      20,
+      0.5,
+      10
+    ],
+    "output_driver": [
+      200,
+      14220,
+      28240,
+      20,
+      2,
+      5000
+    ],
+    "access": [
+      500,
+      5520,
+      10540,
+      20,
+      2,
+      10
+    ]
+  },
+  "sequence": [
+    [
+      "pad_loaded",
+      "access",
+      "fixture",
+      {}
+    ],
+    [
+      "driver_ideal",
+      "output_driver",
+      "ideal",
+      {}
+    ],
+    [
+      "driver_loaded",
+      "output_driver",
+      "fixture",
+      {}
+    ],
+    [
+      "inv_loaded",
+      "inverter",
+      "fixture",
+      {}
+    ],
+    [
+      "inv_contact",
+      "inverter",
+      "fixture",
+      {
+        "contact_ohm": 250
+      }
+    ],
+    [
+      "inv_ideal",
+      "inverter",
+      "ideal",
+      {}
+    ],
+    [
+      "pad_ideal",
+      "access",
+      "ideal",
+      {}
+    ],
+    [
+      "driver_probe",
+      "output_driver",
+      "probe",
+      {}
+    ]
+  ],
+  "limits": {
+    "inverter": {
+      "delay_ps": 120,
+      "transition_ps": 250
+    },
+    "output_driver": {
+      "delay_ps": 12000,
+      "transition_ps": 24000,
+      "settling_ps": 40000,
+      "peak_ma": 40
+    },
+    "access": {
+      "delay_ps": 1000,
+      "transition_ps": 1500,
+      "settling_ps": 3000,
+      "energy_pj": 1.2,
+      "peak_ma": 3
+    }
+  },
+  "correlation": {
+    "max_percent": 5,
+    "max_rail_error_mv": 10,
+    "max_vsb_mv": 50,
+    "max_step_change_percent": 1,
+    "metrics": [
+      "delay_ps",
+      "transition_ps",
+      "settling_ps",
+      "peak_ma",
+      "energy_pj"
+    ]
+  },
+  "measurement": "programmed source trigger 50%, receiver 50%, 10-90%, final 2% dwell 100/2000/200 ps, external supply energy from first ramp start through stop, extrema relative to nominal rails, ringing by 50% recrossings and post-90% reverse excursion",
+  "ownership": "All fixture values are assumed. Contact fault is exploratory. Probe mode uses WP04 output branch only. Access uses standalone hybrid. No filled die."
+}

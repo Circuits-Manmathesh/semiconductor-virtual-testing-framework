@@ -1,0 +1,19 @@
+[
+  [
+    "inv_light",
+    "inverter",
+    "fixture",
+    {
+      "probe_ff": 5
+    }
+  ],
+  [
+    "inv_static",
+    "inverter",
+    "fixture",
+    {
+      "probe_ff": 5,
+      "dip_mv": 0
+    }
+  ]
+]

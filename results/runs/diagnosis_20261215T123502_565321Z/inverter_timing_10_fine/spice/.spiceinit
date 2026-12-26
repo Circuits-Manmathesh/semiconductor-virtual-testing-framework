@@ -1,0 +1,7 @@
+setcs sourcepath = ( . /home/manmathesh/ihp_workspace/IHP-Open-PDK/ihp-sg13g2/libs.tech/ngspice/models )
+osdi '/home/manmathesh/ihp_workspace/IHP-Open-PDK/ihp-sg13g2/libs.tech/ngspice/osdi/cap_cmomf.osdi'
+osdi '/home/manmathesh/ihp_workspace/IHP-Open-PDK/ihp-sg13g2/libs.tech/ngspice/osdi/cap_cmomi.osdi'
+osdi '/home/manmathesh/ihp_workspace/IHP-Open-PDK/ihp-sg13g2/libs.tech/ngspice/osdi/mosvar.osdi'
+osdi '/home/manmathesh/ihp_workspace/IHP-Open-PDK/ihp-sg13g2/libs.tech/ngspice/osdi/psp103.osdi'
+osdi '/home/manmathesh/ihp_workspace/IHP-Open-PDK/ihp-sg13g2/libs.tech/ngspice/osdi/psp103_nqs.osdi'
+osdi '/home/manmathesh/ihp_workspace/IHP-Open-PDK/ihp-sg13g2/libs.tech/ngspice/osdi/r3_cmc.osdi'

@@ -1,0 +1,288 @@
+{
+  "mode": "LIVE_SPICE",
+  "cases": [
+    {
+      "id": "inverter_timing",
+      "dut": "inverter",
+      "metric": "delay_ps",
+      "limit": 120,
+      "baseline_value": 126.08649432435037,
+      "baseline_status": "FAIL",
+      "factorial_values": {
+        "00": 126.08649432435037,
+        "01": 127.01427215988087,
+        "10": 114.95737604153457,
+        "11": 115.84341912893328
+      },
+      "factorial_coordinates": {
+        "00": {
+          "probe_ff": 51,
+          "dip_mv": 16
+        },
+        "01": {
+          "probe_ff": 51,
+          "dip_mv": 4
+        },
+        "10": {
+          "probe_ff": 44,
+          "dip_mv": 16
+        },
+        "11": {
+          "probe_ff": 44,
+          "dip_mv": 4
+        }
+      },
+      "effects": [
+        {
+          "parameter": "probe_ff",
+          "baseline": 51,
+          "intervention": 44,
+          "improvement": 11.129118282815796,
+          "normalized_improvement": 0.0927426523567983,
+          "target_status": "PASS",
+          "all_screen": "PASS"
+        },
+        {
+          "parameter": "dip_mv",
+          "baseline": 16,
+          "intervention": 4,
+          "improvement": -0.927777835530506,
+          "normalized_improvement": -0.007731481962754217,
+          "target_status": "FAIL",
+          "all_screen": "FAIL"
+        }
+      ],
+      "interaction": -0.04173474813180178,
+      "interaction_normalized": -0.00034778956776501484,
+      "correction_parameter": "probe_ff",
+      "correction_coordinates": {
+        "probe_ff": 44,
+        "dip_mv": 16
+      },
+      "expected_correction": "probe_ff",
+      "factorial_evidence": {
+        "00": {
+          "name": null,
+          "wave": "results/runs/diagnosis_20261215T123502_565321Z/inverter_timing_00/spice/wave",
+          "wave_sha256": "ba45ed549633481f6645de5e2f4bff0307365fe6b11387fd954f05f5813b1087",
+          "status": "ok/ok",
+          "screen": "FAIL"
+        },
+        "01": {
+          "name": null,
+          "wave": "results/runs/diagnosis_20261215T123502_565321Z/inverter_timing_01/spice/wave",
+          "wave_sha256": "2adfc801421f8bf09490a86bd0b983ab637546e2a3e8f15a1ce4e0a3b4480ce4",
+          "status": "ok/ok",
+          "screen": "FAIL"
+        },
+        "10": {
+          "name": null,
+          "wave": "results/runs/diagnosis_20261215T123502_565321Z/inverter_timing_10/spice/wave",
+          "wave_sha256": "1ff89e32912272b6b666f81db822d13baaebea06fdb13997e81d775b522fd666",
+          "status": "ok/ok",
+          "screen": "PASS"
+        },
+        "11": {
+          "name": null,
+          "wave": "results/runs/diagnosis_20261215T123502_565321Z/inverter_timing_11/spice/wave",
+          "wave_sha256": "3ad037f70bb93db292d3d501f46e590869848480e5511516997fce74e66a408c",
+          "status": "ok/ok",
+          "screen": "PASS"
+        }
+      },
+      "correction_value": 114.95737604153457,
+      "correction_target_status": "PASS",
+      "correction_all_screen": "PASS",
+      "corrected_margin": 5.042623958465427,
+      "boundary_samples": [
+        [
+          46.5,
+          119.00360481898878,
+          "PASS"
+        ],
+        [
+          47.0,
+          119.80948265269774,
+          "PASS"
+        ],
+        [
+          47.5,
+          120.6106075429094,
+          "FAIL"
+        ]
+      ],
+      "boundary_brackets": [
+        [
+          47.0,
+          47.5
+        ]
+      ],
+      "scope": "Conditional fixture-parameter effects, not unique transistor/ESD/layout root cause. Untested contributors remain unresolved.",
+      "boundary_endpoint_source": "documentation/presentation_materials/validation/panel.csv",
+      "boundary_endpoint_sha256": "5e9d3dc447360882a4f18344e17872c91fe2d1db4e589490eee03884cc6f027a",
+      "boundary_midpoint_source": "fresh SPICE",
+      "refinement": {
+        "00": {
+          "nominal": 126.08649432435037,
+          "refined": 126.08239576764963,
+          "delta": 0.004098556700739664,
+          "nominal_screen": "FAIL",
+          "refined_screen": "FAIL",
+          "stable": true
+        },
+        "10": {
+          "nominal": 114.95737604153457,
+          "refined": 114.96300237338063,
+          "delta": 0.005626331846059429,
+          "nominal_screen": "PASS",
+          "refined_screen": "PASS",
+          "stable": true
+        }
+      },
+      "correction_verified": true
+    },
+    {
+      "id": "protected_supply_current",
+      "dut": "access",
+      "metric": "peak_ma",
+      "limit": 3,
+      "baseline_value": 3.3844155078131,
+      "baseline_status": "FAIL",
+      "factorial_values": {
+        "00": 3.3844155078131,
+        "01": 2.67907339681539,
+        "10": 3.38871980908362,
+        "11": 2.6883078978952
+      },
+      "factorial_coordinates": {
+        "00": {
+          "probe_ff": 100,
+          "dip_mv": 17
+        },
+        "01": {
+          "probe_ff": 100,
+          "dip_mv": 12
+        },
+        "10": {
+          "probe_ff": 80,
+          "dip_mv": 17
+        },
+        "11": {
+          "probe_ff": 80,
+          "dip_mv": 12
+        }
+      },
+      "effects": [
+        {
+          "parameter": "dip_mv",
+          "baseline": 17,
+          "intervention": 12,
+          "improvement": 0.70534211099771,
+          "normalized_improvement": 0.2351140369992367,
+          "target_status": "PASS",
+          "all_screen": "PASS"
+        },
+        {
+          "parameter": "probe_ff",
+          "baseline": 100,
+          "intervention": 80,
+          "improvement": -0.00430430127051995,
+          "normalized_improvement": -0.0014347670901733167,
+          "target_status": "FAIL",
+          "all_screen": "FAIL"
+        }
+      ],
+      "interaction": 0.004930199809289881,
+      "interaction_normalized": 0.0016433999364299605,
+      "correction_parameter": "dip_mv",
+      "correction_coordinates": {
+        "probe_ff": 100,
+        "dip_mv": 12
+      },
+      "expected_correction": "dip_mv",
+      "factorial_evidence": {
+        "00": {
+          "name": null,
+          "wave": "results/runs/diagnosis_20261215T123502_565321Z/protected_supply_current_00/spice/wave",
+          "wave_sha256": "b2ddf75dc3c9f7213bdb325a70ae0b79c41032f910153c1e2737dad62c8bd0ac",
+          "status": "ok/ok",
+          "screen": "FAIL"
+        },
+        "01": {
+          "name": null,
+          "wave": "results/runs/diagnosis_20261215T123502_565321Z/protected_supply_current_01/spice/wave",
+          "wave_sha256": "10bc6d2375530dab58848c9955a5effab5d8e9a38a1fc681fb350f29db991297",
+          "status": "ok/ok",
+          "screen": "PASS"
+        },
+        "10": {
+          "name": null,
+          "wave": "results/runs/diagnosis_20261215T123502_565321Z/protected_supply_current_10/spice/wave",
+          "wave_sha256": "0976c5863d9381f20cfe106996d361a35035294107742eb2525db8aceafcdfd1",
+          "status": "ok/ok",
+          "screen": "FAIL"
+        },
+        "11": {
+          "name": null,
+          "wave": "results/runs/diagnosis_20261215T123502_565321Z/protected_supply_current_11/spice/wave",
+          "wave_sha256": "a0bf4dda7fdc28640c0891892c3008d678da2604aab20bf432f9ee9874a05bca",
+          "status": "ok/ok",
+          "screen": "PASS"
+        }
+      },
+      "correction_value": 2.67907339681539,
+      "correction_target_status": "PASS",
+      "correction_all_screen": "PASS",
+      "corrected_margin": 0.32092660318460986,
+      "boundary_samples": [
+        [
+          15.0,
+          2.97916286257571,
+          "PASS"
+        ],
+        [
+          15.25,
+          3.02978319974212,
+          "FAIL"
+        ],
+        [
+          15.5,
+          3.08040362311157,
+          "FAIL"
+        ]
+      ],
+      "boundary_brackets": [
+        [
+          15.0,
+          15.25
+        ]
+      ],
+      "scope": "Conditional fixture-parameter effects, not unique transistor/ESD/layout root cause. Untested contributors remain unresolved.",
+      "boundary_endpoint_source": "documentation/presentation_materials/validation/panel.csv",
+      "boundary_endpoint_sha256": "5e9d3dc447360882a4f18344e17872c91fe2d1db4e589490eee03884cc6f027a",
+      "boundary_midpoint_source": "fresh SPICE",
+      "refinement": {
+        "00": {
+          "nominal": 3.3844155078131,
+          "refined": 3.38433598060162,
+          "delta": 7.952721148019037e-05,
+          "nominal_screen": "FAIL",
+          "refined_screen": "FAIL",
+          "stable": true
+        },
+        "01": {
+          "nominal": 2.67907339681539,
+          "refined": 2.68160628362812,
+          "delta": 0.0025328868127298954,
+          "nominal_screen": "PASS",
+          "refined_screen": "PASS",
+          "stable": true
+        }
+      },
+      "correction_verified": true
+    }
+  ],
+  "fresh_spice_calls": 14,
+  "errors": [],
+  "all_corrections_verified": true
+}

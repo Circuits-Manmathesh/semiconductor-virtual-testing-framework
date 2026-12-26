@@ -1,0 +1,404 @@
+{
+  "demonstration": "D01",
+  "source_manifest": "evidence_assets/D01/asset_manifest.json",
+  "selected_figures": [
+    {
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/research_testchip_layout.png",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": "",
+      "sha256": "b68e0880aa5a473feabcf33f881bff4f0470e4092a1d2176e14ab9339506de04",
+      "packaged_path": "evidence_assets/D01/figures/research_testchip_layout.png"
+    },
+    {
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/pvt_correlation.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": "",
+      "sha256": "09ad5c0d05709f42d5c51b2350fe673f0e3834094ba672d27ed59938ac2ab4fe",
+      "packaged_path": "evidence_assets/D01/figures/pvt_correlation.svg"
+    }
+  ],
+  "code_excerpts": [
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "design/inverter/spice/inverter.spice",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 1-5; pin to historical commit",
+      "dependency": "",
+      "sha256": "52f0d0d227e1991403b2d106f18174a7e6bcdd31be1f0365fe68a064f932bad7",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D01/code_excerpts/inverter_1_5.txt",
+      "source_matches_current": true
+    },
+    {
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp03/layout.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 1-30; pin to historical commit",
+      "dependency": "",
+      "sha256": "1745162672ae531c487808f7bcfc99cbfc84bc36e14f30530405cc6cfe83d1e5",
+      "excerpt_commit": "6f7e96816560101770474929c940a5bfcdc075f8",
+      "excerpt_path": "evidence_assets/D01/code_excerpts/layout_1_30.txt",
+      "source_matches_current": true
+    }
+  ],
+  "all_matrix_categories": [
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp02/inverter.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp02c/driver.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp03/layout.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "implementation_source",
+      "existing_path": "scripts/wp03/assembly.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "design/inverter/xschem/inverter.sch",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "design/output_driver/xschem/output_driver.sch",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "design/wp03/cores/inverter/inverter.gds",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "design/wp03/cores/output_driver/output_driver.gds",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "native_schematic_layout",
+      "existing_path": "design/wp03/integration/research_testchip.gds",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "electrical_network",
+      "existing_path": "design/wp03/cores/inverter/inverter_rc.spice",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "electrical_network",
+      "existing_path": "design/wp03/cores/output_driver/output_driver_rc.spice",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp03_20261214T140751_928322729Z/low_cap/inverter.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "dataset_raw_waveform",
+      "existing_path": "results/runs/wp03_20261214T140751_928322729Z/pvt/output_driver.csv",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/inverter_layout.png",
+      "status": "AVAILABLE_NOT_SELECTED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/output_driver_layout.png",
+      "status": "AVAILABLE_NOT_SELECTED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/research_testchip_layout.png",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "existing_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/pvt_correlation.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "requirements/wp02.json",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "requirements/wp03.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "mathematical_formulation",
+      "existing_path": "scripts/wp03/electrical.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp03_20261214T140751_928322729Z/selected_die/research_testchip/drc.log",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp03_20261214T140751_928322729Z/selected_die/research_testchip/lvs.log",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "verification_report",
+      "existing_path": "results/runs/wp03_20261214T140751_928322729Z/core_selected/inverter/drc.log",
+      "status": "AVAILABLE_VERIFIED",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "verification_report",
+      "existing_path": "documentation/wp03.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "design/inverter/spice/inverter.spice",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 1-5; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "recommended_code_excerpt",
+      "existing_path": "scripts/wp03/layout.py",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "",
+      "locator": "lines 1-30; pin to historical commit",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/research_testchip_layout.png",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "selected_final_figure",
+      "existing_path": "documentation/presentation_materials/physical_design/pvt_correlation.svg",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Recheck caption, units and eligibility before final export",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "proposed_explanatory_diagram",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "Conceptual schematic-to-layout-to-extraction boundary with die versus isolated-core DRC scopes",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "missing_or_unresolved",
+      "existing_path": "",
+      "status": "MISSING",
+      "detail": "Foundry fabrication signoff, silicon measurements, ESD and reliability qualification are unavailable",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "reproduction_command",
+      "existing_path": "Makefile",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "make wp03_test; make wp03_report RUN=wp03_20261214T140751_928322729Z",
+      "locator": "",
+      "dependency": "Python venv for archived report; IHP SG13G2, KLayout and Magic only for fresh physical reproduction"
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/wp02.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/wp02c.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "documentation_readiness",
+      "existing_path": "documentation/wp03.md",
+      "status": "AVAILABLE_AUDIT_PENDING",
+      "detail": "Existing engineering record; publication case study not yet complete",
+      "locator": "",
+      "dependency": ""
+    },
+    {
+      "demonstration_id": "D01",
+      "title": "IC Design and Physical Verification",
+      "asset_category": "publication_readiness",
+      "existing_path": "",
+      "status": "NEEDS_GENERATION_FROM_EXISTING_DATA",
+      "detail": "M02 technical review and exact claim wording must close before D01 case study release",
+      "locator": "",
+      "dependency": ""
+    }
+  ]
+}

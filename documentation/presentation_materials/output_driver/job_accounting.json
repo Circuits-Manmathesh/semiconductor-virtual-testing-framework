@@ -1,0 +1,10 @@
+{
+  "reprocessed": 270,
+  "reused": 0,
+  "solver_jobs": 343,
+  "cached_corrected": 18,
+  "canonical": 90,
+  "legacy_conditions_rerun": 12,
+  "archived_recovery_solver_jobs": 24,
+  "fresh_solver_jobs_across_recovery": 367
+}

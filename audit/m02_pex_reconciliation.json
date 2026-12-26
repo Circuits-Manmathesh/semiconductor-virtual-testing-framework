@@ -1,0 +1,33 @@
+{
+  "resistor_count": 13015,
+  "mapped_protection_devices": 8,
+  "terminal_count": 24,
+  "resistance_min_ohm": 28.14590937849704,
+  "resistance_max_ohm": 45.99530556533804,
+  "max_resistance_difference_ohm": 0.0,
+  "mapping_capacitance_element_delta_f": 7.000000020196728e-20,
+  "capacitance_rows": [
+    {
+      "bias_v": 0.2,
+      "pair_ff": 52.997856774890494,
+      "hybrid_minus_bare_ff": 52.99779979742084,
+      "reported_pair_ff": 52.997856774890494,
+      "reported_incremental_ff": 52.99779979742084
+    },
+    {
+      "bias_v": 0.6,
+      "pair_ff": 51.85027578730433,
+      "hybrid_minus_bare_ff": 51.812748643272684,
+      "reported_pair_ff": 51.85027578730433,
+      "reported_incremental_ff": 51.81274864327269
+    },
+    {
+      "bias_v": 1.0,
+      "pair_ff": 52.99577311837553,
+      "hybrid_minus_bare_ff": 52.99583980429668,
+      "reported_pair_ff": 52.99577311837553,
+      "reported_incremental_ff": 52.99583980429668
+    }
+  ],
+  "limitations": "Arithmetic and resistor topology only; does not calibrate Magic capacitance or PDK junction models."
+}

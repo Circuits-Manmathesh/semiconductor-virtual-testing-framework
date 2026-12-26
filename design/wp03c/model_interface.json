@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "scope": "frozen SG13G2 research die; no fabrication authorization",
+  "source_run": "results/runs/wp03c_20261214T153000Z",
+  "release": "CONDITIONAL_RESEARCH_REFERENCE",
+  "foundry_reliability": "UNQUALIFIED",
+  "production_and_fabrication_release": "ON_HOLD",
+  "floating_fill_parasitic_accuracy": "UNQUALIFIED_WITHOUT_INDEPENDENT_FIELD_CORRELATION",
+  "ports": {
+    "research_testchip": [
+      "INV_VIN",
+      "INV_VOUT",
+      "INV_VDD",
+      "DRV_VIN",
+      "DRV_VOUT",
+      "DRV_VDD",
+      "VSS"
+    ],
+    "access": [
+      "VIN",
+      "VOUT",
+      "VDD",
+      "VSS"
+    ]
+  },
+  "levels": {
+    "intrinsic": "design/wp03/model_interface.json",
+    "protected_schematic": {
+      "path": "design/wp03c/protected_reference.spice",
+      "sha256": "77934235de864fc183eff848010f7038b8aac3ba713b857512df06bf81b73830"
+    },
+    "on_chip_access_hybrid": {
+      "research_testchip": {
+        "netlist": {
+          "path": "results/runs/wp03c_20261214T153000Z/reconciled/research_testchip_hybrid.spice",
+          "sha256": "ea641159de5650b17b3a5f2bb3c44dafd2337ffece1a1a0f56f7360c6d7e7fab"
+        },
+        "mapping": {
+          "path": "results/runs/wp03c_20261214T153000Z/reconciled/mapping.json",
+          "sha256": "5f9178654e210d37ea81351d08e7922726e5025b808f8820afc0970e3ad05dda"
+        },
+        "terminal_resistance": {
+          "path": "results/runs/wp03c_20261214T153000Z/reconciled/terminal_resistance.json",
+          "sha256": "c115dd0c7fed9e13c2afb517c47786b1d00d60aa59c32fd2676072ac36796bd1"
+        },
+        "devices": 8,
+        "terminals": 24,
+        "max_terminal_access_ohm": 45.99530556533804,
+        "magic_element_capacitance_ff": 5941.535419999999
+      },
+      "inverter_access": {
+        "netlist": {
+          "path": "results/runs/wp03c_20261214T153000Z/inverter_access/reconciled/inverter_access_hybrid.spice",
+          "sha256": "b380f1704f4bba52747c70c68236ca1c36b73ed228139171cef17f2fad4e25ab"
+        },
+        "mapping": {
+          "path": "results/runs/wp03c_20261214T153000Z/inverter_access/reconciled/mapping.json",
+          "sha256": "3b4fff6287773d3f6d08865cce33ff5b4f848f8b0ebce84f6b749bf256228fb7"
+        },
+        "terminal_resistance": {
+          "path": "results/runs/wp03c_20261214T153000Z/inverter_access/reconciled/terminal_resistance.json",
+          "sha256": "b4cefa387cd8f5dadfe325f7102c7fe9d0a49f4c8fd69965f469ab1b69456952"
+        },
+        "devices": 4,
+        "terminals": 12,
+        "max_terminal_access_ohm": 45.94577312574177,
+        "magic_element_capacitance_ff": 468.51125
+      },
+      "output_driver_access": {
+        "netlist": {
+          "path": "results/runs/wp03c_20261214T153000Z/output_driver_access/reconciled/output_driver_access_hybrid.spice",
+          "sha256": "e9506bf92ee7681c9385168c65f58be740df80150c33adfd1b3841c8531cd42c"
+        },
+        "mapping": {
+          "path": "results/runs/wp03c_20261214T153000Z/output_driver_access/reconciled/mapping.json",
+          "sha256": "f98597062e6b80ed8295fc22dfde06229b02db697ea17e745bd1fc1f199e3ba4"
+        },
+        "terminal_resistance": {
+          "path": "results/runs/wp03c_20261214T153000Z/output_driver_access/reconciled/terminal_resistance.json",
+          "sha256": "7416e3b74e9e8486ff4b9cbc808f1b2bd7aad0fa071ff5db37972c3a04b9c100"
+        },
+        "devices": 4,
+        "terminals": 12,
+        "max_terminal_access_ohm": 45.8313878583226,
+        "magic_element_capacitance_ff": 469.35051
+      }
+    },
+    "external_fixture": {
+      "series_r_ohm": 25,
+      "series_l_h": 2e-09,
+      "shunt_capacitance_f": 1e-13,
+      "termination_ohm": 1000000
+    }
+  },
+  "model_library_relative_to_pdk": "libs.tech/ngspice/models/sg13g2_esd.lib",
+  "model_pin_order": [
+    "VDD",
+    "PAD",
+    "VSS"
+  ],
+  "capacitance_ownership": {
+    "mos_junction": "MOS compact model with extracted layout geometry",
+    "protection_junction": "SG13G2 ESD compact subcircuits; no extra lumped C",
+    "metal_and_pad": "Magic extracted distributed C, retained unaltered; official fill alters pad C",
+    "external_fixture": "applied once after protected VOUT boundary",
+    "eight_device_zero_bias_junction_inventory_ff": 433.454801144,
+    "junction_inventory_source": {
+      "path": "results/runs/wp03b_20261214T144845_148788903Z/capacitance_audit.json",
+      "sha256": "ce21c19ae7e67b85703e128b660ce66dc8c2e3eac1c575ea269bbecf48103247"
+    }
+  },
+  "operating_envelope": {
+    "path": "requirements/wp03c.json",
+    "sha256": "e1b0c0d70a312fd59380d27774c2c2a856ae5b72c1ee06a35e1b3e94a352540a"
+  },
+  "measurement": {
+    "module": "scripts/measurements/transient.py",
+    "time_unit": "s",
+    "voltage_unit": "V",
+    "current_unit": "A",
+    "polarity": "negative ngspice i(Vdd) is positive draw",
+    "crossing_fraction": 0.5,
+    "transition_fractions": [
+      0.1,
+      0.9
+    ],
+    "settling_band_fraction": 0.02
+  },
+  "verification": {
+    "nominal": {
+      "path": "results/runs/wp03c_20261214T153000Z/nominal_results.json",
+      "sha256": "3b186df45c9d9c5e37ba0210e8a8064091c653c1b3f9409acd064f6c5e82ed03"
+    },
+    "capacitance_cv": {
+      "path": "results/runs/wp03c_20261214T153000Z/capacitance/results.json",
+      "sha256": "b4582afe4d4537c9492cd32f6f511fd107ee31b8b3b84e8ebd13ed3cb739878c"
+    },
+    "full_die": {
+      "path": "results/runs/wp03c_20261214T153000Z/sim/full_die_nominal/results.json",
+      "sha256": "50ec8a6b0b82e4525024a58fcad4d6885e68bd9292427f4ec10a2695ed54288d"
+    },
+    "die_boundaries": {
+      "full_die_ff_light": {
+        "path": "results/runs/wp03c_20261214T153000Z/sim/full_die_ff_light/results.json",
+        "sha256": "199a3fd02f73860f4e1acf838445bafacb8d62b71e2896ad12fb68b0f7a9451e"
+      },
+      "full_die_ss_heavy": {
+        "path": "results/runs/wp03c_20261214T153000Z/sim/full_die_ss_heavy/results.json",
+        "sha256": "fe811bdf5851a7d39d7b2ba1620cafcffdd9e87f850ece1ee6a2568245fb7793"
+      }
+    },
+    "focused": {
+      "path": "results/runs/wp03c_20261214T153000Z/focused_results.json",
+      "sha256": "ee45af9ec5121fa95bf5caa023c79be6358d68b4d25edb94a52e4d2c6e187548"
+    },
+    "sf_recovery": {
+      "path": "results/runs/wp03c_20261214T153000Z/recovery/output_driver_sf_27_1.2_5_20_gear_2p5ps/results.json",
+      "sha256": "d05918d5b6bd702eac8d0eeec5114fc829de960ea7a709d0c256e44ff3fd39a7"
+    },
+    "inverter_half_step": {
+      "path": "results/runs/wp03c_20261214T153000Z/refinement/inverter_gear_1ps/results.json",
+      "sha256": "94eece1b743ac904945b771a5bd0fbd9f728914df23712fc55468702047e47cb"
+    },
+    "driver_half_step": {
+      "path": "results/runs/wp03c_20261214T153000Z/refinement/output_driver_gear_2p5ps/results.json",
+      "sha256": "f385ba98ccda06780210f2a757d42c5c15c2bd6a64504b024505e04cfd628080"
+    },
+    "fill_comparison": {
+      "path": "results/runs/wp03c_20261214T153000Z/fill_comparison_ihp/results.json",
+      "sha256": "aed712ca7532a977870742d11d9510aaad09660951d34465b8f9ad944756d2d5"
+    },
+    "output_pad_ac": {
+      "path": "results/runs/wp03c_20261214T153000Z/capacitance/output_pad/results.json",
+      "sha256": "ef0d0a75f5c8618b6f085aa51e3ae2cd2fde559af88bbd6aada8634634316712"
+    },
+    "scope_comparison": {
+      "path": "results/runs/wp03c_20261214T153000Z/scope_comparison.json",
+      "sha256": "958ec16077fc71fec3fc19971a60cfc97b50f74d80f79984b01e7173e9542859"
+    },
+    "cv_status": "PASS",
+    "die_status": "PASS_MEASUREMENT",
+    "die_boundary_status": {
+      "full_die_ff_light": "PASS_MEASUREMENT",
+      "full_die_ss_heavy": "PASS_MEASUREMENT"
+    },
+    "numerical": {
+      "sf_recovery": "PASS",
+      "inverter_half_step": "PASS",
+      "driver_half_step": "PASS"
+    },
+    "screen_violations": [
+      {
+        "dut": "inverter",
+        "level": "protected_extracted",
+        "corner": "tt",
+        "temperature_c": 27,
+        "supply_v": 1.2,
+        "load": 10,
+        "metric": "peak_current"
+      },
+      {
+        "dut": "inverter",
+        "level": "protected_extracted",
+        "corner": "tt",
+        "temperature_c": 27,
+        "supply_v": 1.2,
+        "load": 2,
+        "metric": "peak_current"
+      },
+      {
+        "dut": "inverter",
+        "level": "protected_extracted",
+        "corner": "tt",
+        "temperature_c": 27,
+        "supply_v": 1.2,
+        "load": 25,
+        "metric": "peak_current"
+      },
+      {
+        "dut": "inverter",
+        "level": "protected_extracted",
+        "corner": "ss",
+        "temperature_c": 125,
+        "supply_v": 1.08,
+        "load": 25,
+        "metric": "peak_current"
+      },
+      {
+        "dut": "inverter",
+        "level": "protected_extracted",
+        "corner": "ff",
+        "temperature_c": -40,
+        "supply_v": 1.32,
+        "load": 2,
+        "metric": "peak_current"
+      },
+      {
+        "dut": "inverter",
+        "level": "protected_extracted",
+        "corner": "sf",
+        "temperature_c": 27,
+        "supply_v": 1.2,
+        "load": 10,
+        "metric": "peak_current"
+      },
+      {
+        "dut": "inverter",
+        "level": "protected_extracted",
+        "corner": "fs",
+        "temperature_c": 27,
+        "supply_v": 1.2,
+        "load": 10,
+        "metric": "peak_current"
+      }
+    ]
+  }
+}
