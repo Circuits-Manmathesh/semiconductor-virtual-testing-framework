@@ -8,7 +8,9 @@ Make every claim traceable to source revision, config, raw evidence and a scoped
 
 ## Electrical principle and formulation
 
-$$h=\operatorname{SHA256}(\text{file bytes})$$
+$$
+h=\operatorname{SHA256}(\text{file bytes})
+$$
 
 A matching digest supports file-integrity checking only; it does not establish scientific validity, provenance by itself, or successful reproduction.
 

@@ -8,7 +8,9 @@ Establish whether compact CMOS logic cells can be designed, laid out and structu
 
 ## Electrical principle and formulation
 
-$$i_R=\frac{v_i-v_j}{R},\qquad i_C=C\frac{d(v_i-v_j)}{dt}$$
+$$
+i_R=\frac{v_i-v_j}{R},\qquad i_C=C\frac{d(v_i-v_j)}{dt}
+$$
 
 The extracted network uses distributed two-terminal resistors and capacitors; device connectivity is checked separately from physical signoff.
 

@@ -8,7 +8,9 @@ Implement a stimulus, electrical network and digitizer pipeline on the archived 
 
 ## Electrical principle and formulation
 
-$$\alpha=1-e^{-2\pi BW\Delta t},\qquad y_n=y_{n-1}+\alpha(v_n-y_{n-1})$$
+$$
+\alpha=1-e^{-2\pi BW\Delta t},\qquad y_n=y_{n-1}+\alpha(v_n-y_{n-1})
+$$
 
 The archived digitizer applies a one-pole recurrence before the recorded noise, clipping and quantization steps.
 

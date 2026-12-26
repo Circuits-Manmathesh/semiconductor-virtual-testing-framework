@@ -8,7 +8,9 @@ Solve transient electrical behavior with nonlinear terminal devices and extracte
 
 ## Electrical principle and formulation
 
-$$i_n=\frac{v_{i,n}-v_{j,n}+(L/\Delta t)i_{n-1}}{R+L/\Delta t}$$
+$$
+i_n=\frac{v_{i,n}-v_{j,n}+(L/\Delta t)i_{n-1}}{R+L/\Delta t}
+$$
 
 The implementation description uses backward-Euler companion stamping, Schur elimination of interior linear nodes, Newton iteration on retained-node KCL, and reconstruction. The C++ implementation source itself is not present in this public tree.
 

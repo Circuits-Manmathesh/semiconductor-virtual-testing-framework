@@ -8,7 +8,9 @@ Preserve the interconnect network while adding installed protection-device model
 
 ## Electrical principle and formulation
 
-$$L\mathbf v=\mathbf b,\qquad R_{\mathrm{eff}}=\frac{V_{\mathrm{terminal}}}{I_{\mathrm{test}}},\qquad C_{\mathrm{inc}}=-\frac{\operatorname{Im}(I)}{2\pi f}$$
+$$
+L\mathbf v=\mathbf b,\qquad R_{\mathrm{eff}}=\frac{V_{\mathrm{terminal}}}{I_{\mathrm{test}}},\qquad C_{\mathrm{inc}}=-\frac{\operatorname{Im}(I)}{2\pi f}
+$$
 
 The terminal resistance solve is structural/resistive. The incremental capacitance comparison is component-level and does not validate a field solution.
 

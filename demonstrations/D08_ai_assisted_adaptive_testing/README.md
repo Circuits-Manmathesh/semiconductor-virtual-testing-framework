@@ -8,7 +8,9 @@ Allocate a finite SPICE query budget to a fixed candidate pool and score the unq
 
 ## Electrical principle and formulation
 
-$$\operatorname{UCB}(x)=\mu(x)+\beta\sigma(x),\qquad \operatorname{Straddle}(x)=\beta\sigma(x)-|\mu(x)|$$
+$$
+\operatorname{UCB}(x)=\mu(x)+\beta\sigma(x),\qquad \operatorname{Straddle}(x)=\beta\sigma(x)-|\mu(x)|
+$$
 
 Reported query-count reduction is relative to the stated finite pool and includes the audit calls in the qualified denominator; it is not a general runtime claim.
 

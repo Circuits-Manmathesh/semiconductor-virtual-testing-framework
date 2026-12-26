@@ -8,7 +8,9 @@ Use controlled two-factor fixture interventions to determine whether measured vi
 
 ## Electrical principle and formulation
 
-$$\Delta_{AB}=y_{11}-y_{10}-y_{01}+y_{00}$$
+$$
+\Delta_{AB}=y_{11}-y_{10}-y_{01}+y_{00}
+$$
 
 This is the two-factor interaction for the coded intervention settings; the effect is conditional on the tested baseline and operating point.
 

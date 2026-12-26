@@ -8,7 +8,9 @@ Construct compact terminal current and charge surfaces from installed PDK device
 
 ## Electrical principle and formulation
 
-$$\frac{\partial Q_i}{\partial V_j}\approx\frac{\operatorname{Im}(I_i)}{2\pi f}$$
+$$
+\frac{\partial Q_i}{\partial V_j}\approx\frac{\operatorname{Im}(I_i)}{2\pi f}
+$$
 
 The archived method integrates the sampled derivative grids from a zero origin in gate-first and drain-first orders and stores their mean. Source charge is algebraically constrained by terminal-charge sum; that identity is not an independent physical-accuracy check.
 

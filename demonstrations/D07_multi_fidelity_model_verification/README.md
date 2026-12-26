@@ -8,7 +8,9 @@ Compare logic-only, simplified and physics-aware twins against transistor-level 
 
 ## Electrical principle and formulation
 
-$$\epsilon_m=100\left|\frac{x_{\mathrm{twin},m}}{x_{\mathrm{SPICE},m}}-1\right|\%$$
+$$
+\epsilon_m=100\left|\frac{x_{\mathrm{twin},m}}{x_{\mathrm{SPICE},m}}-1\right|\%
+$$
 
 The six-metric acceptance threshold is 5% for each metric. RMS is time-weighted after SPICE interpolation; incomplete waveforms are retained and classified rather than silently filled.
 

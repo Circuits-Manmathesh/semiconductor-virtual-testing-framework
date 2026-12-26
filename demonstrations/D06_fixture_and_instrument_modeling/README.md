@@ -8,7 +8,9 @@ Represent source, contact, supply, return, probe and receiver loading at explici
 
 ## Electrical principle and formulation
 
-$$R_{\mathrm{lead}}=R_{\mathrm{source}}+R_{\mathrm{contact}},\qquad E_s=\int_{t_0}^{t_1}V_s(t)I_s(t)\,dt$$
+$$
+R_{\mathrm{lead}}=R_{\mathrm{source}}+R_{\mathrm{contact}},\qquad E_s=\int_{t_0}^{t_1}V_s(t)I_s(t)\,dt
+$$
 
 The signed source-work integral can include energy stored in and returned from decoupling; it is not necessarily dissipated energy.
 
